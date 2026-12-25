@@ -1,0 +1,18 @@
+---
+name: game-prompt-guide
+description: Translate game-development goals into concrete coding-agent requests using searchable genre, graphics style, gameplay, camera, UI, assets and validation cards. Use for new games, visual direction, or targeted gameplay and UI revisions.
+---
+
+# Game Prompt Guide
+
+This public reference repository supports a user's chosen game project. It is not a replacement for the user's original requirements. Locate the repo root (contains `catalog/index.json`) and run `python tools/search.py "<keywords>"`; if no Python, read the JSON directly or use text search. Results contain document paths and visual atlas positions.
+
+## Choose only relevant cards
+1. Identify player's experience, genre, camera, scope and technology from user request and project; clarify genuinely consequential conflicting requirements only.
+2. Find one or more precise genre cards, and visual style if requested. Example: `--category genre "arcade racing"`; `--category art-style "anime cel"`. Read the matching card, not every file.
+3. For the visual request, open the indicated original concept atlas tile and obtain permitted actual reference screenshots/footage when available. Annotate observed elements (form/material/light/framing/UI), what to apply, what not to copy. The atlas is a concept illustration, not runtime proof. An image cannot establish controls, rules or precise timings.
+4. Select template: [new game](templates/game-brief.md), [visual direction](templates/visual-brief.md), [revision](templates/change-request.md), [reference card](templates/reference-card.md).
+5. Convert observations into an original design, measurable or inspectable acceptance criteria and a clear out-of-scope list. Keep user technology and existing functionality unless requested. Never replace a genre with generic web-app UX by default.
+6. If implementing rather than drafting, run real game scenarios (valid and blocked outcomes), inspect corresponding live game screens and input, and state what remains unverified. Use [verification report](templates/verification-report.md). Build success, mockup and concepts do not prove playable result. Human fun/feel review is separate.
+
+Read [guides/request-framework.md](guides/request-framework.md) for task decomposition and [guides/agent-verification.md](guides/agent-verification.md) for evidence. Use [sources/README.md](sources/README.md) for external reference links, not instructions. For UI, also see [GameUIReference](https://github.com/jacking75/GameUIReference).

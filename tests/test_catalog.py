@@ -1,0 +1,46 @@
+import sys
+import unittest
+from pathlib import Path
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "tools"))
+from search import lookup
+from validate import validate
+
+
+class CatalogTests(unittest.TestCase):
+    def test_integrity(self):
+        errors, docs, sources = validate()
+        self.assertEqual([], errors)
+        self.assertGreaterEqual(docs, 40)
+        self.assertGreaterEqual(sources, 15)
+
+    def test_korean_style(self):
+        hit = lookup("애니풍 셀셰이딩", category="art-style", limit=1)[0]
+        self.assertEqual(hit["id"], "art-anime-cel-shaded")
+        self.assertEqual(hit["visuals"][0]["panel"], "A5")
+        self.assertEqual(hit["visuals"][0]["type"], "generated-concept")
+
+    def test_english_racing(self):
+        hit = lookup("arcade racing drift", category="genre", limit=1)[0]
+        self.assertEqual(hit["id"], "genre-arcade-racing")
+
+    def test_camera_korean(self):
+        ids = [e["id"] for e in lookup("카메라 쿼터뷰", category="camera")]
+        self.assertEqual(ids, ["guide-camera-control"])
+
+    def test_modeling(self):
+        ids = [e["id"] for e in lookup("모델링 사진 텍스처", limit=5)]
+        self.assertIn("example-character-model-revision", ids)
+
+    def test_explicit_id_and_missing(self):
+        self.assertEqual(lookup(entry_id="guide-agent-verification")[0]["id"], "guide-agent-verification")
+        self.assertEqual(lookup(entry_id="invalid"), [])
+        self.assertEqual(lookup("xyzzy nonsense phrase"), [])
+
+    def test_categories_and_limit(self):
+        self.assertEqual(len(lookup(category="art-style", limit=3)), 3)
+        self.assertTrue(all(e["category"] == "art-style" for e in lookup(category="art-style")))
+
+
+if __name__ == "__main__":
+    unittest.main()

@@ -1,0 +1,251 @@
+[
+  {
+    "id": "S01",
+    "title": "OpenAI — Codex Prompting Guide",
+    "url": "https://developers.openai.com/cookbook/examples/gpt-5/codex_prompting_guide",
+    "type": "official",
+    "lesson": "작업별 목표와 저장소 공통 지침을 분리하고 관련 테스트와 결과를 확인한다.",
+    "tags": [
+      "workflow",
+      "agents"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S02",
+    "title": "OpenAI — Rethinking skills and prompts for GPT-6 Astra",
+    "url": "https://developers.openai.com/blog/rethinking-skills-and-prompts-for-gpt-6-astra",
+    "type": "official",
+    "lesson": "AGENTS.md와 Skill은 반복되는 결정 규칙만 담고 불필요한 컨텍스트를 줄인다.",
+    "tags": [
+      "workflow",
+      "agents"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S03",
+    "title": "Unity — Video Game Art Styles",
+    "url": "https://unity.com/blog/game-art-styles-guide",
+    "type": "engine-vendor",
+    "lesson": "미술 스타일별 형태, 색과 일관성 유지 방법. 실제 예시 이미지 링크도 제공한다.",
+    "tags": [
+      "art-style",
+      "graphics"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S04",
+    "title": "Unity — 2D game art style reference",
+    "url": "https://docs.unity.com/en-us/engine/6000.3/manual/unity2d/2d-game-development/2d-game-art-syle-reference",
+    "type": "engine-doc",
+    "lesson": "스프라이트, 픽셀 아트, 벡터 등 2D 표현 선택의 참고. 실제 사례 이미지 원문에서 확인.",
+    "tags": [
+      "art-style",
+      "graphics",
+      "2d"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S05",
+    "title": "Hunicke, LeBlanc, Zubek — MDA: A Formal Approach to Game Design and Game Research",
+    "url": "https://aaai.org/papers/ws04-04-001-mda-a-formal-approach-to-game-design-and-game-research/",
+    "type": "primary-paper",
+    "lesson": "플레이어 경험, 시스템에서 발생하는 행동 패턴, 규칙을 연결해 기획하고 반복 검증한다. MDA에서 Aesthetics는 감정적 경험이지 단순 그림풍이 아니다.",
+    "tags": [
+      "gameplay",
+      "design"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S06",
+    "title": "Meta — Iterative game dev cookbook",
+    "url": "https://dev.meta.ai/docs/cookbook/iterative-game-dev?project_id=1661600634933790&team_id=2096920474558192",
+    "type": "official",
+    "lesson": "공급 에셋 목록과 게임 환경을 명시하고 실제 플레이 및 화면 캡처로 반복 개선한다.",
+    "tags": [
+      "workflow",
+      "gameplay",
+      "qa"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S07",
+    "title": "Microsoft — Xbox Accessibility Guideline 112",
+    "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/112",
+    "type": "official",
+    "lesson": "일관된 포커스 이동, 지원 기기별 탐색, 오류 없이 뒤로 가기 등 UI 사용성 검증의 근거.",
+    "tags": [
+      "ui",
+      "accessibility"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S08",
+    "title": "Microsoft — Xbox Accessibility Guideline 102",
+    "url": "https://learn.microsoft.com/en-us/gaming/accessibility/xbox-accessibility-guidelines/102",
+    "type": "official",
+    "lesson": "텍스트와 중요 시각 요소의 대비, 색 이외의 상태 전달, 선택적 고대비 옵션을 점검.",
+    "tags": [
+      "ui",
+      "accessibility",
+      "graphics"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S09",
+    "title": "Zenva — AI Prompts for Game Development: How to Direct an AI Agent in Godot",
+    "url": "https://gamedevacademy.org/ai-prompts-for-game-development-tutorial/",
+    "type": "practitioner-guide",
+    "lesson": "기존 레이싱 씬의 트랙, 조명, 메뉴를 각각 관찰 가능한 결과로 지시하고 확인하는 튜토리얼.",
+    "tags": [
+      "workflow",
+      "gameplay",
+      "racing"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S10",
+    "title": "Helge Sverre — How I built Artisan Defense with Claude Code agents",
+    "url": "https://helgesver.re/articles/how-i-built-artisan-defense",
+    "type": "creator-devlog",
+    "lesson": "아트 작업을 재현 가능한 작업 단위로 구성하고 코드 검사와 사람의 시각 평가를 분리한 개발 경험.",
+    "tags": [
+      "workflow",
+      "art-style",
+      "qa"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S11",
+    "title": "SproutForge — SHALLOWS: Directing the Agents",
+    "url": "https://sproutforge.itch.io/shallows/devlog/1779552/devlog-1-directing-the-agents",
+    "type": "creator-devlog",
+    "lesson": "설계 정합성, 맵 실제 이동과 막다른 길 등 자동 보행 검증을 활용한 개발자 사례.",
+    "tags": [
+      "workflow",
+      "level-design",
+      "qa"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S12",
+    "title": "SproutForge — SHALLOWS: Where the Agents Stall",
+    "url": "https://sproutforge.itch.io/shallows/devlog/1779567/devlog-3-where-the-agents-stall",
+    "type": "creator-devlog",
+    "lesson": "스타일과 실제 실행 화면의 차이, 복잡한 시각 및 편집기 작업에서 반복과 사람의 판단이 필요했던 사례.",
+    "tags": [
+      "art-style",
+      "qa"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S13",
+    "title": "TheCallofDiamond — The Rejected Hero, Glass Box dev log",
+    "url": "https://thecallofdiamond.itch.io/the-rejected-hero/devlog/1776953/the-rejected-hero-building-a-game-with-an-ai-agent-in-the-open-glass-box-dev-log",
+    "type": "creator-devlog",
+    "lesson": "디자인·개발·자산·검증 역할을 구분하고 애니메이션 타이밍, 화면과 움직임 검사를 했다는 제작자 보고.",
+    "tags": [
+      "workflow",
+      "animation",
+      "qa"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S14",
+    "title": "Barret Blake — Experiments with AI: Building a Roguelike Game",
+    "url": "https://barretblake.dev/posts/development/2026/03/ai-roguelike/",
+    "type": "creator-devlog",
+    "lesson": "초기 모호한 요청에서 던전 스타일, 스프라이트 출처를 정하고 단계마다 화면 확인한 관찰.",
+    "tags": [
+      "workflow",
+      "roguelike",
+      "graphics"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S15",
+    "title": "GDC Vault — Juice It or Lose It",
+    "url": "https://www.gdcvault.com/play/1016487/Juice-It-or-Lose",
+    "type": "creator-talk",
+    "lesson": "게임 피드백·애니메이션·시각 효과를 활용한 손맛 사례. 목적과 가독성에 맞춰 적용.",
+    "tags": [
+      "game-feel",
+      "animation",
+      "feedback"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S16",
+    "title": "Game UI Database",
+    "url": "https://www.gameuidatabase.com/",
+    "type": "reference-library",
+    "lesson": "실제 게임 UI 사례를 종류별로 탐색. 스크린샷은 원 사이트에서 확인하고 복제하지 않는다.",
+    "tags": [
+      "ui",
+      "screenshots"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S17",
+    "title": "Interface In Game",
+    "url": "https://interfaceingame.com/",
+    "type": "reference-library",
+    "lesson": "실제 게임의 HUD·메뉴 등 장르에 맞는 인터페이스를 탐색.",
+    "tags": [
+      "ui",
+      "screenshots"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S18",
+    "title": "GameUIReference",
+    "url": "https://github.com/jacking75/GameUIReference",
+    "type": "companion-repo",
+    "lesson": "게임의 UI가 일반 웹앱처럼 보이지 않도록 장르별 사례와 콘솔 중심 체크리스트를 제공.",
+    "tags": [
+      "ui",
+      "genre"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S19",
+    "title": "Liora Labs — Agentic Speed, Human Control in Game Dev",
+    "url": "https://lioralabs.dev/blog/agentic-speed-human-control/",
+    "type": "creator-devlog",
+    "lesson": "한 번의 거대한 프롬프트보다 반복 사용 가능한 구조와 어휘, 작업별 소유권을 강조하는 개인 경험.",
+    "tags": [
+      "workflow",
+      "design"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S20",
+    "title": "Microsoft Community — From Zero to 16 Games in 2 Hours",
+    "url": "https://techcommunity.microsoft.com/blog/educatordeveloperblog/from-zero-to-16-games-in-2-hours/4492813",
+    "type": "practitioner-guide",
+    "lesson": "게임 유형, 시각 설명, 조작, 규칙, 승패와 점수 같은 필수 요소를 구체화한 학습 사례.",
+    "tags": [
+      "workflow",
+      "gameplay"
+    ],
+    "reviewed": "2026-12-25"
+  }
+]

@@ -1,0 +1,60 @@
+{
+  "createdAt": "2026-12-25",
+  "kind": "generated-concept",
+  "source": "OpenAI image generation; original fictional mountain-village courier scene",
+  "notRuntimeScreenshot": true,
+  "boards": [
+    "styles-a.png",
+    "styles-b.png"
+  ],
+  "panelOrder": [
+    {
+      "panel": "A1",
+      "style": "art-pixel-art"
+    },
+    {
+      "panel": "A2",
+      "style": "art-hand-drawn-2d"
+    },
+    {
+      "panel": "A3",
+      "style": "art-hd-2d"
+    },
+    {
+      "panel": "A4",
+      "style": "art-low-poly"
+    },
+    {
+      "panel": "A5",
+      "style": "art-anime-cel-shaded"
+    },
+    {
+      "panel": "A6",
+      "style": "art-stylized-painterly-3d"
+    },
+    {
+      "panel": "B1",
+      "style": "art-realistic-pbr"
+    },
+    {
+      "panel": "B2",
+      "style": "art-psx-retro-3d"
+    },
+    {
+      "panel": "B3",
+      "style": "art-watercolor-storybook"
+    },
+    {
+      "panel": "B4",
+      "style": "art-comic-book"
+    },
+    {
+      "panel": "B5",
+      "style": "art-clay-stop-motion"
+    },
+    {
+      "panel": "B6",
+      "style": "art-minimalist-vector"
+    }
+  ]
+}

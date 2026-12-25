@@ -1,0 +1,1337 @@
+{
+  "schemaVersion": 1,
+  "language": "ko-KR (English aliases)",
+  "entries": [
+    {
+      "id": "art-pixel-art",
+      "title": "픽셀 아트 / Pixel Art",
+      "category": "art-style",
+      "summary": "정수 확대되는 픽셀 격자, 제한 팔레트와 단계별 명암, 또렷한 실루엣.",
+      "keywords": [
+        "pixel",
+        "16bit",
+        "8bit",
+        "sprite",
+        "도트",
+        "픽셀",
+        "레트로"
+      ],
+      "path": "art-styles/pixel-art.md",
+      "visuals": [
+        {
+          "path": "assets/visual-atlas/styles-a.png",
+          "panel": "A1",
+          "type": "generated-concept"
+        }
+      ],
+      "sources": [
+        "S03",
+        "S04"
+      ],
+      "related": [
+        "guide-visual-direction",
+        "guide-reference-evidence",
+        "guide-assets-animation"
+      ]
+    },
+    {
+      "id": "art-hand-drawn-2d",
+      "title": "손그림 2D / Hand-drawn 2D",
+      "category": "art-style",
+      "summary": "유기적인 선, 일정한 선 두께와 형태의 변형, 채색 방식이 통일된 배경과 캐릭터.",
+      "keywords": [
+        "hand drawn",
+        "ink",
+        "2d",
+        "frame by frame",
+        "손그림",
+        "애니메이션",
+        "선화"
+      ],
+      "path": "art-styles/hand-drawn-2d.md",
+      "visuals": [
+        {
+          "path": "assets/visual-atlas/styles-a.png",
+          "panel": "A2",
+          "type": "generated-concept"
+        }
+      ],
+      "sources": [
+        "S03",
+        "S04"
+      ],
+      "related": [
+        "guide-visual-direction",
+        "guide-reference-evidence",
+        "guide-assets-animation"
+      ]
+    },
+    {
+      "id": "art-hd-2d",
+      "title": "HD-2D / Pixel sprites in 3D",
+      "category": "art-style",
+      "summary": "픽셀 스프라이트와 3D 공간·입체광원·원근이 함께 존재하는 모습.",
+      "keywords": [
+        "hd2d",
+        "hd-2d",
+        "2.5d",
+        "pixel sprite",
+        "3d environment",
+        "도트캐릭터",
+        "입체배경"
+      ],
+      "path": "art-styles/hd-2d.md",
+      "visuals": [
+        {
+          "path": "assets/visual-atlas/styles-a.png",
+          "panel": "A3",
+          "type": "generated-concept"
+        }
+      ],
+      "sources": [
+        "S03",
+        "S04"
+      ],
+      "related": [
+        "guide-visual-direction",
+        "guide-reference-evidence",
+        "guide-assets-animation"
+      ]
+    },
+    {
+      "id": "art-low-poly",
+      "title": "로우폴리 / Low-poly 3D",
+      "category": "art-style",
+      "summary": "큰 면과 기하학적 형태로 읽히는 물체, 단순한 색 대비, 실루엣 중심.",
+      "keywords": [
+        "lowpoly",
+        "low-poly",
+        "flat shaded",
+        "faceted",
+        "로우폴리",
+        "단순다각형"
+      ],
+      "path": "art-styles/low-poly.md",
+      "visuals": [
+        {
+          "path": "assets/visual-atlas/styles-a.png",
+          "panel": "A4",
+          "type": "generated-concept"
+        }
+      ],
+      "sources": [
+        "S03"
+      ],
+      "related": [
+        "guide-visual-direction",
+        "guide-reference-evidence",
+        "guide-assets-animation"
+      ]
+    },
+    {
+      "id": "art-anime-cel-shaded",
+      "title": "애니메이션 셀 셰이딩 / Anime Toon 3D",
+      "category": "art-style",
+      "summary": "명확한 명암 경계, 정리된 실루엣, 선택적인 윤곽과 의도적인 색면.",
+      "keywords": [
+        "anime",
+        "toon",
+        "cel-shaded",
+        "cel shading",
+        "anime style",
+        "애니풍",
+        "셀채색",
+        "툰셰이딩"
+      ],
+      "path": "art-styles/anime-cel-shaded.md",
+      "visuals": [
+        {
+          "path": "assets/visual-atlas/styles-a.png",
+          "panel": "A5",
+          "type": "generated-concept"
+        }
+      ],
+      "sources": [
+        "S03"
+      ],
+      "related": [
+        "guide-visual-direction",
+        "guide-reference-evidence",
+        "guide-assets-animation"
+      ]
+    },
+    {
+      "id": "art-stylized-painterly-3d",
+      "title": "스타일화 페인터리 3D / Stylized Painterly",
+      "category": "art-style",
+      "summary": "과장된 형태와 손으로 칠한 듯한 질감, 색온도와 조명으로 읽히는 부드러운 깊이.",
+      "keywords": [
+        "stylized",
+        "painterly",
+        "hand-painted",
+        "sculpted",
+        "스타일화",
+        "페인터리",
+        "핸드페인팅"
+      ],
+      "path": "art-styles/stylized-painterly-3d.md",
+      "visuals": [
+        {
+          "path": "assets/visual-atlas/styles-a.png",
+          "panel": "A6",
+          "type": "generated-concept"
+        }
+      ],
+      "sources": [
+        "S03",
+        "S12"
+      ],
+      "related": [
+        "guide-visual-direction",
+        "guide-reference-evidence",
+        "guide-assets-animation"
+      ]
+    },
+    {
+      "id": "art-realistic-pbr",
+      "title": "사실적 PBR / Realistic 3D",
+      "category": "art-style",
+      "summary": "설득력 있는 실제 크기·재질·거칠기·광원의 일관성과 자연스러운 그림자.",
+      "keywords": [
+        "realistic",
+        "photoreal",
+        "pbr",
+        "physical",
+        "실사",
+        "리얼리스틱",
+        "사실적"
+      ],
+      "path": "art-styles/realistic-pbr.md",
+      "visuals": [
+        {
+          "path": "assets/visual-atlas/styles-b.png",
+          "panel": "B1",
+          "type": "generated-concept"
+        }
+      ],
+      "sources": [
+        "S03",
+        "S12"
+      ],
+      "related": [
+        "guide-visual-direction",
+        "guide-reference-evidence",
+        "guide-assets-animation"
+      ]
+    },
+    {
+      "id": "art-psx-retro-3d",
+      "title": "PS1풍 레트로 3D / Retro Low-res",
+      "category": "art-style",
+      "summary": "제한 해상도, 적은 다각형과 저해상도 텍스처, 의도적으로 거친 색감.",
+      "keywords": [
+        "psx",
+        "ps1",
+        "retro 3d",
+        "low res",
+        "affine",
+        "플스1",
+        "레트로3d",
+        "저해상도"
+      ],
+      "path": "art-styles/psx-retro-3d.md",
+      "visuals": [
+        {
+          "path": "assets/visual-atlas/styles-b.png",
+          "panel": "B2",
+          "type": "generated-concept"
+        }
+      ],
+      "sources": [
+        "S03"
+      ],
+      "related": [
+        "guide-visual-direction",
+        "guide-reference-evidence",
+        "guide-assets-animation"
+      ]
+    },
+    {
+      "id": "art-watercolor-storybook",
+      "title": "수채화 스토리북 / Watercolor",
+      "category": "art-style",
+      "summary": "투명한 물감 겹침, 부드러운 경계·종이 결, 맑은 색면.",
+      "keywords": [
+        "watercolor",
+        "storybook",
+        "paper",
+        "wash",
+        "수채화",
+        "동화",
+        "종이질감"
+      ],
+      "path": "art-styles/watercolor-storybook.md",
+      "visuals": [
+        {
+          "path": "assets/visual-atlas/styles-b.png",
+          "panel": "B3",
+          "type": "generated-concept"
+        }
+      ],
+      "sources": [
+        "S03",
+        "S04"
+      ],
+      "related": [
+        "guide-visual-direction",
+        "guide-reference-evidence",
+        "guide-assets-animation"
+      ]
+    },
+    {
+      "id": "art-comic-book",
+      "title": "코믹북 / Graphic Novel",
+      "category": "art-style",
+      "summary": "굵은 잉크, 명암의 큰 덩어리와 선택적인 해칭·하프톤.",
+      "keywords": [
+        "comic",
+        "ink",
+        "halftone",
+        "graphic novel",
+        "만화",
+        "코믹북",
+        "망점"
+      ],
+      "path": "art-styles/comic-book.md",
+      "visuals": [
+        {
+          "path": "assets/visual-atlas/styles-b.png",
+          "panel": "B4",
+          "type": "generated-concept"
+        }
+      ],
+      "sources": [
+        "S03",
+        "S08"
+      ],
+      "related": [
+        "guide-visual-direction",
+        "guide-reference-evidence",
+        "guide-assets-animation"
+      ]
+    },
+    {
+      "id": "art-clay-stop-motion",
+      "title": "클레이·스톱모션풍 / Clay Miniature",
+      "category": "art-style",
+      "summary": "손으로 만든 듯한 질감, 미세한 표면 굴곡과 장난감 크기 조명.",
+      "keywords": [
+        "clay",
+        "stop motion",
+        "miniature",
+        "plasticine",
+        "클레이",
+        "점토",
+        "미니어처"
+      ],
+      "path": "art-styles/clay-stop-motion.md",
+      "visuals": [
+        {
+          "path": "assets/visual-atlas/styles-b.png",
+          "panel": "B5",
+          "type": "generated-concept"
+        }
+      ],
+      "sources": [
+        "S03"
+      ],
+      "related": [
+        "guide-visual-direction",
+        "guide-reference-evidence",
+        "guide-assets-animation"
+      ]
+    },
+    {
+      "id": "art-minimalist-vector",
+      "title": "미니멀 벡터 / Minimalist Flat",
+      "category": "art-style",
+      "summary": "큰 기하형, 제한 색상, 여백과 형태 우선의 시각 언어.",
+      "keywords": [
+        "minimalist",
+        "vector",
+        "flat",
+        "geometric",
+        "미니멀",
+        "벡터",
+        "평면"
+      ],
+      "path": "art-styles/minimalist-vector.md",
+      "visuals": [
+        {
+          "path": "assets/visual-atlas/styles-b.png",
+          "panel": "B6",
+          "type": "generated-concept"
+        }
+      ],
+      "sources": [
+        "S04",
+        "S08"
+      ],
+      "related": [
+        "guide-visual-direction",
+        "guide-reference-evidence",
+        "guide-assets-animation"
+      ]
+    },
+    {
+      "id": "genre-arcade-racing",
+      "title": "아케이드 레이싱 / Arcade Racing",
+      "category": "genre",
+      "summary": "출발→코너의 라인 선택→드리프트/부스트→추월→결승. 운전 조작에 즉시 반응하는 쾌감.",
+      "keywords": [
+        "racing",
+        "레이싱",
+        "arcade",
+        "drift",
+        "드리프트",
+        "boost",
+        "속도감"
+      ],
+      "path": "genres/arcade-racing.md",
+      "visuals": [],
+      "sources": [
+        "S05",
+        "S06",
+        "S18"
+      ],
+      "related": [
+        "guide-gameplay-loop",
+        "guide-camera-control",
+        "guide-console-ui-ux",
+        "guide-agent-verification"
+      ]
+    },
+    {
+      "id": "genre-simulation-racing",
+      "title": "시뮬레이션 레이싱 / Sim Racing",
+      "category": "genre",
+      "summary": "연습→브레이킹 포인트→정확한 라인→랩 타임 개선.",
+      "keywords": [
+        "racing",
+        "simulation",
+        "sim",
+        "레이싱",
+        "시뮬레이션",
+        "vehicle physics"
+      ],
+      "path": "genres/simulation-racing.md",
+      "visuals": [],
+      "sources": [
+        "S05",
+        "S06",
+        "S18"
+      ],
+      "related": [
+        "guide-gameplay-loop",
+        "guide-camera-control",
+        "guide-console-ui-ux",
+        "guide-agent-verification"
+      ]
+    },
+    {
+      "id": "genre-sports",
+      "title": "스포츠 / Sports",
+      "category": "genre",
+      "summary": "공간과 타이밍을 판단→패스/슛/스윙→수비/교환→득점→다음 상황.",
+      "keywords": [
+        "sports",
+        "football",
+        "soccer",
+        "tennis",
+        "축구",
+        "테니스",
+        "스포츠"
+      ],
+      "path": "genres/sports.md",
+      "visuals": [],
+      "sources": [
+        "S05",
+        "S06",
+        "S18"
+      ],
+      "related": [
+        "guide-gameplay-loop",
+        "guide-camera-control",
+        "guide-console-ui-ux",
+        "guide-agent-verification"
+      ]
+    },
+    {
+      "id": "genre-fps",
+      "title": "1인칭 슈터 / FPS",
+      "category": "genre",
+      "summary": "이동→시야/목표 판단→게임 내 교전→위치 변경 또는 재진입→목표 달성.",
+      "keywords": [
+        "fps",
+        "first person",
+        "shooter",
+        "슈팅",
+        "1인칭",
+        "멀티플레이",
+        "arena"
+      ],
+      "path": "genres/fps.md",
+      "visuals": [],
+      "sources": [
+        "S05",
+        "S06",
+        "S18"
+      ],
+      "related": [
+        "guide-gameplay-loop",
+        "guide-camera-control",
+        "guide-console-ui-ux",
+        "guide-agent-verification"
+      ]
+    },
+    {
+      "id": "genre-third-person-action",
+      "title": "3인칭 액션 / Third-person Action",
+      "category": "genre",
+      "summary": "이동→공간 확인→회피/공격 행동→피드백→다음 선택.",
+      "keywords": [
+        "tps",
+        "third person",
+        "over shoulder",
+        "액션",
+        "3인칭",
+        "combat"
+      ],
+      "path": "genres/third-person-action.md",
+      "visuals": [],
+      "sources": [
+        "S05",
+        "S06",
+        "S18"
+      ],
+      "related": [
+        "guide-gameplay-loop",
+        "guide-camera-control",
+        "guide-console-ui-ux",
+        "guide-agent-verification"
+      ]
+    },
+    {
+      "id": "genre-platformer",
+      "title": "플랫포머 / Platformer",
+      "category": "genre",
+      "summary": "관찰→점프/이동→착지→장애물 극복→체크포인트.",
+      "keywords": [
+        "platformer",
+        "jump",
+        "side scrolling",
+        "횡스크롤",
+        "점프",
+        "플랫포머"
+      ],
+      "path": "genres/platformer.md",
+      "visuals": [],
+      "sources": [
+        "S05",
+        "S06",
+        "S18"
+      ],
+      "related": [
+        "guide-gameplay-loop",
+        "guide-camera-control",
+        "guide-console-ui-ux",
+        "guide-agent-verification"
+      ]
+    },
+    {
+      "id": "genre-action-rpg",
+      "title": "액션 RPG / ARPG",
+      "category": "genre",
+      "summary": "탐색→전투와 자원 판단→보상→능력/장비 선택→다음 도전.",
+      "keywords": [
+        "rpg",
+        "arpg",
+        "action rpg",
+        "isometric",
+        "액션rpg",
+        "액션RPG",
+        "쿼터뷰"
+      ],
+      "path": "genres/action-rpg.md",
+      "visuals": [],
+      "sources": [
+        "S05",
+        "S06",
+        "S18"
+      ],
+      "related": [
+        "guide-gameplay-loop",
+        "guide-camera-control",
+        "guide-console-ui-ux",
+        "guide-agent-verification"
+      ]
+    },
+    {
+      "id": "genre-roguelike",
+      "title": "로그라이크·로그라이트 / Roguelike",
+      "category": "genre",
+      "summary": "런 시작→위험·보상 선택→조합 구성→실패 또는 클리어→새로운 런.",
+      "keywords": [
+        "roguelike",
+        "roguelite",
+        "로그라이크",
+        "로그라이트",
+        "seed",
+        "procedural"
+      ],
+      "path": "genres/roguelike.md",
+      "visuals": [],
+      "sources": [
+        "S05",
+        "S06",
+        "S18"
+      ],
+      "related": [
+        "guide-gameplay-loop",
+        "guide-camera-control",
+        "guide-console-ui-ux",
+        "guide-agent-verification"
+      ]
+    },
+    {
+      "id": "genre-strategy",
+      "title": "전략 / Strategy",
+      "category": "genre",
+      "summary": "정보 파악→자원/배치/명령→상호작용→결과에 맞추어 다음 계획.",
+      "keywords": [
+        "strategy",
+        "rts",
+        "tbs",
+        "tactics",
+        "전략",
+        "전술",
+        "실시간전략",
+        "턴제"
+      ],
+      "path": "genres/strategy.md",
+      "visuals": [],
+      "sources": [
+        "S05",
+        "S06",
+        "S18"
+      ],
+      "related": [
+        "guide-gameplay-loop",
+        "guide-camera-control",
+        "guide-console-ui-ux",
+        "guide-agent-verification"
+      ]
+    },
+    {
+      "id": "genre-management-sim",
+      "title": "경영·생활 시뮬레이션 / Management Sim",
+      "category": "genre",
+      "summary": "계획→시설/일정/자원 배분→결과 관찰→개선·확장.",
+      "keywords": [
+        "simulation",
+        "management",
+        "tycoon",
+        "cozy",
+        "경영",
+        "생활",
+        "시뮬레이션"
+      ],
+      "path": "genres/management-sim.md",
+      "visuals": [],
+      "sources": [
+        "S05",
+        "S06",
+        "S18"
+      ],
+      "related": [
+        "guide-gameplay-loop",
+        "guide-camera-control",
+        "guide-console-ui-ux",
+        "guide-agent-verification"
+      ]
+    },
+    {
+      "id": "genre-puzzle",
+      "title": "퍼즐 / Puzzle",
+      "category": "genre",
+      "summary": "관찰→규칙 추론→선택→결과 확인→해결/새 시도.",
+      "keywords": [
+        "puzzle",
+        "logic",
+        "match",
+        "퍼즐",
+        "논리",
+        "매치"
+      ],
+      "path": "genres/puzzle.md",
+      "visuals": [],
+      "sources": [
+        "S05",
+        "S06",
+        "S18"
+      ],
+      "related": [
+        "guide-gameplay-loop",
+        "guide-camera-control",
+        "guide-console-ui-ux",
+        "guide-agent-verification"
+      ]
+    },
+    {
+      "id": "genre-rhythm",
+      "title": "리듬 게임 / Rhythm",
+      "category": "genre",
+      "summary": "패턴 읽기→입력 타이밍→판정 피드백→연속 성공 및 난이도 변화.",
+      "keywords": [
+        "rhythm",
+        "music",
+        "note",
+        "리듬게임",
+        "노트",
+        "판정"
+      ],
+      "path": "genres/rhythm.md",
+      "visuals": [],
+      "sources": [
+        "S05",
+        "S06",
+        "S18"
+      ],
+      "related": [
+        "guide-gameplay-loop",
+        "guide-camera-control",
+        "guide-console-ui-ux",
+        "guide-agent-verification"
+      ]
+    },
+    {
+      "id": "genre-open-world",
+      "title": "오픈월드·탐험 / Open World",
+      "category": "genre",
+      "summary": "관심 지점 발견→경로 판단→이동→발견/과제→다음 지점.",
+      "keywords": [
+        "open world",
+        "exploration",
+        "sandbox",
+        "오픈월드",
+        "탐험",
+        "샌드박스"
+      ],
+      "path": "genres/open-world.md",
+      "visuals": [],
+      "sources": [
+        "S05",
+        "S06",
+        "S18"
+      ],
+      "related": [
+        "guide-gameplay-loop",
+        "guide-camera-control",
+        "guide-console-ui-ux",
+        "guide-agent-verification"
+      ]
+    },
+    {
+      "id": "genre-survival-horror",
+      "title": "생존·호러 / Survival Horror",
+      "category": "genre",
+      "summary": "탐색→위험 판단→회피/자원 선택→안전 지점→더 높은 긴장.",
+      "keywords": [
+        "horror",
+        "survival",
+        "stealth",
+        "호러",
+        "생존",
+        "잠입"
+      ],
+      "path": "genres/survival-horror.md",
+      "visuals": [],
+      "sources": [
+        "S05",
+        "S06",
+        "S18"
+      ],
+      "related": [
+        "guide-gameplay-loop",
+        "guide-camera-control",
+        "guide-console-ui-ux",
+        "guide-agent-verification"
+      ]
+    },
+    {
+      "id": "genre-visual-novel",
+      "title": "비주얼 노벨·서사 / Visual Novel",
+      "category": "genre",
+      "summary": "장면 이해→선택→결과→새 정보/갈림길.",
+      "keywords": [
+        "visual novel",
+        "narrative",
+        "dialogue",
+        "비주얼노벨",
+        "서사",
+        "대화"
+      ],
+      "path": "genres/visual-novel.md",
+      "visuals": [],
+      "sources": [
+        "S05",
+        "S06",
+        "S18"
+      ],
+      "related": [
+        "guide-gameplay-loop",
+        "guide-camera-control",
+        "guide-console-ui-ux",
+        "guide-agent-verification"
+      ]
+    },
+    {
+      "id": "genre-fighting",
+      "title": "대전 격투 / Fighting",
+      "category": "genre",
+      "summary": "거리/타이밍 판단→기본기·방어·반격 선택→라운드 승패.",
+      "keywords": [
+        "fighting",
+        "versus",
+        "combo",
+        "격투",
+        "대전",
+        "콤보"
+      ],
+      "path": "genres/fighting.md",
+      "visuals": [],
+      "sources": [
+        "S05",
+        "S06",
+        "S18"
+      ],
+      "related": [
+        "guide-gameplay-loop",
+        "guide-camera-control",
+        "guide-console-ui-ux",
+        "guide-agent-verification"
+      ]
+    },
+    {
+      "id": "guide-request-framework",
+      "title": "게임 개발 요청의 기본 구조",
+      "category": "workflow",
+      "summary": "\"재미있는 게임, 좋은 그래픽\"은 의도이지 실행 명세가 아니다. 원하는 플레이 경험 → 그 경험을 만드는 행동/규칙 → 화면과 조작의 결과 → 어떤 상태에서 확인할지 순서로 좁힌다. MDA 원리는 [S05](../sources/README.md#s05)를 참고했다. 감정적 체험은 자동화가 판정할 수 없으므로 사람의 플레이",
+      "keywords": [
+        "prompt",
+        "request",
+        "brief",
+        "하네스",
+        "프롬프트",
+        "기획",
+        "요청",
+        "요구사항",
+        "검증"
+      ],
+      "path": "guides/request-framework.md",
+      "visuals": [],
+      "sources": [
+        "S01",
+        "S02",
+        "S05",
+        "S06",
+        "S09",
+        "S20"
+      ],
+      "related": []
+    },
+    {
+      "id": "guide-visual-direction",
+      "title": "그래픽 방향을 정확하게 요청하는 법",
+      "category": "graphics",
+      "summary": "[시각 스타일 비교표](../assets/visual-atlas/README.md)에서 같은 장면의 12가지 표현을 확인한다. 예시 그림은 구현의 목표를 소통하기 위한 콘셉트 이미지이며 실제 엔진 캡처가 아니다.",
+      "keywords": [
+        "graphic",
+        "art direction",
+        "visual",
+        "style",
+        "그래픽",
+        "그림풍",
+        "화풍",
+        "비주얼",
+        "모델링",
+        "조명"
+      ],
+      "path": "guides/visual-direction.md",
+      "visuals": [],
+      "sources": [
+        "S03",
+        "S04",
+        "S08",
+        "S12"
+      ],
+      "related": []
+    },
+    {
+      "id": "guide-gameplay-loop",
+      "title": "게임플레이와 규칙, 손맛",
+      "category": "gameplay",
+      "summary": "1. 동사: 이동, 점프, 패스, 배치, 조립, 선택 등 사용자가 실제로 하는 일.",
+      "keywords": [
+        "gameplay",
+        "core loop",
+        "mda",
+        "game feel",
+        "게임플레이",
+        "루프",
+        "손맛",
+        "규칙",
+        "승패",
+        "난이도"
+      ],
+      "path": "guides/gameplay-loop.md",
+      "visuals": [],
+      "sources": [
+        "S05",
+        "S06",
+        "S15"
+      ],
+      "related": []
+    },
+    {
+      "id": "guide-camera-control",
+      "title": "카메라·시점·조작",
+      "category": "camera",
+      "summary": "- 같은 시작 위치/해상도/카메라 각도에서 캡처하고 캐릭터와 주요 대상이 화면에서 차지하는 비율을 기록한다.",
+      "keywords": [
+        "camera",
+        "fov",
+        "orthographic",
+        "first person",
+        "third person",
+        "top down",
+        "isometric",
+        "chase",
+        "카메라",
+        "시점",
+        "조작",
+        "쿼터뷰"
+      ],
+      "path": "guides/camera-control.md",
+      "visuals": [],
+      "sources": [
+        "S06",
+        "S13"
+      ],
+      "related": []
+    },
+    {
+      "id": "guide-console-ui-ux",
+      "title": "게임다운 UI/UX와 콘솔 조작",
+      "category": "ui",
+      "summary": "웹으로 구현해도 게임의 UI와 UX가 되어야 한다. [GameUIReference](https://github.com/jacking75/GameUIReference)의 장르별 검사 및 콘솔 중심 체크리스트는 이 가이드와 함께 사용한다.",
+      "keywords": [
+        "ui",
+        "ux",
+        "hud",
+        "menu",
+        "console",
+        "controller",
+        "accessibility",
+        "게임ui",
+        "게임UI",
+        "콘솔",
+        "웹앱",
+        "포커스",
+        "접근성"
+      ],
+      "path": "guides/console-ui-ux.md",
+      "visuals": [],
+      "sources": [
+        "S07",
+        "S08",
+        "S16",
+        "S17",
+        "S18"
+      ],
+      "related": []
+    },
+    {
+      "id": "guide-assets-animation",
+      "title": "캐릭터 모델·텍스처·애니메이션",
+      "category": "animation",
+      "summary": "참고 사진이나 원화를 그대로 붙인 모습이 아니라, 사진과 같은 인물·사물의 **3D 형상**을 만든다. ",
+      "keywords": [
+        "model",
+        "mesh",
+        "texture",
+        "rig",
+        "animation",
+        "avatar",
+        "3d",
+        "캐릭터",
+        "모델링",
+        "텍스처",
+        "리깅",
+        "애니메이션",
+        "동작"
+      ],
+      "path": "guides/assets-animation.md",
+      "visuals": [],
+      "sources": [
+        "S03",
+        "S10",
+        "S13"
+      ],
+      "related": []
+    },
+    {
+      "id": "guide-level-world",
+      "title": "레벨·맵·세계·콘텐츠 요청",
+      "category": "level-design",
+      "summary": "- 플레이 경로: 시작 지점→목표와 단서→첫 도전→보상/선택→종점. 필요한 우회·리스크 경로.",
+      "keywords": [
+        "level",
+        "map",
+        "world",
+        "environment",
+        "layout",
+        "level design",
+        "레벨",
+        "맵",
+        "월드",
+        "지형",
+        "오픈월드",
+        "랜드마크"
+      ],
+      "path": "guides/level-world.md",
+      "visuals": [],
+      "sources": [
+        "S05",
+        "S11"
+      ],
+      "related": []
+    },
+    {
+      "id": "guide-sound-feedback",
+      "title": "사운드·이펙트·피드백",
+      "category": "feedback",
+      "summary": "게임 스타일에 맞는 사운드와 연출을 사건 단위로 요청한다. 보호된 게임 음악, 멜로디, 음원을 복제하지 않는다. 원본 소리 또는 사용 권한이 있는 자산을 사용한다.",
+      "keywords": [
+        "sound",
+        "audio",
+        "sfx",
+        "feedback",
+        "vfx",
+        "juice",
+        "사운드",
+        "음악",
+        "효과음",
+        "타격감",
+        "이펙트"
+      ],
+      "path": "guides/sound-feedback.md",
+      "visuals": [],
+      "sources": [
+        "S15",
+        "S08"
+      ],
+      "related": []
+    },
+    {
+      "id": "guide-performance-quality",
+      "title": "성능·품질 목표·프로파일링",
+      "category": "qa",
+      "summary": "\"최적화가 아주 잘 된 게임\"을 요청할 때 기준 PC·목표 해상도·품질·실제 업무량·측정법을 고정한다. 기존 엔진의 구조 변경은 필요성이 입증된 경우로 한정한다.",
+      "keywords": [
+        "performance",
+        "p99",
+        "frame time",
+        "optimization",
+        "profiling",
+        "성능",
+        "최적화",
+        "프레임",
+        "렌더링",
+        "메모리"
+      ],
+      "path": "guides/performance-quality.md",
+      "visuals": [],
+      "sources": [],
+      "related": []
+    },
+    {
+      "id": "guide-reference-evidence",
+      "title": "스크린샷·영상 레퍼런스 → 구현 요구",
+      "category": "workflow",
+      "summary": "기존 게임의 화면이나 영상은 \"그대로 만들어\"가 아닌 **어떤 원리를 적용할지** 전달하는 자료다. 공개적이고 사용 권한을 가진 자료만 참고하며 재배포 가능한 권리를 확인한다.",
+      "keywords": [
+        "reference",
+        "screenshot",
+        "video",
+        "comparison",
+        "evidence",
+        "레퍼런스",
+        "스샷",
+        "스크린샷",
+        "영상",
+        "비교",
+        "근거"
+      ],
+      "path": "guides/reference-evidence.md",
+      "visuals": [],
+      "sources": [
+        "S03",
+        "S06",
+        "S12",
+        "S16",
+        "S17"
+      ],
+      "related": []
+    },
+    {
+      "id": "guide-agent-verification",
+      "title": "에이전트 자체 검증과 사람의 플레이테스트",
+      "category": "qa",
+      "summary": "2. Functional: 입력→게임 상태 변경→결과의 실제 동작. 실패하는 대조군과 물리적 입력장치 검증 구분.",
+      "keywords": [
+        "qa",
+        "playtest",
+        "verification",
+        "test",
+        "acceptance",
+        "screenshot",
+        "evidence",
+        "검증",
+        "테스트",
+        "플레이테스트",
+        "합격기준"
+      ],
+      "path": "guides/agent-verification.md",
+      "visuals": [],
+      "sources": [
+        "S01",
+        "S10",
+        "S11",
+        "S13"
+      ],
+      "related": []
+    },
+    {
+      "id": "template-game-brief",
+      "title": "게임 개발 브리프 / 신규 게임",
+      "category": "template",
+      "summary": "게임 개발 브리프 / 신규 게임",
+      "keywords": [
+        "brief",
+        "game design",
+        "game prompt",
+        "기획서",
+        "신작",
+        "게임요청",
+        "프롬프트"
+      ],
+      "path": "templates/game-brief.md",
+      "visuals": [],
+      "sources": [],
+      "related": [
+        "guide-request-framework",
+        "guide-agent-verification"
+      ]
+    },
+    {
+      "id": "template-visual-brief",
+      "title": "그래픽 스타일 브리프",
+      "category": "template",
+      "summary": "그래픽 스타일 브리프",
+      "keywords": [
+        "art brief",
+        "graphics",
+        "스타일브리프",
+        "미술",
+        "화풍",
+        "그래픽",
+        "모델링"
+      ],
+      "path": "templates/visual-brief.md",
+      "visuals": [],
+      "sources": [],
+      "related": [
+        "guide-request-framework",
+        "guide-agent-verification"
+      ]
+    },
+    {
+      "id": "template-change-request",
+      "title": "기존 게임 수정 요청서",
+      "category": "template",
+      "summary": "기존 게임 수정 요청서",
+      "keywords": [
+        "change",
+        "revise",
+        "fix",
+        "수정",
+        "변경",
+        "개선",
+        "기존게임",
+        "프롬프트"
+      ],
+      "path": "templates/change-request.md",
+      "visuals": [],
+      "sources": [],
+      "related": [
+        "guide-request-framework",
+        "guide-agent-verification"
+      ]
+    },
+    {
+      "id": "template-reference-card",
+      "title": "관찰 근거 카드 / Evidence",
+      "category": "template",
+      "summary": "관찰 근거 카드 / Evidence",
+      "keywords": [
+        "reference",
+        "evidence",
+        "video",
+        "screenshot",
+        "레퍼런스",
+        "영상",
+        "스샷",
+        "근거"
+      ],
+      "path": "templates/reference-card.md",
+      "visuals": [],
+      "sources": [],
+      "related": [
+        "guide-request-framework",
+        "guide-agent-verification"
+      ]
+    },
+    {
+      "id": "template-verification-report",
+      "title": "게임 검증 보고서",
+      "category": "template",
+      "summary": "게임 검증 보고서",
+      "keywords": [
+        "verification",
+        "report",
+        "playtest",
+        "test",
+        "validation",
+        "검증보고서",
+        "테스트",
+        "플레이테스트"
+      ],
+      "path": "templates/verification-report.md",
+      "visuals": [],
+      "sources": [],
+      "related": [
+        "guide-request-framework",
+        "guide-agent-verification"
+      ]
+    },
+    {
+      "id": "example-racing-vertical-slice",
+      "title": "예시: 아케이드 레이싱 수직 조각",
+      "category": "example",
+      "summary": "예시: 아케이드 레이싱 수직 조각",
+      "keywords": [
+        "racing",
+        "arcade",
+        "racer",
+        "drift",
+        "레이싱",
+        "예제",
+        "수직조각",
+        "드리프트"
+      ],
+      "path": "examples/racing-vertical-slice.md",
+      "visuals": [],
+      "sources": [],
+      "related": [
+        "guide-request-framework",
+        "guide-agent-verification"
+      ]
+    },
+    {
+      "id": "example-character-model-revision",
+      "title": "예시: 인물 3D 모델 조형 개선",
+      "category": "example",
+      "summary": "예시: 인물 3D 모델 조형 개선",
+      "keywords": [
+        "character",
+        "model",
+        "photo",
+        "texture",
+        "인물",
+        "3d",
+        "캐릭터",
+        "모델링",
+        "사진",
+        "텍스처",
+        "괴물"
+      ],
+      "path": "examples/character-model-revision.md",
+      "visuals": [],
+      "sources": [],
+      "related": [
+        "guide-request-framework",
+        "guide-agent-verification"
+      ]
+    },
+    {
+      "id": "example-ui-only-prototype",
+      "title": "예시: 콘솔풍 FPS UI 전용 샘플",
+      "category": "example",
+      "summary": "예시: 콘솔풍 FPS UI 전용 샘플",
+      "keywords": [
+        "fps",
+        "ui",
+        "ux",
+        "console",
+        "hud",
+        "샘플",
+        "콘솔",
+        "웹앱",
+        "FPS"
+      ],
+      "path": "examples/ui-only-prototype.md",
+      "visuals": [],
+      "sources": [],
+      "related": [
+        "guide-request-framework",
+        "guide-agent-verification"
+      ]
+    },
+    {
+      "id": "example-football-camera",
+      "title": "예시: 스포츠 카메라와 연출 개선",
+      "category": "example",
+      "summary": "예시: 스포츠 카메라와 연출 개선",
+      "keywords": [
+        "football",
+        "sports",
+        "camera",
+        "ball",
+        "축구",
+        "스포츠",
+        "카메라",
+        "공",
+        "연출",
+        "영상"
+      ],
+      "path": "examples/football-camera.md",
+      "visuals": [],
+      "sources": [],
+      "related": [
+        "guide-request-framework",
+        "guide-agent-verification"
+      ]
+    }
+  ]
+}
