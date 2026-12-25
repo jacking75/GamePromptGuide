@@ -35,6 +35,14 @@ python tools/search.py --id art-anime-cel-shaded
 
 **평가 리뷰 (2026-12-25):** [누락 및 평가 근거 보고서](reviews/graphics-coverage-2026-12-25.md). 59개 게임의 시상·전문가 선정/리뷰 근거를 연결했다. 나머지는 일반 표현 참고작. `python tools/search.py "lighting" --category game-reference --recognition technical-selection` 또는 `--recognition any`로 검색한다. [2023 기준작](game-references/gallery-2023.md).
 
+## 셰이더(쉐이더) 선택 및 구현 가이드 · 36종
+
+원하는 그래픽 표현에 따라 기본 재질, 정점/표면 셰이더, 화면 후처리, 렌더러 기능, compute를 구분한다. 36종 카드마다 언제 사용하고 어떻게 요청할지, 입력/파라미터, 실제 검수 조건과 성능·fallback을 제공한다.
+
+- [전체 셰이더 선택표](shaders/README.md) · [장르별 조합](shaders/request-recipes.md) · [엔진별 구현](shaders/engine-mapping.md) · [검수·성능](shaders/qa-and-performance.md)
+- [셰이더 요청 템플릿](templates/shader-brief.md) · [실행 가능한 GLSL 16종 비교](examples/shader-lab/README.md)
+- AI 검색: `python tools/search.py "toon" --category shader`, `python tools/search.py "wetness" --category shader`
+
 ## 그래픽 스타일 비교 (12종)
 
 같은 풍경의 표현을 바꾸어 시각 용어를 직관적으로 이해하기 위한 AI 생성 콘셉트 시안이다. **실제 게임·엔진 스크린샷이 아니다.** 12가지 스타일 각각에 대응하는 출시 게임의 공식 스크린샷· 미술 사례는 [시각 아틀라스 안내](assets/visual-atlas/README.md)에서 공식 원문 및 게임 화면 레퍼런스 사이트로 연결한다.
@@ -105,17 +113,18 @@ python tools/search.py --id art-anime-cel-shaded
 ```
 AGENTS.md                  에이전트 진입점
 SKILL.md                   필요한 자료를 선택하는 방식
-catalog/index.json         161개 카드의 안정적인 ID, 분류, 한국어/영어 태그, 경로
+catalog/index.json         202개 카드의 안정적인 ID, 분류, 한국어/영어 태그, 경로
 catalog/schema.json        색인 형식
 guides/                    요청 작성, 그래픽, 플레이, 조작, UI, QA
 art-styles/                아틀라스 연결 12종
 game-references/           91개 최신 게임 사례 및 공식 이미지 갤러리
+shaders/                   36종 선택/요청 카드 + 엔진/장르/검수 가이드
 graphics-techniques/       22개 그래픽 표현 기법
 genres/                    장르별 게임 설계와 성공·실패 검증
 templates/                 복사해 채울 문서
 examples/                  완성된 프롬프트 예시
 assets/visual-atlas/       원본 생성 시각 자료 및 출처
-sources/                   144개 공개 출처와 요약/태그
+sources/                   170개 공개 출처와 요약/태그
 tools/                     로컬 검색 및 색인 검사
 tests/                     검색/색인 회귀 시험
 ```

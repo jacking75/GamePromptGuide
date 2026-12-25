@@ -13,3 +13,8 @@ For a request about contemporary console/PC visuals, search `--category game-ref
 
 
 For visually acclaimed games use the [coverage review](reviews/graphics-coverage-2026-12-25.md) and the `--recognition` filter in tools/search.py. Use `any` for evidence-linked cards; specific outcomes include `award-winner`, `award-finalist` and `technical-selection`. Inspect every recognition entry and source, not merely its priority label. An art award does not prove technical performance; general examples remain valid when suited to the requested genre.
+
+
+## Shader direction
+
+If a user requests visual/graphics/shader work, search `--category shader` by effect; read [shader selection](shaders/README.md), [engine mapping](shaders/engine-mapping.md) and [shader request template](templates/shader-brief.md). Match the existing engine/renderer/version first; use built-in materials and render features unless custom shader logic is needed. Treat named games as observation references only, not evidence of their actual implementation. Check required shader inputs, color space, parameters, render state/pass, quality fallback, gameplay-state separation and A/B runtime output with real target hardware profiling. Do not replace geometry, textures, lighting, art direction or UI/UX with a generic shader.

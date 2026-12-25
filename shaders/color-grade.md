@@ -1,0 +1,52 @@
+# 컬러 그레이딩 · HDR/Tone Mapping/LUT
+
+**분류:** postprocess / renderer
+
+## 언제 사용할까?
+
+영화적/애니/공포 분위기, 장면별 통일된 색감.
+
+## 구현 방식과 필요한 입력
+
+선형 광량→HDR tone mapping→표시 color transform 한 번만, LUT 적용 위치 지정. exposure/WB/contrast/saturation 제한, UI와 필수 표시 분리. 디스플레이 HDR 출력은 별도 호환성.
+
+## 에이전트 지시 예시 (복사하여 사용)
+
+> 공포 장면은 낮은 채도와 제한된 강조색, 코지 장면은 따뜻한 중간톤을 목표로 하고 노출·색온도·LUT 강도를 공개하라. 고정 테스트 광원과 카메라로 비교하며 sRGB 변환을 중복하지 않고 UI색을 보존하라.
+
+## 노출할 파라미터
+
+exposure EV, whiteBalance, saturation, contrast, LUT strength, toneMapper.
+
+값은 시작점 예시이며 실제 단위/범위는 엔진·게임 카메라와 장면을 기준으로 합의한다.
+
+## 합격 조건
+
+그레이카드·색상 패치·밝은 발광/어두운 피부를 비교; HDR/SDR, UI 색 및 이중 gamma 검사.
+
+## 비용/낮은 품질 대안
+
+낮음~중간: 1 pass 결합, LUT texture; low fixed tone mapping.
+
+## 이런 구현은 피하자
+
+과도한 채도·crushed blacks, 장면마다 랜덤 노출, linear/sRGB 이중 변환.
+
+## 참고 게임·표현 카드
+
+- [저조도 공포·영화적 조명 / Controlled Darkness](../graphics-techniques/controlled-darkness.md)
+- [회화적 사실주의 / High-fidelity Painterly](../graphics-techniques/painterly-realism.md)
+- [Clair Obscur: Expedition 33](../game-references/clair-obscur-expedition-33.md)
+- [Neva](../game-references/neva.md)
+
+게임은 관찰하는 화면 표현을 설명하기 위한 참조다. 출시 게임이 여기 제시한 특정 셰이더를 실제로 사용한다고 주장하지 않는다.
+
+## 관련 공식 구현 문서
+
+- [Three.js · WebGPU post-processing](https://threejs.org/manual/pages/webgpu-postprocessing.html) ([S152](../sources/README.md#s152))
+- [Godot stable · Screen-reading shaders](https://docs.godotengine.org/en/stable/tutorials/shaders/screen-reading_shaders.html) ([S159](../sources/README.md#s159))
+- [Unity · Fullscreen shader graph URP](https://docs.unity.com/en-us/engine/6000.0/manual/materials-and-shaders/built-in/shaders-in-universalrp/prebuilt-shader-graphs-urp/fullscreen) ([S154](../sources/README.md#s154))
+- [Unreal Engine · Post Process Materials](https://dev.epicgames.com/documentation/unreal-engine/post-process-materials-in-unreal-engine) ([S164](../sources/README.md#s164))
+- [Microsoft Learn · PIX timing captures](https://learn.microsoft.com/en-us/windows/pix/timing-captures/timing-captures-overview) ([S168](../sources/README.md#s168))
+
+[엔진별 구현 선택](engine-mapping.md) · [성능·검수](qa-and-performance.md) · [장르별 레시피](request-recipes.md) · [요청 템플릿](../templates/shader-brief.md)

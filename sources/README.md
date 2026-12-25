@@ -595,3 +595,81 @@
 
 <a id="s144"></a>
 - **S144 · Ace Combat 8: Wings of Theve — official game/media** — [출처](https://store.steampowered.com/app/2288340/). 고도 높은 하늘의 강한 태양광과 조종사·캐노피 실루엣. 활주로, 여러 기체의 외형과 원거리 HUD 표식.
+
+<a id="s145"></a>
+- **S145 · Khronos · glTF PBR material guide** — [공식 문서](https://www.khronos.org/gltf/pbr/). PBR maps, roughness, metallic, normal, transmission.
+
+<a id="s146"></a>
+- **S146 · Khronos · glTF 2.0 specification** — [공식 문서](https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html). Color channel and texture encoding, alpha and material interoperability.
+
+<a id="s147"></a>
+- **S147 · Three.js · materials** — [공식 문서](https://threejs.org/manual/pages/materials.html). Built-in standard, physical, toon, unlit, custom materials.
+
+<a id="s148"></a>
+- **S148 · Three.js · MeshStandardMaterial** — [공식 문서](https://threejs.org/docs/pages/MeshStandardMaterial.html). Metalness and roughness, maps, environment.
+
+<a id="s149"></a>
+- **S149 · Three.js · Color Management** — [공식 문서](https://threejs.org/manual/pages/color-management.html). Linear working color space, sRGB and non-color textures.
+
+<a id="s150"></a>
+- **S150 · Three.js · ShaderMaterial** — [공식 문서](https://threejs.org/docs/pages/ShaderMaterial.html). WebGL custom shader uniform and attribute inputs.
+
+<a id="s151"></a>
+- **S151 · Three.js · WebGPURenderer** — [공식 문서](https://threejs.org/manual/pages/webgpurenderer). TSL, node materials, backend limitations, WebGPU / WebGL2 fallback.
+
+<a id="s152"></a>
+- **S152 · Three.js · WebGPU post-processing** — [공식 문서](https://threejs.org/manual/pages/webgpu-postprocessing.html). Node-based post, buffers, tone mapping and anti-aliasing.
+
+<a id="s153"></a>
+- **S153 · Unity 6.0 · URP Lit shader graph** — [공식 문서](https://docs.unity3d.com/6000.0/Documentation/Manual/urp/prebuilt-shader-graphs-urp-lit.html). Vertex/fragment context, material graph settings.
+
+<a id="s154"></a>
+- **S154 · Unity · Fullscreen shader graph URP** — [공식 문서](https://docs.unity.com/en-us/engine/6000.0/manual/materials-and-shaders/built-in/shaders-in-universalrp/prebuilt-shader-graphs-urp/fullscreen). Full-screen effect, blend and depth inputs.
+
+<a id="s155"></a>
+- **S155 · Unity · URP Decal shader graph** — [공식 문서](https://docs.unity.com/en-us/engine/6000.0/manual/materials-and-shaders/built-in/shaders-in-universalrp/prebuilt-shader-graphs-urp/decal). Projection material inputs and channel controls.
+
+<a id="s156"></a>
+- **S156 · Unity 6 · URP Sprite Custom Lit** — [공식 문서](https://docs.unity3d.com/kr/6000.0/Manual/urp/prebuilt-shader-graphs-urp-sprite-custom-lit.html). 2D custom lit and normal maps.
+
+<a id="s157"></a>
+- **S157 · Unity 6 · ShaderVariant** — [공식 문서](https://docs.unity3d.com/6000.0/Documentation/ScriptReference/ShaderVariantCollection.ShaderVariant.html). Shader keyword variants and warming strategy context.
+
+<a id="s158"></a>
+- **S158 · Godot stable · Introduction to shaders** — [공식 문서](https://docs.godotengine.org/en/stable/tutorials/shaders/introduction_to_shaders.html). Spatial, CanvasItem, particle, sky, fog stages.
+
+<a id="s159"></a>
+- **S159 · Godot stable · Screen-reading shaders** — [공식 문서](https://docs.godotengine.org/en/stable/tutorials/shaders/screen-reading_shaders.html). Screen/depth sampling constraints.
+
+<a id="s160"></a>
+- **S160 · Godot stable · CanvasItem shaders** — [공식 문서](https://docs.godotengine.org/en/stable/tutorials/shaders/shader_reference/canvas_item_shader.html). Sprite masks, 2D texture and shader functions.
+
+<a id="s161"></a>
+- **S161 · Godot stable · VisualShaders** — [공식 문서](https://docs.godotengine.org/en/stable/tutorials/shaders/visual_shaders.html). Node shaders and custom expressions.
+
+<a id="s162"></a>
+- **S162 · Unreal Engine · Shading Models** — [공식 문서](https://dev.epicgames.com/documentation/unreal-engine/shading-models-in-unreal-engine). Lit, Unlit, skin, hair, clear coat and translucency models.
+
+<a id="s163"></a>
+- **S163 · Unreal Engine · Material Instances** — [공식 문서](https://dev.epicgames.com/documentation/unreal-engine/instanced-materials-in-unreal-engine). Master material instance parameters and shader recompilation.
+
+<a id="s164"></a>
+- **S164 · Unreal Engine · Post Process Materials** — [공식 문서](https://dev.epicgames.com/documentation/unreal-engine/post-process-materials-in-unreal-engine). Scene texture, blend ordering and render pass concerns.
+
+<a id="s165"></a>
+- **S165 · Unreal Engine · Real-time rendering optimization** — [공식 문서](https://dev.epicgames.com/documentation/unreal-engine/guidelines-for-optimizing-rendering-for-realtime-in-unreal-engine). Opaque/masked/translucent cost and material optimization.
+
+<a id="s166"></a>
+- **S166 · Microsoft Learn · HLSL programming guide** — [공식 문서](https://learn.microsoft.com/windows/win32/direct3dhlsl/dx-graphics-hlsl-pguide). Shader stages and language reference.
+
+<a id="s167"></a>
+- **S167 · Microsoft Learn · Direct3D 12 pipelines and shaders** — [공식 문서](https://learn.microsoft.com/en-us/windows/win32/direct3d12/pipelines-and-shaders-with-directx-12). Graphics and compute PSO and bindings.
+
+<a id="s168"></a>
+- **S168 · Microsoft Learn · PIX timing captures** — [공식 문서](https://learn.microsoft.com/en-us/windows/pix/timing-captures/timing-captures-overview). GPU/CPU timing captures, performance comparisons.
+
+<a id="s169"></a>
+- **S169 · Microsoft Learn · PIX shader profiling** — [공식 문서](https://learn.microsoft.com/en-us/windows/pix/gpu-captures/shader-profiling). Shader profiling and workload-level validation.
+
+<a id="s170"></a>
+- **S170 · Unity 6 · Reduce shader variants in URP** — [공식 문서](https://docs.unity.com/en-us/engine/6000.0/manual/materials-and-shaders/built-in/shaders-in-universalrp/shader-stripping). Variant stripping and render pipeline feature settings.

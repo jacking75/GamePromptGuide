@@ -189,6 +189,24 @@
               "critic-pick",
               "illustrative"
             ]
+          },
+          "shaderFamily": {
+            "type": "string"
+          },
+          "useCase": {
+            "type": "string"
+          },
+          "parameters": {
+            "type": "string"
+          },
+          "costAndFallback": {
+            "type": "string"
+          },
+          "requestExample": {
+            "type": "string"
+          },
+          "verification": {
+            "type": "string"
           }
         }
       }

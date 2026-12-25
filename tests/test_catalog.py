@@ -54,6 +54,16 @@ class CatalogTests(unittest.TestCase):
         self.assertTrue(all(not e["recognition"] for e in general))
         self.assertEqual(len(lookup(category="game-reference", recognition="any", limit=200)) + len(general), len(lookup(category="game-reference", limit=200)))
 
+    def test_shader_catalog(self):
+        cards = lookup(category="shader", limit=100)
+        self.assertEqual(len(cards), 36)
+        toon = lookup("toon cel", category="shader", limit=1)[0]
+        self.assertEqual(toon["id"], "shader-toon")
+        self.assertEqual(toon["visuals"][0]["panel"], "S06")
+        self.assertEqual(lookup("rain wetness", category="shader", limit=1)[0]["id"], "shader-wetness")
+        self.assertEqual(lookup("GPU compute", category="shader", limit=1)[0]["id"], "shader-gpu-compute")
+        self.assertTrue(all(x["requestExample"] and x["verification"] and x["costAndFallback"] for x in cards))
+
     def test_explicit_id_and_missing(self):
         self.assertEqual(lookup(entry_id="guide-agent-verification")[0]["id"], "guide-agent-verification")
         self.assertEqual(lookup(entry_id="invalid"), [])

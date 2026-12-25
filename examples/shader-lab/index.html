@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>GamePromptGuide · Shader Study Lab</title>
+<style>
+:root{color-scheme:dark;font-family:system-ui,"Malgun Gothic",sans-serif;background:#0b121b;color:#f4f3ed}*{box-sizing:border-box}body{margin:0;padding:22px 26px 24px}header{display:flex;justify-content:space-between;gap:20px;align-items:end;margin:0 auto 15px;max-width:1480px}h1{font-size:29px;letter-spacing:-.035em;margin:3px 0;font-weight:750}p{font-size:13px;color:#a6b7c8;line-height:1.5;margin:5px 0}small.kicker{font:700 12px ui-monospace,monospace;color:#67e3cf;letter-spacing:.17em;text-transform:uppercase}.controls{display:flex;gap:12px;flex-wrap:wrap;justify-content:flex-end;align-items:center;font-size:12px}.controls input{width:104px;accent-color:#67e3cf}.controls button{background:#183040;color:#c6f9f0;border:1px solid #365d71;border-radius:3px;padding:7px 10px;cursor:pointer}.wrap{max-width:1480px;margin:auto;position:relative;background:#0b121b}#atlas{display:block;width:100%;height:auto;aspect-ratio:1.34;image-rendering:auto;border:1px solid #294153}.labels{position:absolute;inset:0;display:grid;grid-template-columns:repeat(4,1fr);grid-template-rows:repeat(4,1fr);pointer-events:none}.label{align-self:end;padding:8px 11px 10px;background:linear-gradient(transparent,#0a111ae8 24%);margin:0 1px 1px;min-height:52px;display:flex;flex-direction:column;justify-content:end}.label b{font-size:14px}.label small{font-size:10px;color:#a7bcca;line-height:1.3}.label em{font-style:normal;color:#49d6ba;font:600 11px ui-monospace,monospace;display:inline-block;margin-right:5px}.note{max-width:1480px;margin:9px auto 0;font-size:11px;color:#94a7b5}#status{font-family:ui-monospace,monospace;color:#8ff0c0}#status.bad{color:#ffad9e}@media(max-width:750px){body{padding:12px}header{display:block}.controls{justify-content:start}.label{padding:4px 4px 5px;min-height:35px}.label b{font-size:9px}.label small{font-size:7px}.label em{font-size:8px}}
+</style></head>
+<body><header><div><small class="kicker">GamePromptGuide / Visual Engineering</small><h1>Shader Study Lab · 표현 비교 16종</h1><p>같은 분석용 표면과 카메라, 직접 실행되는 GLSL. 엔진별 생산용 셰이더가 아닌 교육용 근사 예제.</p></div><div class="controls"><label>빛 방향 <input id="light" type="range" min="-1.1" max="1.1" value="0.35" step=".01"></label><label>효과 강도 <input id="power" type="range" min="0" max="1" value=".65" step=".01"></label><button id="motion">재생</button><button id="reset">초기화</button><span id="status">Initializing…</span></div></header>
+<div class="wrap"><canvas id="atlas" width="1344" height="1000" aria-label="16개의 GLSL 셰이더 표현 비교"></canvas><div class="labels" id="labels"></div></div>
+<p class="note">S01~S16은 수학적 구/평면의 실시간 WebGL2 렌더링입니다. PBR, SSS, 굴절, 물, 후처리는 원리를 설명하는 근사이며 실제 BRDF·깊이 버퍼·GI·광선 추적·물리 시뮬레이션을 구현한 것이 아닙니다. 이 이미지에서 특정 게임의 내부 기법을 추론하지 마세요.</p>
+<script id="vs" type="x-shader/x-vertex">#version 300 es
+out vec2 uv;
+void main(){vec2 a=vec2(float((gl_VertexID<<1)&2),float(gl_VertexID&2));uv=a;gl_Position=vec4(a*2.0-1.0,0,1);}
+</script>
+<script id="fs" type="x-shader/x-fragment">#version 300 es
+precision highp float;
+in vec2 uv;out vec4 frag;
+uniform int mode;uniform float lightDir,strength,time;
+float h(vec2 p){return fract(sin(dot(p,vec2(91.17,37.39)))*43758.5453);}
+float noise2(vec2 p){vec2 i=floor(p), f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h(i),h(i+vec2(1,0)),f.x),mix(h(i+vec2(0,1)),h(i+vec2(1,1)),f.x),f.y);}
+vec3 bg(vec2 p){float g=step(.98,fract(p.x*9.))+step(.98,fract(p.y*9.));return vec3(.07,.12,.17)+g*.045+vec3(.045,.055,.06)*max(0.,1.-length(p));}
+vec3 env(vec3 r){float sky=smoothstep(-.15,.65,r.y);float strip=pow(max(0.,dot(r,normalize(vec3(.5,.4,.75)))),28.);return mix(vec3(.10,.085,.12),vec3(.39,.62,.77),sky)+strip*vec3(1.0,.86,.65);}
+void main(){
+ vec2 p=(uv-.5)*vec2(2.65,2.0); p.y-=.08;
+ float border=min(min(uv.x,uv.y),min(1.-uv.x,1.-uv.y));
+ vec3 c=bg(p);
+ vec3 l=normalize(vec3(lightDir,.72,.75)), v=vec3(0,0,1);
+ float s=clamp(strength,0.,1.);
+ if(mode==7){p=floor(p*26.)/26.;}
+ float radius=length(p);float sphere=1.-smoothstep(.66,.677,radius);
+ if(mode==6){float ring=1.-smoothstep(.715,.723,radius);c=mix(c,vec3(.019,.025,.043),ring);}
+ if(mode==10){ // animated water plane illustration
+   float w=sin(p.x*12.+time*1.8+p.y*9.)*.4+sin(p.y*18.-time*1.4)*.27+sin((p.x+p.y)*26.+time)*.16;
+   float shallow=smoothstep(-.75,.55,p.y+.20*sin(p.x*3.));
+   vec3 water=mix(vec3(.032,.21,.35),vec3(.09,.74,.65),shallow);
+   float sheen=pow(max(0.,w+.12),3.)*1.5;
+   c=water+vec3(.62,.8,.85)*sheen;float shore=1.-smoothstep(.04,.11,abs(p.y+.14*sin(p.x*4.)-.45));c=mix(c,vec3(.91,.94,.74),shore*.85);
+ }else if(mode==15){ // distance haze / CRT comparison using simulated bands
+   float mist=exp(-max(0.,uv.y-.2)*4.); c=mix(vec3(.29,.41,.47),vec3(.075,.15,.19),mist);
+   for(int i=0;i<5;i++){float z=float(4-i);float rid= .18+z*.13 + .07*sin(p.x*(2.+z)+z);float hill=step(uv.y,rid); vec3 hills=mix(vec3(.045,.12,.15),vec3(.31,.44,.51),z/5.);c=mix(c,hills,hill*.78);}
+   c*=.92+.08*sin(uv.y*500.);
+ }else if(sphere>0.){
+   vec2 q=p/.67;vec3 n=normalize(vec3(q,sqrt(max(0.,1.-dot(q,q)))));vec3 base=vec3(.32,.55,.72);
+   float ndl=max(.0,dot(n,l));float spec=pow(max(0.,dot(n,normalize(l+v))),25.);
+   vec3 r=reflect(-v,n);
+   vec3 surface=base*(.22+.70*ndl)+spec*.10;
+   if(mode==0){surface=base*(.22+.78*ndl)+.10*spec;} // matte
+   if(mode==1){ // bump perturbation, no geometry change
+     float a=sin(q.x*52.)*sin(q.y*48.);vec3 nn=normalize(n+vec3(cos(q.x*52.)*sin(q.y*48.),sin(q.x*52.)*cos(q.y*48.),0.)*(.12+s*.28));surface=vec3(.44,.54,.56)*(.18+.80*max(0.,dot(nn,l)))+a*.045;
+   }
+   if(mode==2){vec3 coat=vec3(.62,.09,.055);surface=coat*(.22+.68*ndl)+env(r)*(.15+.5*pow(1.-max(0.,n.z),2.))+pow(max(0.,dot(n,normalize(l+v))),75.)*.95;}
+   if(mode==3){float ribbon=pow(max(0.,1.-abs(n.y-l.y*.48)),35.)*max(0.,ndl);surface=vec3(.31,.28,.24)*(.26+.7*ndl)+ribbon*vec3(.9,.8,.62)+.045*sin(q.x*135.);}
+   if(mode==4){float wrap=clamp((dot(n,l)+.55)/1.55,0.,1.);float rim=pow(1.-max(0.,n.z),2.)*s;surface=vec3(.84,.43,.33)*(.27+.72*wrap)+vec3(.75,.12,.065)*rim*.40; }
+   if(mode==5){float band=ndl>.67?1.:ndl>.3?.58:.24;surface=vec3(.50,.77,.92)*band+vec3(.13,.06,.16)*(1.-band)+step(.96,spec)*.09;}
+   if(mode==6){float band=ndl>.52?1.:.42;surface=vec3(.95,.67,.32)*band;}
+   if(mode==7){float level=floor(ndl*4.)/4.;float dith=(mod(floor(p.x*26.)+floor(p.y*26.),2.)-.5)*.04;surface=vec3(.31,.82,.63)*(.22+.72*level)+dith;}
+   if(mode==8){float pat=noise2(q*12.)*.12+noise2(q*4.)*.15;surface=mix(vec3(.23,.23,.47),vec3(.92,.56,.27),smoothstep(.15,.8,ndl+pat));surface+=vec3(.1,.07,.04)*sin(q.y*56.+q.x*6.)*.17;}
+   if(mode==9){float stripe=1.-smoothstep(.07,.22,abs(fract(q.y*3.)-.5));surface=base*(.22+.54*ndl)+stripe*vec3(.08,.86,.64)*(1.1+s); }
+   if(mode==11){float fres=pow(1.-n.z,3.);vec2 warp=p+n.xy*.58*s;vec3 check=vec3(.14,.33,.39)+vec3(.16,.12,.06)*step(.5,fract(warp.x*6.))*step(.5,fract(warp.y*6.));surface=mix(check,env(r),fres*.8+.1)+spec*.32;}
+   if(mode==12){float wet=smoothstep(-.33,.27,q.x);surface=vec3(.31,.45,.48)*(.24+.6*ndl)*(1.-wet*.34)+mix(spec*.05,pow(max(0.,dot(n,normalize(l+v))),45.)*.8,wet);surface+=env(r)*wet*.23;}
+   if(mode==13){float a=noise2(q*16.);float threshold=s*.83+.05;if(a<threshold)sphere=0.;else{float edge=1.-smoothstep(0.,.09,a-threshold);surface=base*(.2+.8*ndl)+edge*vec3(1.,.33,.05)*1.8;}}
+   if(mode==14){float rim=pow(1.-n.z,3.);float scan=.07+.06*sin(q.y*65.+time*2.);surface=bg(p)+vec3(.035,.72,.96)*(rim*1.6+scan); }
+   c=mix(c,surface,sphere);
+ }
+ c=c/(1.+max(vec3(0),c-1.)); // visual study display clamp-like mapping, not a production tone mapper
+ c=pow(max(c,0.),vec3(1./2.2));
+ if(border<.004)c=vec3(.065,.105,.14);
+ frag=vec4(c,1.);
+}
+</script>
+<script>
+const panels=[
+['01','PBR-like matte','재질 명암 · 실제 BRDF 아님'],['02','Normal perturb','실루엣 그대로 미세 요철'],['03','Clear coat-like','기본 도색 + 좁은 반사'],['04','Anisotropic-like','방향성 하이라이트 근사'],
+['05','SSS-like wrap','부드러운 확산·투과 근사'],['06','Toon ramp','3단계 애니 명암'],['07','Outline','외곽선과 셀 명암'],['08','Pixel quantize','픽셀 스냅과 색 단계'],
+['09','Painterly','고정 표면 색/붓 패턴'],['10','Emissive','선택 발광 · bloom 미구현'],['11','Water pattern','파동·해안색·거품 근사'],['12','Glass-like','배경 패턴 굴절/Fresnel 근사'],
+['13','Wet / dry split','좌: 마름 → 우: 젖음'],['14','Dissolve','노이즈 clip + 경계 발광'],['15','Hologram rim','Fresnel + 스캔라인'],['16','Distance haze / CRT','거리층 및 스캔라인 근사']];
+const labels=document.getElementById('labels');for(const [i,title,desc] of panels){let e=document.createElement('div');e.className='label';let b=document.createElement('b');let em=document.createElement('em');em.textContent='S'+i;b.append(em,document.createTextNode(title));let sm=document.createElement('small');sm.textContent=desc;e.append(b,sm);labels.append(e);}
+const cv=document.querySelector('canvas'),status=document.getElementById('status'),gl=cv.getContext('webgl2',{alpha:false,antialias:false,preserveDrawingBuffer:true});let animate=false,phase=0,last=0,program;
+function setStatus(ready,msg){status.className=ready?'':'bad';status.textContent=msg;document.body.dataset.status=ready?'pass':'fail';}
+function compile(t,code){const sh=gl.createShader(t);gl.shaderSource(sh,code.trim());gl.compileShader(sh);if(!gl.getShaderParameter(sh,gl.COMPILE_STATUS))throw Error(gl.getShaderInfoLog(sh));return sh;}
+function render(validate=true){
+ const cw=cv.width/4,ch=cv.height/4;gl.useProgram(program);
+ gl.uniform1f(gl.getUniformLocation(program,'lightDir'),+document.getElementById('light').value);
+ gl.uniform1f(gl.getUniformLocation(program,'strength'),+document.getElementById('power').value);
+ gl.uniform1f(gl.getUniformLocation(program,'time'),phase);
+ for(let i=0;i<16;i++){gl.viewport((i%4)*cw,(3-Math.floor(i/4))*ch,cw,ch);gl.uniform1i(gl.getUniformLocation(program,'mode'),i);gl.drawArrays(gl.TRIANGLES,0,3);}
+ if(!validate)return; const sums=[];const pixel=new Uint8Array(4);
+ for(let i=0;i<16;i++){let sum=0;for(let j=0;j<5;j++){gl.readPixels((i%4)*cw+Math.floor(cw*(.35+j*.07)),(3-Math.floor(i/4))*ch+Math.floor(ch*.58),1,1,gl.RGBA,gl.UNSIGNED_BYTE,pixel);sum+=pixel[0]+pixel[1]+pixel[2];}sums.push(sum);}
+ const ok=gl.getError()===gl.NO_ERROR&&sums.every(s=>s>0)&&new Set(sums).size>=12;
+ setStatus(ok,ok?'GLSL · 16 cases OK':'GPU validation failed');document.body.dataset.samples=sums.join(',');
+}
+try{
+ if(!gl)throw Error('WebGL2 unavailable');program=gl.createProgram();gl.attachShader(program,compile(gl.VERTEX_SHADER,document.getElementById('vs').textContent));gl.attachShader(program,compile(gl.FRAGMENT_SHADER,document.getElementById('fs').textContent));gl.linkProgram(program);if(!gl.getProgramParameter(program,gl.LINK_STATUS))throw Error(gl.getProgramInfoLog(program));gl.bindVertexArray(gl.createVertexArray());
+ render();
+ for(const x of ['light','power'])document.getElementById(x).addEventListener('input',render);
+ document.getElementById('reset').onclick=()=>{document.getElementById('light').value=.35;document.getElementById('power').value=.65;phase=0;render();};
+ document.getElementById('motion').onclick=()=>{animate=!animate;document.getElementById('motion').textContent=animate?'일시정지':'재생';if(animate){last=performance.now();requestAnimationFrame(tick);}};
+} catch(e){setStatus(false,e.message);console.error(e);}
+function tick(t){if(!animate)return;phase+=Math.min(.05,(t-last)*.001);last=t;render(false);requestAnimationFrame(tick);}
+</script></body></html>

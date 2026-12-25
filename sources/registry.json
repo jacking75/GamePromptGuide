@@ -2540,5 +2540,395 @@
     ],
     "reviewed": "2026-12-25",
     "mediaSource": "https://store.steampowered.com/app/2288340/"
+  },
+  {
+    "id": "S145",
+    "title": "Khronos · glTF PBR material guide",
+    "url": "https://www.khronos.org/gltf/pbr/",
+    "type": "official-rendering-documentation",
+    "lesson": "PBR maps, roughness, metallic, normal, transmission",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더",
+      "official docs"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S146",
+    "title": "Khronos · glTF 2.0 specification",
+    "url": "https://registry.khronos.org/glTF/specs/2.0/glTF-2.0.html",
+    "type": "official-rendering-documentation",
+    "lesson": "Color channel and texture encoding, alpha and material interoperability",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더",
+      "official docs"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S147",
+    "title": "Three.js · materials",
+    "url": "https://threejs.org/manual/pages/materials.html",
+    "type": "official-rendering-documentation",
+    "lesson": "Built-in standard, physical, toon, unlit, custom materials",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더",
+      "official docs"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S148",
+    "title": "Three.js · MeshStandardMaterial",
+    "url": "https://threejs.org/docs/pages/MeshStandardMaterial.html",
+    "type": "official-rendering-documentation",
+    "lesson": "Metalness and roughness, maps, environment",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더",
+      "official docs"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S149",
+    "title": "Three.js · Color Management",
+    "url": "https://threejs.org/manual/pages/color-management.html",
+    "type": "official-rendering-documentation",
+    "lesson": "Linear working color space, sRGB and non-color textures",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더",
+      "official docs"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S150",
+    "title": "Three.js · ShaderMaterial",
+    "url": "https://threejs.org/docs/pages/ShaderMaterial.html",
+    "type": "official-rendering-documentation",
+    "lesson": "WebGL custom shader uniform and attribute inputs",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더",
+      "official docs"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S151",
+    "title": "Three.js · WebGPURenderer",
+    "url": "https://threejs.org/manual/pages/webgpurenderer",
+    "type": "official-rendering-documentation",
+    "lesson": "TSL, node materials, backend limitations, WebGPU / WebGL2 fallback",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더",
+      "official docs"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S152",
+    "title": "Three.js · WebGPU post-processing",
+    "url": "https://threejs.org/manual/pages/webgpu-postprocessing.html",
+    "type": "official-rendering-documentation",
+    "lesson": "Node-based post, buffers, tone mapping and anti-aliasing",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더",
+      "official docs"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S153",
+    "title": "Unity 6.0 · URP Lit shader graph",
+    "url": "https://docs.unity3d.com/6000.0/Documentation/Manual/urp/prebuilt-shader-graphs-urp-lit.html",
+    "type": "official-rendering-documentation",
+    "lesson": "Vertex/fragment context, material graph settings",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더",
+      "official docs"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S154",
+    "title": "Unity · Fullscreen shader graph URP",
+    "url": "https://docs.unity.com/en-us/engine/6000.0/manual/materials-and-shaders/built-in/shaders-in-universalrp/prebuilt-shader-graphs-urp/fullscreen",
+    "type": "official-rendering-documentation",
+    "lesson": "Full-screen effect, blend and depth inputs",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더",
+      "official docs"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S155",
+    "title": "Unity · URP Decal shader graph",
+    "url": "https://docs.unity.com/en-us/engine/6000.0/manual/materials-and-shaders/built-in/shaders-in-universalrp/prebuilt-shader-graphs-urp/decal",
+    "type": "official-rendering-documentation",
+    "lesson": "Projection material inputs and channel controls",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더",
+      "official docs"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S156",
+    "title": "Unity 6 · URP Sprite Custom Lit",
+    "url": "https://docs.unity3d.com/kr/6000.0/Manual/urp/prebuilt-shader-graphs-urp-sprite-custom-lit.html",
+    "type": "official-rendering-documentation",
+    "lesson": "2D custom lit and normal maps",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더",
+      "official docs"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S157",
+    "title": "Unity 6 · ShaderVariant",
+    "url": "https://docs.unity3d.com/6000.0/Documentation/ScriptReference/ShaderVariantCollection.ShaderVariant.html",
+    "type": "official-rendering-documentation",
+    "lesson": "Shader keyword variants and warming strategy context",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더",
+      "official docs"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S158",
+    "title": "Godot stable · Introduction to shaders",
+    "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/introduction_to_shaders.html",
+    "type": "official-rendering-documentation",
+    "lesson": "Spatial, CanvasItem, particle, sky, fog stages",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더",
+      "official docs"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S159",
+    "title": "Godot stable · Screen-reading shaders",
+    "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/screen-reading_shaders.html",
+    "type": "official-rendering-documentation",
+    "lesson": "Screen/depth sampling constraints",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더",
+      "official docs"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S160",
+    "title": "Godot stable · CanvasItem shaders",
+    "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/shader_reference/canvas_item_shader.html",
+    "type": "official-rendering-documentation",
+    "lesson": "Sprite masks, 2D texture and shader functions",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더",
+      "official docs"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S161",
+    "title": "Godot stable · VisualShaders",
+    "url": "https://docs.godotengine.org/en/stable/tutorials/shaders/visual_shaders.html",
+    "type": "official-rendering-documentation",
+    "lesson": "Node shaders and custom expressions",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더",
+      "official docs"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S162",
+    "title": "Unreal Engine · Shading Models",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/shading-models-in-unreal-engine",
+    "type": "official-rendering-documentation",
+    "lesson": "Lit, Unlit, skin, hair, clear coat and translucency models",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더",
+      "official docs"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S163",
+    "title": "Unreal Engine · Material Instances",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/instanced-materials-in-unreal-engine",
+    "type": "official-rendering-documentation",
+    "lesson": "Master material instance parameters and shader recompilation",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더",
+      "official docs"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S164",
+    "title": "Unreal Engine · Post Process Materials",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/post-process-materials-in-unreal-engine",
+    "type": "official-rendering-documentation",
+    "lesson": "Scene texture, blend ordering and render pass concerns",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더",
+      "official docs"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S165",
+    "title": "Unreal Engine · Real-time rendering optimization",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/guidelines-for-optimizing-rendering-for-realtime-in-unreal-engine",
+    "type": "official-rendering-documentation",
+    "lesson": "Opaque/masked/translucent cost and material optimization",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더",
+      "official docs"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S166",
+    "title": "Microsoft Learn · HLSL programming guide",
+    "url": "https://learn.microsoft.com/windows/win32/direct3dhlsl/dx-graphics-hlsl-pguide",
+    "type": "official-rendering-documentation",
+    "lesson": "Shader stages and language reference",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더",
+      "official docs"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S167",
+    "title": "Microsoft Learn · Direct3D 12 pipelines and shaders",
+    "url": "https://learn.microsoft.com/en-us/windows/win32/direct3d12/pipelines-and-shaders-with-directx-12",
+    "type": "official-rendering-documentation",
+    "lesson": "Graphics and compute PSO and bindings",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더",
+      "official docs"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S168",
+    "title": "Microsoft Learn · PIX timing captures",
+    "url": "https://learn.microsoft.com/en-us/windows/pix/timing-captures/timing-captures-overview",
+    "type": "official-rendering-documentation",
+    "lesson": "GPU/CPU timing captures, performance comparisons",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더",
+      "official docs"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S169",
+    "title": "Microsoft Learn · PIX shader profiling",
+    "url": "https://learn.microsoft.com/en-us/windows/pix/gpu-captures/shader-profiling",
+    "type": "official-rendering-documentation",
+    "lesson": "Shader profiling and workload-level validation",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더",
+      "official docs"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S170",
+    "title": "Unity 6 · Reduce shader variants in URP",
+    "url": "https://docs.unity.com/en-us/engine/6000.0/manual/materials-and-shaders/built-in/shaders-in-universalrp/shader-stripping",
+    "type": "official-rendering-documentation",
+    "lesson": "Variant stripping and render pipeline feature settings",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더",
+      "official docs"
+    ],
+    "reviewed": "2026-12-25"
   }
 ]

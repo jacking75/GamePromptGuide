@@ -47,6 +47,10 @@ def validate():
                 errors.append(f"Missing image: {ident}")
             if v["type"] == "generated-concept" and panel_map.get(v["panel"]) != ident:
                 errors.append(f"Panel mismatch: {ident}")
+        if entry["category"] == "shader":
+            for key in ("shaderFamily", "useCase", "parameters", "costAndFallback", "requestExample", "verification"):
+                if not entry.get(key):
+                    errors.append(f"Missing shader metadata {key}: {ident}")
         if entry["category"] == "game-reference":
             if entry.get("release_year") not in (2023, 2024, 2025, 2026):
                 errors.append(f"Invalid release year: {ident}")
@@ -70,7 +74,7 @@ def validate():
         for related in entry["related"]:
             if related not in ids:
                 errors.append(f"Unknown related card {related}: {ident}")
-    for folder in ("guides", "art-styles", "genres", "templates", "examples", "game-references", "graphics-techniques"):
+    for folder in ("guides", "art-styles", "genres", "templates", "examples", "game-references", "graphics-techniques", "shaders"):
         for md in (ROOT / folder).glob("*.md"):
             if md.name == "README.md" or md.name.startswith("gallery-"):
                 continue
