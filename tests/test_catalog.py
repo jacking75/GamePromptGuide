@@ -45,6 +45,8 @@ class CatalogTests(unittest.TestCase):
         self.assertIn("game-metaphor-refantazio", {e["id"] for e in winners})
         self.assertIn("game-neva", {e["id"] for e in winners})
         self.assertIn("game-zelda-ocarina-of-time-2026", {e["id"] for e in winners})
+        self.assertNotIn("game-dispatch", {e["id"] for e in winners})
+        self.assertIn("game-dispatch", {e["id"] for e in lookup(category="game-reference", recognition="animation-award", limit=200)})
         technical = lookup(category="game-reference", recognition="technical-selection", limit=200)
         self.assertIn("game-gta-vi", {e["id"] for e in technical})
         self.assertTrue(all(any(x["outcome"] == "technical-selection" for x in e["recognition"]) for e in technical))
