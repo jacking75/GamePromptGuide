@@ -1,0 +1,41 @@
+# 회화적 사실주의 / High-fidelity Painterly
+
+현실적인 원근과 볼륨 위에 회화적 색상, 의도적인 형태와 환상적 구성으로 정체성을 만든다.
+
+## 관찰 포인트
+
+Clair Obscur의 자연/도시와 비현실적 환경 요소, Hades II의 색과 조명 계층을 비교할 수 있다.
+
+## 최근 게임 비교
+
+### [Clair Obscur: Expedition 33](../game-references/clair-obscur-expedition-33.md)
+
+<a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/ss_483a27df5072beb3a4650634a764bda750fbcb82.1920x1080.jpg?t=1797521634"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/ss_483a27df5072beb3a4650634a764bda750fbcb82.600x338.jpg?t=1797521634" alt="꽃이 가득한 따뜻한 전경과 청록/회백색의 거대한 비일상적 원경." width="420"></a>
+
+꽃이 가득한 따뜻한 전경과 청록/회백색의 거대한 비일상적 원경. · [공식 자료 출처](https://store.steampowered.com/app/1903340/)
+
+### [Hades II](../game-references/hades-ii.md)
+
+<a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145350/ss_ef0f63061d0a0a9a7e46f3b84f125d25330e8f19.1920x1080.jpg?t=1779901265"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145350/ss_ef0f63061d0a0a9a7e46f3b84f125d25330e8f19.600x338.jpg?t=1779901265" alt="아래쪽 주체의 밝은 효과와 청색/적색 계열 배경이 분리된 가상 전투 화면." width="420"></a>
+
+아래쪽 주체의 밝은 효과와 청색/적색 계열 배경이 분리된 가상 전투 화면. · [공식 자료 출처](https://store.steampowered.com/app/1145350/)
+
+### [South of Midnight](../game-references/south-of-midnight.md)
+
+<a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1934570/ss_d00b68da2754c5003dc01f73a62365bc8de03c1a.1920x1080.jpg?t=1791208700"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1934570/ss_d00b68da2754c5003dc01f73a62365bc8de03c1a.600x338.jpg?t=1791208700" alt="실제 액션 화면에 캐릭터와 나무/괴물의 유기적 형태, 안개·색 효과." width="420"></a>
+
+실제 액션 화면에 캐릭터와 나무/괴물의 유기적 형태, 안개·색 효과. · [공식 자료 출처](https://store.steampowered.com/app/1934570/)
+
+## 에이전트 지시 예시
+
+> 제어된 주조색·보조색·포인트색과 랜드마크, 재질 roughness 범위, 환경 대비/대기색. 실제 플레이 거리에서 디테일이 단순화되는 규칙을 요구. 색을 칠한 배경이 실제 움직일 공간과 일치해야 한다.
+
+## 합격 조건
+
+회색 렌더→색·빛 적용→실제 탐험/전투 화면 순서로 검토. 화면마다 다른 테마가 아니라 동일한 시각 언어가 연결되는지.
+
+## 흔한 실패
+
+랜덤 컬러 LUT, 모든 텍스처에 과도한 붓질, 만능 블룸이나 화면 전체 콘셉트 그림 투영.
+
+> 위 게임의 내부 기술을 확인한 것이 아니라 공식 공개 시각 자료에서 읽을 수 있는 특징을 일반적인 구현 요구로 바꾼 예시다. 원본 이미지의 저작권은 각 권리자에게 있다.

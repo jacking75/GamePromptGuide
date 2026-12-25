@@ -1,0 +1,47 @@
+# 산업·하드서피스 SF / Hard-surface Science Fiction
+
+중대한 구조와 사용 가능한 단서를 구분하는 기능적 기계 형상, 재질과 조명 언어.
+
+## 관찰 포인트
+
+PRAGMATA의 공업시설과 장비, Marathon의 강한 그래픽 디자인형 산업 공간, Metroid의 SF 환경 비교.
+
+## 최근 게임 비교
+
+### [PRAGMATA](../game-references/pragmata.md)
+
+<a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/62486c0475c7bf1a14889d61a51ad24f09e5f044/ss_62486c0475c7bf1a14889d61a51ad24f09e5f044.1920x1080.jpg?t=1797909207"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/62486c0475c7bf1a14889d61a51ad24f09e5f044/ss_62486c0475c7bf1a14889d61a51ad24f09e5f044.600x338.jpg?t=1797909207" alt="회색 곡면 하드서피스 외장과 적색 시설 조명의 대비가 두드러진다." width="420"></a>
+
+회색 곡면 하드서피스 외장과 적색 시설 조명의 대비가 두드러진다. · [공식 자료 출처](https://store.steampowered.com/app/3357650/)
+
+### [Marathon](../game-references/marathon.md)
+
+<a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/91c4faf693aff2aaf10c46cbea39f46ee42cc308/ss_91c4faf693aff2aaf10c46cbea39f46ee42cc308.1920x1080.jpg?t=1797357696"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/91c4faf693aff2aaf10c46cbea39f46ee42cc308/ss_91c4faf693aff2aaf10c46cbea39f46ee42cc308.600x338.jpg?t=1797357696" alt="보라/청록 환경과 밝은 적색 반투명 효과의 큰 색면." width="420"></a>
+
+보라/청록 환경과 밝은 적색 반투명 효과의 큰 색면. · [공식 자료 출처](https://store.steampowered.com/app/3065800/)
+
+### [Metroid Prime 4: Beyond](../game-references/metroid-prime-4.md)
+
+<a href="https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000084766/6139fe223dbf074ae04d59fe728b5d2878e56192f2d8d9855087266353890819"><img src="https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000084766/6139fe223dbf074ae04d59fe728b5d2878e56192f2d8d9855087266353890819" alt="1인칭 뷰의 자연 유적과 식생, 전경 표시체·원경의 밝기 차이." width="420"></a>
+
+1인칭 뷰의 자연 유적과 식생, 전경 표시체·원경의 밝기 차이. · [공식 자료 출처](https://www.nintendo.com/us/store/products/metroid-prime-4-beyond-switch/)
+
+### [ARC Raiders](../game-references/arc-raiders.md)
+
+<a href="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/5188aa2b07920afe9753409ea9fe3d1324cfc294/ss_5188aa2b07920afe9753409ea9fe3d1324cfc294.1920x1080.jpg?t=1796894673"><img src="https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/5188aa2b07920afe9753409ea9fe3d1324cfc294/ss_5188aa2b07920afe9753409ea9fe3d1324cfc294.600x338.jpg?t=1796894673" alt="나뭇잎 사이의 밝은 빛과 전경의 어두운 캐릭터, 원거리 대상 대비." width="420"></a>
+
+나뭇잎 사이의 밝은 빛과 전경의 어두운 캐릭터, 원거리 대상 대비. · [공식 자료 출처](https://store.steampowered.com/app/1808500/)
+
+## 에이전트 지시 예시
+
+> 큰 볼륨→기능적 패널→부분 디테일 순으로 실제 메시를 만들고 metal·paint·rubber·glass 구분. 발광의 의미와 방향, 터널·문의 물리 크기. 노멀/decals는 구조를 대신하지 않는다.
+
+## 합격 조건
+
+그레이 모델링/실제 재질, 정면·근접·게임 거리, 문 접근/가림/빛 반응. UI/표식이 실제 조작 대상과 대응하는지.
+
+## 흔한 실패
+
+겹겹이 불필요한 greeble, 모두 반사 재질, 광원이 없는데 과한 발광, 2D 사진을 복잡한 기계로 붙이기.
+
+> 위 게임의 내부 기술을 확인한 것이 아니라 공식 공개 시각 자료에서 읽을 수 있는 특징을 일반적인 구현 요구로 바꾼 예시다. 원본 이미지의 저작권은 각 권리자에게 있다.

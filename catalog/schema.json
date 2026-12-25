@@ -88,6 +88,59 @@
             "items": {
               "type": "string"
             }
+          },
+          "release_year": {
+            "type": "integer"
+          },
+          "release_status": {
+            "enum": [
+              "released",
+              "early-access"
+            ]
+          },
+          "genre": {
+            "type": "string"
+          },
+          "platform_note": {
+            "type": "string"
+          },
+          "externalMedia": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "type",
+                "source",
+                "thumbnail",
+                "image",
+                "observation",
+                "media_note",
+                "reviewed"
+              ],
+              "properties": {
+                "type": {
+                  "const": "publisher-visual-reference"
+                },
+                "source": {
+                  "type": "string"
+                },
+                "thumbnail": {
+                  "type": "string"
+                },
+                "image": {
+                  "type": "string"
+                },
+                "observation": {
+                  "type": "string"
+                },
+                "media_note": {
+                  "type": "string"
+                },
+                "reviewed": {
+                  "type": "string"
+                }
+              }
+            }
           }
         }
       }

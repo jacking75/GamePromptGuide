@@ -32,6 +32,14 @@ class CatalogTests(unittest.TestCase):
         ids = [e["id"] for e in lookup("모델링 사진 텍스처", limit=5)]
         self.assertIn("example-character-model-revision", ids)
 
+    def test_modern_graphics(self):
+        hits = lookup("Forza Horizon 6", category="game-reference", limit=1)
+        self.assertEqual(hits[0]["id"], "game-forza-horizon-6")
+        self.assertTrue(hits[0]["externalMedia"])
+        self.assertEqual(lookup("흑백 러버호스", category="graphics-technique", limit=1)[0]["id"], "gfx-rubber-hose-noir")
+        self.assertGreaterEqual(len(lookup(category="game-reference", limit=100)), 50)
+        self.assertEqual(len(lookup(category="graphics-technique", limit=100)), 18)
+
     def test_explicit_id_and_missing(self):
         self.assertEqual(lookup(entry_id="guide-agent-verification")[0]["id"], "guide-agent-verification")
         self.assertEqual(lookup(entry_id="invalid"), [])

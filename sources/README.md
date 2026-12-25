@@ -259,3 +259,162 @@
 - 유형: official-game-visual-reference
 - 참고할 점: 미니멀 색·기하 형태로 기능 정보를 읽게 하는 실제 게임 화면 참고. 특정 벡터 기술 사용을 단정하지 않는다.
 - 태그: art-minimalist-vector, screenshots, art-style
+
+<a id="s33"></a>
+- **S33 · Forza Horizon 6** — [공식 게임 페이지](https://www.xbox.com/en-us/games/forza-horizon-6) · [공개 이미지 출처](https://store.steampowered.com/app/2483190/). 차량 도장 반사, 유리와 고무의 재질 구분, 도시·시골 랜드마크, 차와 배경의 대비. 주행 중 전방 도로와 차체가 읽히는지.
+
+<a id="s34"></a>
+- **S34 · Resident Evil Requiem** — [공식 게임 페이지](https://www.playstation.com/en-us/games/resident-evil-requiem/) · [공개 이미지 출처](https://store.steampowered.com/app/3764200/). 얼굴·옷의 실재 질감, 광원의 제한 때문에 생기는 명암 대비, 중요한 이동 경로의 읽기. 연출 컷과 조작 화면을 구분.
+
+<a id="s35"></a>
+- **S35 · PRAGMATA** — [공식 게임 페이지](https://www.playstation.com/en-us/games/pragmata/) · [공개 이미지 출처](https://store.steampowered.com/app/3357650/). 금속·도장·고무 등 다른 재질, 미래 산업 시설의 규모·기하형·조명, UI가 공간과 분리되는 방식.
+
+<a id="s36"></a>
+- **S36 · Marathon** — [공식 게임 페이지](https://www.playstation.com/en-us/games/marathon/) · [공개 이미지 출처](https://store.steampowered.com/app/3065800/). 고채도 포인트 컬러가 무채색 산업 공간에서 어떤 정보 역할을 하는지, 형태·타이포·재질의 간결성.
+
+<a id="s37"></a>
+- **S37 · Gears of War: E-Day** — [공식 게임 페이지](https://www.xbox.com/en-us/games/gears-of-war-eday) · [공개 이미지 출처](https://store.steampowered.com/app/3010850/). 파손된 도시 스케일, 재질의 큰 마모/먼지와 캐릭터 실루엣의 대비, 실제 플레이와 영화적 연출의 차이.
+
+<a id="s38"></a>
+- **S38 · Crimson Desert** — [공식 게임 페이지](https://www.playstation.com/en-us/games/crimson-desert/) · [공개 이미지 출처](https://store.steampowered.com/app/3321460/). 원경의 산세/지평선과 전경의 상세 스케일, 광원과 지형의 통일성, 넓은 지역에서 주요 경로를 읽게 하는 정보.
+
+<a id="s39"></a>
+- **S39 · Nioh 3** — [공식 게임 페이지](https://www.playstation.com/en-us/games/nioh-3/) · [공개 이미지 출처](https://store.steampowered.com/app/3681010/). 역사적 재질 및 정원/건축의 공간, 특수 효과와 인간/초자연적 존재의 실루엣, 전조의 판독.
+
+<a id="s40"></a>
+- **S40 · DRAGON QUEST VII Reimagined** — [공식 게임 페이지](https://www.playstation.com/en-us/games/dragon-quest-vii-reimagined/) · [공개 이미지 출처](https://store.steampowered.com/app/2499860/). 작은 세트의 스케일감, 둥근 캐릭터의 조형·재질, 피사계 심도와 필드의 가시성.
+
+<a id="s41"></a>
+- **S41 · MOUSE: P.I. For Hire** — [공식 게임 페이지](https://store.steampowered.com/app/2416450/MOUSE_P_I_For_Hire/) · [공개 이미지 출처](https://store.steampowered.com/app/2416450/). 검은 잉크/흰 색면, 과장된 가상 캐릭터 사지와 포즈, 1인칭 공간 안의 그림 캐릭터의 표현 차이.
+
+<a id="s42"></a>
+- **S42 · REPLACED** — [공식 게임 페이지](https://www.xbox.com/en-us/games/store/replaced/9nv3l234vgxd) · [공개 이미지 출처](https://store.steampowered.com/app/1663850/). 픽셀 기반 캐릭터와 깊이 있는 전후 레이어, 네온 국소색, 조명의 방향과 명암, 플레이 동선 대비.
+
+<a id="s43"></a>
+- **S43 · REANIMAL** — [공식 게임 페이지](https://www.playstation.com/en-us/games/reanimal/) · [공개 이미지 출처](https://store.steampowered.com/app/2129530/). 작은 인물과 거대한 환경 대비, 그림자·빈 공간의 사용, 두 사람이 공유하는 구도의 정보 우선순위.
+
+<a id="s44"></a>
+- **S44 · EA SPORTS FC 27** — [공식 게임 페이지](https://www.playstation.com/en-us/games/ea-sports-fc/) · [공개 이미지 출처](https://store.steampowered.com/app/4080220/). 실제 경기 카메라 거리에서 선수 실루엣·유니폼·공·잔디·경기장, 중계용 화면 정보와 리플레이 차이.
+
+<a id="s45"></a>
+- **S45 · NBA 2K27** — [공식 게임 페이지](https://www.playstation.com/en-us/games/nba-2k/) · [공개 이미지 출처](https://store.steampowered.com/app/4356430/). 실내 코트 목재 바닥, 라인과 선수 그림자, 관중과 코트의 조명 구분, 공의 비행 경로와 HUD.
+
+<a id="s46"></a>
+- **S46 · Slay the Spire 2** — [공식 게임 페이지](https://store.steampowered.com/app/2868840/Slay_the_Spire_2/) · [공개 이미지 출처](https://store.steampowered.com/app/2868840/). 카드 이미지·비용·설명·선택 정보 계층, 적/아군 일러스트와 맵 흐름. 카드와 실제 규칙의 연결.
+
+<a id="s47"></a>
+- **S47 · Clair Obscur: Expedition 33** — [공식 게임 페이지](https://store.steampowered.com/app/1903340/Clair_Obscur_Expedition_33/) · [공개 이미지 출처](https://store.steampowered.com/app/1903340/). 실사와 회화적 색채의 중간, 비일상적 공간과 컬러 대비, 실제 전투 시점에서 캐릭터/턴 명령의 분리.
+
+<a id="s48"></a>
+- **S48 · Kingdom Come: Deliverance II** — [공식 게임 페이지](https://www.playstation.com/en-us/games/kingdom-come-deliverance-ii/) · [공개 이미지 출처](https://store.steampowered.com/app/1771300/). 건축·의류·도구의 사용 맥락, 자연광과 일상 환경의 크기 차이, 같은 캐릭터의 플롯과 실제 플레이 시점.
+
+<a id="s49"></a>
+- **S49 · Monster Hunter Wilds** — [공식 게임 페이지](https://www.playstation.com/en-us/games/monster-hunter-wilds/) · [공개 이미지 출처](https://store.steampowered.com/app/2246340/). 거대한 크리처 크기를 사람과 비교, 피부·털·비늘의 조형, 날씨/지역의 색과 가독성 변화.
+
+<a id="s50"></a>
+- **S50 · DOOM: The Dark Ages** — [공식 게임 페이지](https://www.xbox.com/en-US/games/doom-the-dark-ages) · [공개 이미지 출처](https://store.steampowered.com/app/3017860/). 건축물 대형 스케일과 캐릭터 대비, 붉은/밝은 발광 포인트나 효과와 어두운 환경, 진행 시야.
+
+<a id="s51"></a>
+- **S51 · Battlefield 6** — [공식 게임 페이지](https://www.playstation.com/en-us/games/battlefield-6/) · [공개 이미지 출처](https://store.steampowered.com/app/2807960/). 건물/지형의 재질 단계, 작은 플레이 대상과 대형 환경, 먼지·파편의 레이어와 HUD 가독성.
+
+<a id="s52"></a>
+- **S52 · ARC Raiders** — [공식 게임 페이지](https://www.playstation.com/en-us/games/arc-raiders/) · [공개 이미지 출처](https://store.steampowered.com/app/1808500/). 낡은 산업 소품과 비일상적 기계의 형태 언어, 원거리 실루엣, 희소하고 넓은 공간의 색과 조명.
+
+<a id="s53"></a>
+- **S53 · Split Fiction** — [공식 게임 페이지](https://www.playstation.com/en-us/games/split-fiction/) · [공개 이미지 출처](https://store.steampowered.com/app/2001120/). 서로 다른 세계의 색·재질을 유지하면서 2개 화면의 주인공, 목표와 상호작용이 작은 영역에서도 읽히는지.
+
+<a id="s54"></a>
+- **S54 · South of Midnight** — [공식 게임 페이지](https://www.xbox.com/en-US/games/south-of-midnight) · [공개 이미지 출처](https://store.steampowered.com/app/1934570/). 천·목재·인형의 촉감, 큰 실루엣과 작품의 조명, 움직임의 의도적인 스타일과 입력 반응의 분리.
+
+<a id="s55"></a>
+- **S55 · REMATCH** — [공식 게임 페이지](https://www.playstation.com/en-us/games/rematch/) · [공개 이미지 출처](https://store.steampowered.com/app/2138720/). 사실적 방송 축구와 다른 플레이어 중심 구도, 단순화된 선수·구장과 공의 시각 대비.
+
+<a id="s56"></a>
+- **S56 · Hades II** — [공식 게임 페이지](https://www.supergiantgames.com/games/hades-ii/) · [공개 이미지 출처](https://store.steampowered.com/app/1145350/). 다크 환경·채색된 인물/효과, 아이소메트릭에 가까운 공간 읽기, 공격 구간의 색 대비.
+
+<a id="s57"></a>
+- **S57 · Hollow Knight: Silksong** — [공식 게임 페이지](https://store.steampowered.com/app/1030300/Hollow_Knight_Silksong/) · [공개 이미지 출처](https://store.steampowered.com/app/1030300/). 실루엣이 명확한 캐릭터, 어둡거나 섬세한 다층 배경, 실제 플랫폼 경계와 전경 겹침.
+
+<a id="s58"></a>
+- **S58 · Anno 117: Pax Romana** — [공식 게임 페이지](https://www.ubisoft.com/en-us/game/anno/117-pax-romana) · [공개 이미지 출처](https://store.steampowered.com/app/3274580/). 상공의 건물 형태와 도로망, 경제 활동 개체의 눈에 보이는 규모와 구역의 디자인 차이.
+
+<a id="s59"></a>
+- **S59 · Sid Meier's Civilization VII** — [공식 게임 페이지](https://civilization.2k.com/civ-vii/) · [공개 이미지 출처](https://store.steampowered.com/app/1295660/). 육각 타일의 접합, 지형/물/도시 크기와 유닛, 선택/이동 가능한 칸 구분.
+
+<a id="s60"></a>
+- **S60 · Two Point Museum** — [공식 게임 페이지](https://www.twopointstudios.com/games/two-point-museum/) · [공개 이미지 출처](https://store.steampowered.com/app/2185060/). 단순한 인물 비율, 장식과 기능성 전시의 명확한 차이, 상공 카메라의 배치 가독성.
+
+<a id="s61"></a>
+- **S61 · Blue Prince** — [공식 게임 페이지](https://store.steampowered.com/app/1569580/Blue_Prince/) · [공개 이미지 출처](https://store.steampowered.com/app/1569580/). 방 안의 형태와 문, 도면/선택지의 시각 언어, 단서와 장식의 명도·구도 차이.
+
+<a id="s62"></a>
+- **S62 · Frostpunk 2** — [공식 게임 페이지](https://store.steampowered.com/app/1601580/Frostpunk_2/) · [공개 이미지 출처](https://store.steampowered.com/app/1601580/). 차가운 환경의 온도 대비, 국소 불빛과 대기·눈의 밀도, 지구 배치와 자원 정보 계층.
+
+<a id="s63"></a>
+- **S63 · TEKKEN 8** — [공식 게임 페이지](https://www.playstation.com/en-us/games/tekken-8/) · [공개 이미지 출처](https://store.steampowered.com/app/1778820/). 게임 카메라의 두 캐릭터 비율, 얼굴·신체·의상 재질, 강한 효과 아래 읽히는 포즈와 배경 레이어.
+
+<a id="s64"></a>
+- **S64 · Marvel Rivals** — [공식 게임 페이지](https://www.playstation.com/en-us/games/marvel-rivals/) · [공개 이미지 출처](https://store.steampowered.com/app/2767030/). 여러 캐릭터 서로 다른 형태와 원거리 실루엣, 강한 색/선화 및 효과의 상태 정보 역할.
+
+<a id="s65"></a>
+- **S65 · MARVEL Tōkon: Fighting Souls** — [공식 게임 페이지](https://www.playstation.com/en-us/games/marvel-tokon-fighting-souls/) · [공개 이미지 출처](https://store.steampowered.com/app/3787240/). 한국/일본 애니메이션풍 굵은 색면, 움직이는 중에도 읽히는 포즈, 효과와 카메라 타이밍, 대전 화면 UI.
+
+<a id="s66"></a>
+- **S66 · Black Myth: Wukong** — [공식 게임 페이지](https://store.steampowered.com/app/2358720/Black_Myth_Wukong/) · [공개 이미지 출처](https://store.steampowered.com/app/2358720/). 고밀도 자연·건축과 독특한 캐릭터 실루엣, 섬세한 재질과 카메라 거리에서의 정보량.
+
+<a id="s67"></a>
+- **S67 · Senua’s Saga: Hellblade II** — [공식 게임 페이지](https://store.steampowered.com/app/2461850/Senuas_Saga_Hellblade_II/) · [공개 이미지 출처](https://store.steampowered.com/app/2461850/). 얼굴과 인체의 실제 3D 볼륨, 머리카락, 의상과 자연 광원, 클로즈업과 실제 이동 구도의 차이.
+
+<a id="s68"></a>
+- **S68 · Indiana Jones and the Great Circle** — [공식 게임 페이지](https://store.steampowered.com/app/2677660/Indiana_Jones_and_the_Great_Circle/) · [공개 이미지 출처](https://store.steampowered.com/app/2677660/). 실내·유적의 높이/크기와 재질, 인물·상호작용 물체의 화면 비율, 시야 전환.
+
+<a id="s69"></a>
+- **S69 · Microsoft Flight Simulator 2024** — [공식 게임 페이지](https://store.steampowered.com/app/2537590/Microsoft_Flight_Simulator_2024/) · [공개 이미지 출처](https://store.steampowered.com/app/2537590/). 높이별 지형 색·상세 밀도, 대기 원근, 구름과 광원, 콕핏/외부 카메라 대비.
+
+<a id="s70"></a>
+- **S70 · Planet Coaster 2** — [공식 게임 페이지](https://store.steampowered.com/app/2688950/Planet_Coaster_2/) · [공개 이미지 출처](https://store.steampowered.com/app/2688950/). 멀리서 읽히는 시설별 큰 실루엣과 색, 손님 군집과 건설 미리보기, 놀이기구의 재질.
+
+<a id="s71"></a>
+- **S71 · Balatro** — [공식 게임 페이지](https://store.steampowered.com/app/2379780/Balatro/) · [공개 이미지 출처](https://store.steampowered.com/app/2379780/). 평평한 카드와 차별적 효과, 제한 컬러/복고 표현, 계산 결과를 읽는 큰 정보 계층.
+
+<a id="s72"></a>
+- **S72 · Ghost of Yōtei** — [공식 게임 페이지](https://www.playstation.com/en-us/games/ghost-of-yotei/) · [공개 이미지 출처](https://www.playstation.com/en-us/games/ghost-of-yotei/). 넓은 풍경의 색 대비, 바람을 느끼게 하는 식생의 시각 연출, 캐릭터와 랜드마크 명암 비율. 포토모드와 기본 이동 화면 구분.
+
+<a id="s73"></a>
+- **S73 · Death Stranding 2: On The Beach** — [공식 게임 페이지](https://www.playstation.com/en-us/games/death-stranding-2-on-the-beach/) · [공개 이미지 출처](https://www.playstation.com/en-us/games/death-stranding-2-on-the-beach/). 큰 원경과 작은 인간의 스케일 대비, 바위·토양의 재질, 고립감을 만드는 여백과 캐릭터 가독성.
+
+<a id="s74"></a>
+- **S74 · SAROS** — [공식 게임 페이지](https://www.playstation.com/en-us/games/saros/) · [공개 이미지 출처](https://www.playstation.com/en-us/games/saros/). 발광 이펙트별 색·형태·크기, 어두운 SF 공간과 플레이어의 가시성, 다수 효과가 겹치는 장면.
+
+<a id="s75"></a>
+- **S75 · ASTRO BOT** — [공식 게임 페이지](https://www.playstation.com/en-us/games/astro-bot/) · [공개 이미지 출처](https://www.playstation.com/en-us/games/astro-bot/). 작은 주인공의 큰 실루엣·둥근 모서리, 광택/무광 재질 대비, 다채로운 공간의 동작 가능 오브젝트 구분.
+
+<a id="s76"></a>
+- **S76 · Mario Kart World** — [공식 게임 페이지](https://www.nintendo.com/us/store/products/mario-kart-world-switch-2/) · [공개 이미지 출처](https://www.nintendo.com/us/store/products/mario-kart-world-switch-2/). 캐릭터 차량의 과장된 실루엣, 색감이 풍부한 환경의 도로 경계, 속도/경기 목표 읽기.
+
+<a id="s77"></a>
+- **S77 · Donkey Kong Bananza** — [공식 게임 페이지](https://www.nintendo.com/us/gaming-systems/switch-2/featured-games/donkey-kong-bananza/) · [공개 이미지 출처](https://www.nintendo.com/us/store/products/nintendo-switch-2-donkey-kong-bananza-121485/). 파괴되는 색면의 층과 단단한/부드러운 부분의 시각 구분, 과장된 캐릭터 형태와 지형 스케일.
+
+<a id="s78"></a>
+- **S78 · Yoshi and the Mysterious Book** — [공식 게임 페이지](https://www.nintendo.com/us/store/products/yoshi-and-the-mysterious-book-switch-2/) · [공개 이미지 출처](https://www.nintendo.com/us/store/products/yoshi-and-the-mysterious-book-switch-2/). 생물 형태와 움직임의 구분, 책 페이지처럼 읽히는 연출, 배경과 상호작용의 일관성.
+
+<a id="s79"></a>
+- **S79 · Pokémon Pokopia** — [공식 게임 페이지](https://www.nintendo.com/us/store/products/pokemon-pokopia-switch-2/) · [공개 이미지 출처](https://www.nintendo.com/us/store/products/pokemon-pokopia-switch-2/). 간결한 블록 단위 지형과 가구, 캐릭터의 형태 대비, 환경 변화의 상태 전달.
+
+<a id="s80"></a>
+- **S80 · Rhythm Heaven Groove** — [공식 게임 페이지](https://www.nintendo.com/us/store/products/rhythm-heaven-groove-switch/) · [공개 이미지 출처](https://www.nintendo.com/us/store/products/rhythm-heaven-groove-switch/). 간결한 그림과 큰 변형/동작으로 타이밍을 전달하는 구조, 상태 정보의 과잉을 줄인 레이아웃.
+
+<a id="s81"></a>
+- **S81 · Metroid Prime 4: Beyond** — [공식 게임 페이지](https://www.nintendo.com/us/store/products/metroid-prime-4-beyond-switch/) · [공개 이미지 출처](https://www.nintendo.com/us/store/products/metroid-prime-4-beyond-switch/). 바이옴별 빛과 구조·문/상호작용의 시각 어휘, 플레이어 1인칭 화면과 공간의 대비.
+
+<a id="s82"></a>
+- **S82 · Monster Hunter Stories 3: Twisted Reflection** — [공식 게임 페이지](https://www.playstation.com/en-us/games/monster-hunter-stories-3-twisted-reflection/) · [공개 이미지 출처](https://store.steampowered.com/app/2852190/). 캐릭터·크리처의 큰 실루엣, 형태와 명암을 정리한 표현, 화사한 판타지 배경과 턴제 메뉴의 가독성.
+
+<a id="s83"></a>
+- **S83 · Arknights: Endfield** — [공식 게임 페이지](https://blog.playstation.com/2026/01/16/arknights-endfield-hits-ps5-on-january-22-new-action-rpg-gameplay-details-revealed/) · [공개 이미지 출처](https://blog.playstation.com/2026/01/16/arknights-endfield-hits-ps5-on-january-22-new-action-rpg-gameplay-details-revealed/). 애니풍 캐릭터와 정교한 산업 시설·지형의 표현 조율, 인물과 설비의 색·재질, 생산 경로의 화면 정보.
+
+<a id="s84"></a>
+- **S84 · NTE: Neverness to Everness** — [공식 게임 페이지](https://www.playstation.com/en-us/games/nte-neverness-to-everness/) · [공개 이미지 출처](https://blog.playstation.com/2024/07/17/neverness-to-everness-gameplay-showcases-supernatural-urban-open-world-rpg-coming-to-ps5/). 애니풍 캐릭터와 더 현실적인 도시 환경의 조화, 길과 건물의 스케일, 조명의 시간대와 정보 계층.
+
+<a id="s85"></a>
+- **S85 · inZOI** — [공식 게임 페이지](https://store.steampowered.com/app/2456740/inZOI/) · [공개 이미지 출처](https://store.steampowered.com/app/2456740/). 현실적 인체·의상·도시/실내 조명, 모형 비례와 실제 생활 행동, 편집 UI와 게임 내 공간의 연결.

@@ -1356,6 +1356,3782 @@
         "guide-request-framework",
         "guide-agent-verification"
       ]
+    },
+    {
+      "id": "game-forza-horizon-6",
+      "title": "Forza Horizon 6",
+      "category": "game-reference",
+      "summary": "차량 도장 반사, 유리와 고무의 재질 구분, 도시·시골 랜드마크, 차와 배경의 대비. 주행 중 전방 도로와 차체가 읽히는지.",
+      "keywords": [
+        "Forza Horizon 6",
+        "2026",
+        "현실풍 오픈월드 레이싱",
+        "racing",
+        "레이싱",
+        "realistic",
+        "PBR",
+        "car",
+        "open world",
+        "일본",
+        "자동차",
+        "환경",
+        "날씨",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/forza-horizon-6.md",
+      "visuals": [],
+      "sources": [
+        "S33"
+      ],
+      "related": [
+        "art-realistic-pbr",
+        "genre-arcade-racing",
+        "gfx-racing-material-and-camera"
+      ],
+      "release_year": 2026,
+      "release_status": "released",
+      "genre": "현실풍 오픈월드 레이싱",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2483190/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/706eb79418b2a74192de059693ddcbfaa803108a/ss_706eb79418b2a74192de059693ddcbfaa803108a.600x338.jpg?t=1797379308",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/706eb79418b2a74192de059693ddcbfaa803108a/ss_706eb79418b2a74192de059693ddcbfaa803108a.1920x1080.jpg?t=1797379308",
+          "observation": "야간 도시 네온이 차량 도장과 유리 표면에 나타나고, 도로 이동 표현으로 속도감을 강조한다.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2483190/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/ffea3efe4e67b24ceb6f9bd0919b1ebac344b61b/ss_ffea3efe4e67b24ceb6f9bd0919b1ebac344b61b.600x338.jpg?t=1797379308",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2483190/ffea3efe4e67b24ceb6f9bd0919b1ebac344b61b/ss_ffea3efe4e67b24ceb6f9bd0919b1ebac344b61b.1920x1080.jpg?t=1797379308",
+          "observation": "밝은 낮의 꽃잎이 많은 도로와 차량 후방 구도. 야간과 다른 환경색·조명 대비를 확인할 수 있다.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-resident-evil-requiem",
+      "title": "Resident Evil Requiem",
+      "category": "game-reference",
+      "summary": "얼굴·옷의 실재 질감, 광원의 제한 때문에 생기는 명암 대비, 중요한 이동 경로의 읽기. 연출 컷과 조작 화면을 구분.",
+      "keywords": [
+        "Resident Evil Requiem",
+        "2026",
+        "현실풍 시네마틱 생존 호러",
+        "horror",
+        "realistic",
+        "cinematic",
+        "low-key",
+        "실사",
+        "호러",
+        "조명",
+        "인물",
+        "그림자",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/resident-evil-requiem.md",
+      "visuals": [],
+      "sources": [
+        "S34"
+      ],
+      "related": [
+        "art-realistic-pbr",
+        "genre-survival-horror",
+        "gfx-cinematic-character-realism",
+        "gfx-controlled-darkness"
+      ],
+      "release_year": 2026,
+      "release_status": "released",
+      "genre": "현실풍 시네마틱 생존 호러",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/3764200/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/08af4e9398b8e45152bfbedce3bc24d22e2c0990/ss_08af4e9398b8e45152bfbedce3bc24d22e2c0990.600x338.jpg?t=1798076642",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/08af4e9398b8e45152bfbedce3bc24d22e2c0990/ss_08af4e9398b8e45152bfbedce3bc24d22e2c0990.1920x1080.jpg?t=1798076642",
+          "observation": "얼굴 근접의 낮은 조명과 피부/헤어의 세부. 영화적 인물 화면으로 분류.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/3764200/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/a5ad021e191c2f3cfcb4fcdd7abe193c887b3500/ss_a5ad021e191c2f3cfcb4fcdd7abe193c887b3500.600x338.jpg?t=1798076642",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3764200/a5ad021e191c2f3cfcb4fcdd7abe193c887b3500/ss_a5ad021e191c2f3cfcb4fcdd7abe193c887b3500.1920x1080.jpg?t=1798076642",
+          "observation": "어두운 실내 전경과 국소광원의 밝기가 크게 대조되는 공간.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-pragmata",
+      "title": "PRAGMATA",
+      "category": "game-reference",
+      "summary": "금속·도장·고무 등 다른 재질, 미래 산업 시설의 규모·기하형·조명, UI가 공간과 분리되는 방식.",
+      "keywords": [
+        "PRAGMATA",
+        "2026",
+        "하드 SF 3인칭 액션",
+        "sci-fi",
+        "hard surface",
+        "realistic",
+        "hard-surface",
+        "달",
+        "우주",
+        "공업",
+        "메카",
+        "산업",
+        "액션",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/pragmata.md",
+      "visuals": [],
+      "sources": [
+        "S35"
+      ],
+      "related": [
+        "art-realistic-pbr",
+        "genre-third-person-action",
+        "gfx-hard-surface-sci-fi",
+        "gfx-graphic-industrial-sci-fi"
+      ],
+      "release_year": 2026,
+      "release_status": "released",
+      "genre": "하드 SF 3인칭 액션",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/3357650/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/62486c0475c7bf1a14889d61a51ad24f09e5f044/ss_62486c0475c7bf1a14889d61a51ad24f09e5f044.600x338.jpg?t=1797909207",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/62486c0475c7bf1a14889d61a51ad24f09e5f044/ss_62486c0475c7bf1a14889d61a51ad24f09e5f044.1920x1080.jpg?t=1797909207",
+          "observation": "회색 곡면 하드서피스 외장과 적색 시설 조명의 대비가 두드러진다.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/3357650/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/9699288b90d0aad320e998f107b59edd27e9ea61/ss_9699288b90d0aad320e998f107b59edd27e9ea61.600x338.jpg?t=1797909207",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3357650/9699288b90d0aad320e998f107b59edd27e9ea61/ss_9699288b90d0aad320e998f107b59edd27e9ea61.1920x1080.jpg?t=1797909207",
+          "observation": "인물 얼굴과 섬세한 머리카락, 배경의 기술 시설 재질을 비교할 수 있는 근접 장면.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-marathon",
+      "title": "Marathon",
+      "category": "game-reference",
+      "summary": "고채도 포인트 컬러가 무채색 산업 공간에서 어떤 정보 역할을 하는지, 형태·타이포·재질의 간결성.",
+      "keywords": [
+        "Marathon",
+        "2026",
+        "그래픽 디자인형 스타일화 SF FPS",
+        "fps",
+        "extraction",
+        "science fiction",
+        "graphic design",
+        "neo-brutalism",
+        "typography",
+        "그래픽디자인",
+        "색면",
+        "산업",
+        "미래",
+        "슈터",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/marathon.md",
+      "visuals": [],
+      "sources": [
+        "S36"
+      ],
+      "related": [
+        "art-minimalist-vector",
+        "genre-fps",
+        "gfx-hard-surface-sci-fi",
+        "gfx-graphic-industrial-sci-fi"
+      ],
+      "release_year": 2026,
+      "release_status": "released",
+      "genre": "그래픽 디자인형 스타일화 SF FPS",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/3065800/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/91c4faf693aff2aaf10c46cbea39f46ee42cc308/ss_91c4faf693aff2aaf10c46cbea39f46ee42cc308.600x338.jpg?t=1797357696",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/91c4faf693aff2aaf10c46cbea39f46ee42cc308/ss_91c4faf693aff2aaf10c46cbea39f46ee42cc308.1920x1080.jpg?t=1797357696",
+          "observation": "보라/청록 환경과 밝은 적색 반투명 효과의 큰 색면.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/3065800/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/6d77d5dbb3fa3a659b15d8e229507b35619dcf6e/ss_6d77d5dbb3fa3a659b15d8e229507b35619dcf6e.600x338.jpg?t=1797357696",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3065800/6d77d5dbb3fa3a659b15d8e229507b35619dcf6e/ss_6d77d5dbb3fa3a659b15d8e229507b35619dcf6e.1920x1080.jpg?t=1797357696",
+          "observation": "선명한 붉은 식생·캐릭터 및 밝은 사각 효과와 어두운 공간 대비.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-gears-of-war-eday",
+      "title": "Gears of War: E-Day",
+      "category": "game-reference",
+      "summary": "파손된 도시 스케일, 재질의 큰 마모/먼지와 캐릭터 실루엣의 대비, 실제 플레이와 영화적 연출의 차이.",
+      "keywords": [
+        "Gears of War: E-Day",
+        "2026",
+        "시네마틱 3인칭 액션, 도시 재난",
+        "third-person",
+        "cinematic",
+        "realism",
+        "urban",
+        "destruction",
+        "도시",
+        "파편",
+        "액션",
+        "실사",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/gears-of-war-eday.md",
+      "visuals": [],
+      "sources": [
+        "S37"
+      ],
+      "related": [
+        "art-realistic-pbr",
+        "genre-third-person-action"
+      ],
+      "release_year": 2026,
+      "release_status": "released",
+      "genre": "시네마틱 3인칭 액션, 도시 재난",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/3010850/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3010850/82631b6762963c60ad1ea684fac235686a10027b/ss_82631b6762963c60ad1ea684fac235686a10027b.600x338.jpg?t=1794241534",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3010850/82631b6762963c60ad1ea684fac235686a10027b/ss_82631b6762963c60ad1ea684fac235686a10027b.1920x1080.jpg?t=1794241534",
+          "observation": "어두운 도시 구조와 주황색의 먼 광원, 부피가 큰 캐릭터 실루엣.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/3010850/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3010850/37897def33e3cf6f7783c853aafb8dcc48b16a69/ss_37897def33e3cf6f7783c853aafb8dcc48b16a69.600x338.jpg?t=1794241534",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3010850/37897def33e3cf6f7783c853aafb8dcc48b16a69/ss_37897def33e3cf6f7783c853aafb8dcc48b16a69.1920x1080.jpg?t=1794241534",
+          "observation": "화면 속 어두운 엄폐 오브젝트와 밝은 경로, 게임 HUD가 동시에 보이는 화면.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-crimson-desert",
+      "title": "Crimson Desert",
+      "category": "game-reference",
+      "summary": "원경의 산세/지평선과 전경의 상세 스케일, 광원과 지형의 통일성, 넓은 지역에서 주요 경로를 읽게 하는 정보.",
+      "keywords": [
+        "Crimson Desert",
+        "2026",
+        "현실감 있는 대형 판타지 오픈월드",
+        "open world",
+        "fantasy",
+        "realistic",
+        "terrain",
+        "large-scale",
+        "대형월드",
+        "판타지",
+        "자연",
+        "거대지형",
+        "실사",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/crimson-desert.md",
+      "visuals": [],
+      "sources": [
+        "S38"
+      ],
+      "related": [
+        "art-realistic-pbr",
+        "genre-open-world",
+        "gfx-natural-landscape-realism"
+      ],
+      "release_year": 2026,
+      "release_status": "released",
+      "genre": "현실감 있는 대형 판타지 오픈월드",
+      "platform_note": "PC · Steam 공식 자료 (Enhanced 스토어 자료)",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/3321460/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/667d1763ae26137aafbc3140963621f530b43289/ss_667d1763ae26137aafbc3140963621f530b43289.600x338.jpg?t=1798107232",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/667d1763ae26137aafbc3140963621f530b43289/ss_667d1763ae26137aafbc3140963621f530b43289.1920x1080.jpg?t=1798107232",
+          "observation": "넓은 숲과 산의 원경, 큰 바위 지형 사이 작은 캐릭터로 규모감이 형성된다.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/3321460/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/b154a083ff9a746c71a1513334042e1bb9403a8b/ss_b154a083ff9a746c71a1513334042e1bb9403a8b.600x338.jpg?t=1798107232",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3321460/b154a083ff9a746c71a1513334042e1bb9403a8b/ss_b154a083ff9a746c71a1513334042e1bb9403a8b.1920x1080.jpg?t=1798107232",
+          "observation": "따뜻한 건조 지형과 복수 캐릭터, 밝은 효과가 있는 장면. Steam 등록 이름은 Crimson Desert Enhanced.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-nioh-3",
+      "title": "Nioh 3",
+      "category": "game-reference",
+      "summary": "역사적 재질 및 정원/건축의 공간, 특수 효과와 인간/초자연적 존재의 실루엣, 전조의 판독.",
+      "keywords": [
+        "Nioh 3",
+        "2026",
+        "일본 다크 판타지 액션 RPG",
+        "action rpg",
+        "oriental",
+        "folklore",
+        "dark fantasy",
+        "japan",
+        "다크판타지",
+        "일본",
+        "액션RPG",
+        "요괴",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/nioh-3.md",
+      "visuals": [],
+      "sources": [
+        "S39"
+      ],
+      "related": [
+        "art-realistic-pbr",
+        "genre-action-rpg"
+      ],
+      "release_year": 2026,
+      "release_status": "released",
+      "genre": "일본 다크 판타지 액션 RPG",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/3681010/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681010/c65877619b70c51d6be030c20b5c37bcfaf2e248/ss_c65877619b70c51d6be030c20b5c37bcfaf2e248.600x338.jpg?t=1798172696",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681010/c65877619b70c51d6be030c20b5c37bcfaf2e248/ss_c65877619b70c51d6be030c20b5c37bcfaf2e248.1920x1080.jpg?t=1798172696",
+          "observation": "검은 하늘·붉은 원경과 작은 캐릭터, 멀리까지 이어진 풍경.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/3681010/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681010/8c9333bf3f28194cb8113af455ecaf1aa45a0050/ss_8c9333bf3f28194cb8113af455ecaf1aa45a0050.600x338.jpg?t=1798172696",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3681010/8c9333bf3f28194cb8113af455ecaf1aa45a0050/ss_8c9333bf3f28194cb8113af455ecaf1aa45a0050.1920x1080.jpg?t=1798172696",
+          "observation": "어두운 배경에 밝은 붉은 효과와 대비되는 두 가상 캐릭터.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-dragon-quest-vii-reimagined",
+      "title": "DRAGON QUEST VII Reimagined",
+      "category": "game-reference",
+      "summary": "작은 세트의 스케일감, 둥근 캐릭터의 조형·재질, 피사계 심도와 필드의 가시성.",
+      "keywords": [
+        "DRAGON QUEST VII Reimagined",
+        "2026",
+        "디오라마·손제작 인형풍 JRPG",
+        "jrpg",
+        "diorama",
+        "miniature",
+        "handcrafted",
+        "doll",
+        "디오라마",
+        "미니어처",
+        "인형",
+        "턴제",
+        "rpg",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/dragon-quest-vii-reimagined.md",
+      "visuals": [],
+      "sources": [
+        "S40"
+      ],
+      "related": [
+        "art-clay-stop-motion",
+        "genre-action-rpg",
+        "gfx-anime-3d-motion",
+        "gfx-handcrafted-diorama"
+      ],
+      "release_year": 2026,
+      "release_status": "released",
+      "genre": "디오라마·손제작 인형풍 JRPG",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2499860/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2499860/61ecb8567de5ab0392bd229ffad5dec14eb29279/ss_61ecb8567de5ab0392bd229ffad5dec14eb29279.600x338.jpg?t=1796383556",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2499860/61ecb8567de5ab0392bd229ffad5dec14eb29279/ss_61ecb8567de5ab0392bd229ffad5dec14eb29279.1920x1080.jpg?t=1796383556",
+          "observation": "조형이 인형처럼 둥글며 옷의 색과 재질이 분명히 구분되는 캐릭터 군.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2499860/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2499860/c03aa2077121ddeddfc38e0aae8b09fc605ca27d/ss_c03aa2077121ddeddfc38e0aae8b09fc605ca27d.600x338.jpg?t=1796383556",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2499860/c03aa2077121ddeddfc38e0aae8b09fc605ca27d/ss_c03aa2077121ddeddfc38e0aae8b09fc605ca27d.1920x1080.jpg?t=1796383556",
+          "observation": "물과 산, 작은 건물·지형이 미니어처 세트처럼 정리된 상공 구도.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-mouse-pi-for-hire",
+      "title": "MOUSE: P.I. For Hire",
+      "category": "game-reference",
+      "summary": "검은 잉크/흰 색면, 과장된 가상 캐릭터 사지와 포즈, 1인칭 공간 안의 그림 캐릭터의 표현 차이.",
+      "keywords": [
+        "MOUSE: P.I. For Hire",
+        "2026",
+        "흑백 러버호스 손그림 FPS",
+        "fps",
+        "noir",
+        "rubber hose",
+        "2d sprites",
+        "3d",
+        "monochrome",
+        "흑백",
+        "고전만화",
+        "러버호스",
+        "동물",
+        "손그림",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/mouse-pi-for-hire.md",
+      "visuals": [],
+      "sources": [
+        "S41"
+      ],
+      "related": [
+        "art-hand-drawn-2d",
+        "art-comic-book",
+        "genre-fps",
+        "gfx-rubber-hose-noir"
+      ],
+      "release_year": 2026,
+      "release_status": "released",
+      "genre": "흑백 러버호스 손그림 FPS",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2416450/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2416450/1421d042bc447e6cc39ce8d794006dd4e6e9d19a/ss_1421d042bc447e6cc39ce8d794006dd4e6e9d19a.600x338.jpg?t=1797531420",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2416450/1421d042bc447e6cc39ce8d794006dd4e6e9d19a/ss_1421d042bc447e6cc39ce8d794006dd4e6e9d19a.1920x1080.jpg?t=1797531420",
+          "observation": "흑백 잉크 캐릭터를 어두운 입체 공간과 한 화면에 배치.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2416450/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2416450/2b9d88085cefee83819b2facebb8d918ee340c82/ss_2b9d88085cefee83819b2facebb8d918ee340c82.600x338.jpg?t=1797531420",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2416450/2b9d88085cefee83819b2facebb8d918ee340c82/ss_2b9d88085cefee83819b2facebb8d918ee340c82.1920x1080.jpg?t=1797531420",
+          "observation": "평면 그림처럼 읽히는 캐릭터와 여러 대상, 실제 1인칭 시점의 비교.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-replaced",
+      "title": "REPLACED",
+      "category": "game-reference",
+      "summary": "픽셀 기반 캐릭터와 깊이 있는 전후 레이어, 네온 국소색, 조명의 방향과 명암, 플레이 동선 대비.",
+      "keywords": [
+        "REPLACED",
+        "2026",
+        "시네마틱 2.5D 픽셀 아트",
+        "pixel",
+        "2.5d",
+        "cinematic",
+        "retro futurism",
+        "neon",
+        "도트",
+        "픽셀아트",
+        "횡스크롤",
+        "레트로퓨처",
+        "조명",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/replaced.md",
+      "visuals": [],
+      "sources": [
+        "S42"
+      ],
+      "related": [
+        "art-pixel-art",
+        "art-hd-2d",
+        "genre-platformer",
+        "gfx-cinematic-pixel-25d"
+      ],
+      "release_year": 2026,
+      "release_status": "released",
+      "genre": "시네마틱 2.5D 픽셀 아트",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/1663850/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1663850/a70da3ddecce98827ea3a5c05aa2817ff441d504/ss_a70da3ddecce98827ea3a5c05aa2817ff441d504.600x338.jpg?t=1797592512",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1663850/a70da3ddecce98827ea3a5c05aa2817ff441d504/ss_a70da3ddecce98827ea3a5c05aa2817ff441d504.1920x1080.jpg?t=1797592512",
+          "observation": "옆에서 보는 픽셀 기반 장면의 강한 역광·층별 깊이와 게임 HUD.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/1663850/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1663850/b6cd61c464ea2dfbd5ae1f306b986944911b21c6/ss_b6cd61c464ea2dfbd5ae1f306b986944911b21c6.600x338.jpg?t=1797592512",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1663850/b6cd61c464ea2dfbd5ae1f306b986944911b21c6/ss_b6cd61c464ea2dfbd5ae1f306b986944911b21c6.1920x1080.jpg?t=1797592512",
+          "observation": "주황 빛의 시네마틱 구도와 어두운 전경 레이어, 게임 플레이의 직접 증거는 아님.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-reanimal",
+      "title": "REANIMAL",
+      "category": "game-reference",
+      "summary": "작은 인물과 거대한 환경 대비, 그림자·빈 공간의 사용, 두 사람이 공유하는 구도의 정보 우선순위.",
+      "keywords": [
+        "REANIMAL",
+        "2026",
+        "음울한 디오라마·공포 연출",
+        "horror",
+        "cinematic",
+        "shared camera",
+        "diorama",
+        "도시",
+        "공포",
+        "디렉티드 카메라",
+        "폐쇄감",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/reanimal.md",
+      "visuals": [],
+      "sources": [
+        "S43"
+      ],
+      "related": [
+        "art-realistic-pbr",
+        "genre-survival-horror",
+        "gfx-controlled-darkness",
+        "gfx-handcrafted-diorama",
+        "gfx-split-screen-visual-hierarchy"
+      ],
+      "release_year": 2026,
+      "release_status": "released",
+      "genre": "음울한 디오라마·공포 연출",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2129530/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2129530/dccf798f7e98af871edc4b625700f2005854e9cb/ss_dccf798f7e98af871edc4b625700f2005854e9cb.600x338.jpg?t=1797617935",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2129530/dccf798f7e98af871edc4b625700f2005854e9cb/ss_dccf798f7e98af871edc4b625700f2005854e9cb.1920x1080.jpg?t=1797617935",
+          "observation": "어두운 원형 통로에 밝은 작은 중심 공간, 인물의 작음과 구조의 크기 대비.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2129530/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2129530/19a638fbf5e2821fae387f88e492c44801f47885/ss_19a638fbf5e2821fae387f88e492c44801f47885.600x338.jpg?t=1797617935",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2129530/19a638fbf5e2821fae387f88e492c44801f47885/ss_19a638fbf5e2821fae387f88e492c44801f47885.1920x1080.jpg?t=1797617935",
+          "observation": "푸른 비 오는 어두운 환경에서 중앙의 작은 입구가 국소광으로 구별된다.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-fc27",
+      "title": "EA SPORTS FC 27",
+      "category": "game-reference",
+      "summary": "실제 경기 카메라 거리에서 선수 실루엣·유니폼·공·잔디·경기장, 중계용 화면 정보와 리플레이 차이.",
+      "keywords": [
+        "EA SPORTS FC 27",
+        "2026",
+        "방송 중계형 실사 축구",
+        "sports",
+        "football",
+        "soccer",
+        "broadcast",
+        "stadium",
+        "축구",
+        "중계",
+        "잔디",
+        "유니폼",
+        "선수",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/fc27.md",
+      "visuals": [],
+      "sources": [
+        "S44"
+      ],
+      "related": [
+        "art-realistic-pbr",
+        "genre-sports",
+        "gfx-broadcast-sports"
+      ],
+      "release_year": 2026,
+      "release_status": "released",
+      "genre": "방송 중계형 실사 축구",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/4080220/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/355cc351a503a81c19ab33deaf6f3b8c223e4453/ss_355cc351a503a81c19ab33deaf6f3b8c223e4453.600x338.jpg?t=1797596813",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/355cc351a503a81c19ab33deaf6f3b8c223e4453/ss_355cc351a503a81c19ab33deaf6f3b8c223e4453.1920x1080.jpg?t=1797596813",
+          "observation": "근접 경기 장면에서 유니폼 색·잔디·공·선수의 동작이 구별된다. 일반 중계 카메라는 원문 영상에서 별도 확인.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/4080220/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/a6dc5c0e33a2c9b174120be6f7caa26fc9aa8288/ss_a6dc5c0e33a2c9b174120be6f7caa26fc9aa8288.600x338.jpg?t=1797596813",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4080220/a6dc5c0e33a2c9b174120be6f7caa26fc9aa8288/ss_a6dc5c0e33a2c9b174120be6f7caa26fc9aa8288.1920x1080.jpg?t=1797596813",
+          "observation": "가상 경기 근접 구도에서 공과 선수의 발·잔디 관계를 살펴볼 수 있다.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-nba2k27",
+      "title": "NBA 2K27",
+      "category": "game-reference",
+      "summary": "실내 코트 목재 바닥, 라인과 선수 그림자, 관중과 코트의 조명 구분, 공의 비행 경로와 HUD.",
+      "keywords": [
+        "NBA 2K27",
+        "2026",
+        "실사 스포츠·실내 경기장",
+        "sports",
+        "basketball",
+        "broadcast",
+        "arena",
+        "wood",
+        "lighting",
+        "농구",
+        "체육관",
+        "중계",
+        "관중",
+        "코트",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/nba2k27.md",
+      "visuals": [],
+      "sources": [
+        "S45"
+      ],
+      "related": [
+        "art-realistic-pbr",
+        "genre-sports",
+        "gfx-broadcast-sports"
+      ],
+      "release_year": 2026,
+      "release_status": "released",
+      "genre": "실사 스포츠·실내 경기장",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/4356430/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4356430/2a04508bf934834c93cfe5c91f27f45d3043a83d/ss_2a04508bf934834c93cfe5c91f27f45d3043a83d.600x338.jpg?t=1796237638",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4356430/2a04508bf934834c93cfe5c91f27f45d3043a83d/ss_2a04508bf934834c93cfe5c91f27f45d3043a83d.1920x1080.jpg?t=1796237638",
+          "observation": "실내 경기장의 밝은 조명과 뒤쪽 관중, 유니폼·등번호가 읽히는 선수 근접 구도.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/4356430/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4356430/0202201bff9e57adf4913e9c8a21062c730e0b27/ss_0202201bff9e57adf4913e9c8a21062c730e0b27.600x338.jpg?t=1796237638",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/4356430/0202201bff9e57adf4913e9c8a21062c730e0b27/ss_0202201bff9e57adf4913e9c8a21062c730e0b27.1920x1080.jpg?t=1796237638",
+          "observation": "경기장 국소 광원과 인물 피부·옷 재질의 근경. 전체 중계 HUD의 증거는 아님.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-slay-the-spire-2",
+      "title": "Slay the Spire 2",
+      "category": "game-reference",
+      "summary": "카드 이미지·비용·설명·선택 정보 계층, 적/아군 일러스트와 맵 흐름. 카드와 실제 규칙의 연결.",
+      "keywords": [
+        "Slay the Spire 2",
+        "2026",
+        "일러스트·카드 기반 전략 UI",
+        "deckbuilder",
+        "card",
+        "roguelike",
+        "2d",
+        "illustration",
+        "카드",
+        "덱빌딩",
+        "로그라이크",
+        "가독성",
+        "아이콘",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/slay-the-spire-2.md",
+      "visuals": [],
+      "sources": [
+        "S46"
+      ],
+      "related": [
+        "art-hand-drawn-2d",
+        "genre-roguelike",
+        "gfx-graphic-interface-as-world"
+      ],
+      "release_year": 2026,
+      "release_status": "early-access",
+      "genre": "일러스트·카드 기반 전략 UI",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2868840/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/1a373a95229aab0cfd97f553ecbe86092364bb9c/ss_1a373a95229aab0cfd97f553ecbe86092364bb9c.600x338.jpg?t=1797608977",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/1a373a95229aab0cfd97f553ecbe86092364bb9c/ss_1a373a95229aab0cfd97f553ecbe86092364bb9c.1920x1080.jpg?t=1797608977",
+          "observation": "카드 선택 영역의 큰 컬러와 실제 적/캐릭터·자원 표시가 함께 판독된다.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2868840/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/f3af7cb9693b9c4b6a7555227db3fef943db3992/ss_f3af7cb9693b9c4b6a7555227db3fef943db3992.600x338.jpg?t=1797608977",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2868840/f3af7cb9693b9c4b6a7555227db3fef943db3992/ss_f3af7cb9693b9c4b6a7555227db3fef943db3992.1920x1080.jpg?t=1797608977",
+          "observation": "어두운 2D 배경과 화면 하단의 색이 선명한 카드 계층, 수치가 표시된 상태.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-clair-obscur-expedition-33",
+      "title": "Clair Obscur: Expedition 33",
+      "category": "game-reference",
+      "summary": "실사와 회화적 색채의 중간, 비일상적 공간과 컬러 대비, 실제 전투 시점에서 캐릭터/턴 명령의 분리.",
+      "keywords": [
+        "Clair Obscur: Expedition 33",
+        "2025",
+        "고급 페인터리·시네마틱 턴제 RPG",
+        "painterly",
+        "fantasy",
+        "cinematic",
+        "jrpg",
+        "realistic",
+        "stylized",
+        "프랑스",
+        "그림같은",
+        "페인터리",
+        "턴제",
+        "캐릭터",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/clair-obscur-expedition-33.md",
+      "visuals": [],
+      "sources": [
+        "S47"
+      ],
+      "related": [
+        "art-stylized-painterly-3d",
+        "genre-action-rpg",
+        "gfx-painterly-realism"
+      ],
+      "release_year": 2025,
+      "release_status": "released",
+      "genre": "고급 페인터리·시네마틱 턴제 RPG",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/1903340/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/ss_483a27df5072beb3a4650634a764bda750fbcb82.600x338.jpg?t=1797521634",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/ss_483a27df5072beb3a4650634a764bda750fbcb82.1920x1080.jpg?t=1797521634",
+          "observation": "꽃이 가득한 따뜻한 전경과 청록/회백색의 거대한 비일상적 원경.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/1903340/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/ss_e49800e906e8a0f00707458c836567c933603bac.600x338.jpg?t=1797521634",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1903340/ss_e49800e906e8a0f00707458c836567c933603bac.1920x1080.jpg?t=1797521634",
+          "observation": "회화적 대기와 부유하는 거대 구조물 속 캐릭터 구도.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-kingdom-come-deliverance-ii",
+      "title": "Kingdom Come: Deliverance II",
+      "category": "game-reference",
+      "summary": "건축·의류·도구의 사용 맥락, 자연광과 일상 환경의 크기 차이, 같은 캐릭터의 플롯과 실제 플레이 시점.",
+      "keywords": [
+        "Kingdom Come: Deliverance II",
+        "2025",
+        "역사 고증 지향 오픈월드 실사",
+        "historic",
+        "realistic",
+        "first person",
+        "open world",
+        "중세",
+        "역사",
+        "고증",
+        "실사",
+        "농촌",
+        "도시",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/kingdom-come-deliverance-ii.md",
+      "visuals": [],
+      "sources": [
+        "S48"
+      ],
+      "related": [
+        "art-realistic-pbr",
+        "genre-open-world"
+      ],
+      "release_year": 2025,
+      "release_status": "released",
+      "genre": "역사 고증 지향 오픈월드 실사",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/1771300/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/ss_709f3329562cd2cfe6db70bac908b3e72eaef83b.600x338.jpg?t=1797938913",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/ss_709f3329562cd2cfe6db70bac908b3e72eaef83b.1920x1080.jpg?t=1797938913",
+          "observation": "목재 건축과 사람, 숲/길의 실제 크기 관계를 읽을 수 있는 밝은 농촌 장면.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/1771300/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/ss_935ddb59f90bc2c21c706132cb9b446fe7851c19.600x338.jpg?t=1797938913",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1771300/ss_935ddb59f90bc2c21c706132cb9b446fe7851c19.1920x1080.jpg?t=1797938913",
+          "observation": "숲과 역사풍 인물의 의복·재질, 1인칭 시점의 깊이.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-monster-hunter-wilds",
+      "title": "Monster Hunter Wilds",
+      "category": "game-reference",
+      "summary": "거대한 크리처 크기를 사람과 비교, 피부·털·비늘의 조형, 날씨/지역의 색과 가독성 변화.",
+      "keywords": [
+        "Monster Hunter Wilds",
+        "2025",
+        "생태계와 거대 생물, 환경 변화",
+        "creature",
+        "ecosystem",
+        "weather",
+        "monster",
+        "environment",
+        "action rpg",
+        "몬스터",
+        "생태",
+        "날씨",
+        "거대생물",
+        "액션",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/monster-hunter-wilds.md",
+      "visuals": [],
+      "sources": [
+        "S49"
+      ],
+      "related": [
+        "art-realistic-pbr",
+        "genre-action-rpg",
+        "gfx-natural-landscape-realism"
+      ],
+      "release_year": 2025,
+      "release_status": "released",
+      "genre": "생태계와 거대 생물, 환경 변화",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2246340/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/ss_31b5597fecf2d9a2904bc9bbf8011aacb18143db.600x338.jpg?t=1797310963",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/ss_31b5597fecf2d9a2904bc9bbf8011aacb18143db.1920x1080.jpg?t=1797310963",
+          "observation": "황금빛 넓은 평원 속 크리처 및 사람 크기의 대비, 식생 패턴.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2246340/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/ss_9245c1ede8c3fc2cd65e4890a74a01ef50b726da.600x338.jpg?t=1797310963",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2246340/ss_9245c1ede8c3fc2cd65e4890a74a01ef50b726da.1920x1080.jpg?t=1797310963",
+          "observation": "털/표면의 색과 형태가 다른 큰 생물과 작은 인물의 크기 차이.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-doom-the-dark-ages",
+      "title": "DOOM: The Dark Ages",
+      "category": "game-reference",
+      "summary": "건축물 대형 스케일과 캐릭터 대비, 붉은/밝은 발광 포인트나 효과와 어두운 환경, 진행 시야.",
+      "keywords": [
+        "DOOM: The Dark Ages",
+        "2025",
+        "어두운 중세 SF 고딕 FPS",
+        "fps",
+        "gothic",
+        "dark fantasy",
+        "realistic",
+        "readability",
+        "고딕",
+        "어둠",
+        "가상전투",
+        "이펙트",
+        "슈터",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/doom-the-dark-ages.md",
+      "visuals": [],
+      "sources": [
+        "S50"
+      ],
+      "related": [
+        "art-realistic-pbr",
+        "genre-fps"
+      ],
+      "release_year": 2025,
+      "release_status": "released",
+      "genre": "어두운 중세 SF 고딕 FPS",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/3017860/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017860/ss_ba66d42e3d1ea78e5b085682484210b390eb9ccc.600x338.jpg?t=1793834110",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017860/ss_ba66d42e3d1ea78e5b085682484210b390eb9ccc.1920x1080.jpg?t=1793834110",
+          "observation": "주황색 조명이 어두운 고딕 공간과 큰 가상 생물의 실루엣을 강조.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/3017860/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017860/ss_bbb5ead71b9321c6ba9bfc8941917136f9961fdb.600x338.jpg?t=1793834110",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3017860/ss_bbb5ead71b9321c6ba9bfc8941917136f9961fdb.1920x1080.jpg?t=1793834110",
+          "observation": "쨍한 광원과 짙은 전경, 인물/원경 형상의 명도 분리.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-battlefield-6",
+      "title": "Battlefield 6",
+      "category": "game-reference",
+      "summary": "건물/지형의 재질 단계, 작은 플레이 대상과 대형 환경, 먼지·파편의 레이어와 HUD 가독성.",
+      "keywords": [
+        "Battlefield 6",
+        "2025",
+        "현대 도시 실사풍 대규모 FPS",
+        "fps",
+        "realism",
+        "urban",
+        "destruction",
+        "smoke",
+        "vfx",
+        "도시",
+        "먼지",
+        "파괴",
+        "시각효과",
+        "슈터",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/battlefield-6.md",
+      "visuals": [],
+      "sources": [
+        "S51"
+      ],
+      "related": [
+        "art-realistic-pbr",
+        "genre-fps"
+      ],
+      "release_year": 2025,
+      "release_status": "released",
+      "genre": "현대 도시 실사풍 대규모 FPS",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2807960/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807960/79e76179d287e79a152c370dceb5e9453cc194a0/ss_79e76179d287e79a152c370dceb5e9453cc194a0.600x338.jpg?t=1796745552",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807960/79e76179d287e79a152c370dceb5e9453cc194a0/ss_79e76179d287e79a152c370dceb5e9453cc194a0.1920x1080.jpg?t=1796745552",
+          "observation": "눈과 먼지의 밝은 레이어, 캐릭터 형태 및 도시 공간의 강한 명암 대비.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2807960/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807960/1d5531516c4357004dd8056d0094bd68b5ff1aad/ss_1d5531516c4357004dd8056d0094bd68b5ff1aad.600x338.jpg?t=1796745552",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2807960/1d5531516c4357004dd8056d0094bd68b5ff1aad/ss_1d5531516c4357004dd8056d0094bd68b5ff1aad.1920x1080.jpg?t=1796745552",
+          "observation": "눈 내리는 도시에서 복수 가상 인물의 두꺼운 실루엣과 배경 조명.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-arc-raiders",
+      "title": "ARC Raiders",
+      "category": "game-reference",
+      "summary": "낡은 산업 소품과 비일상적 기계의 형태 언어, 원거리 실루엣, 희소하고 넓은 공간의 색과 조명.",
+      "keywords": [
+        "ARC Raiders",
+        "2025",
+        "레트로 미래 산업 환경·3인칭 탐험",
+        "retro futurism",
+        "industrial",
+        "third person",
+        "extraction",
+        "stylized",
+        "레트로퓨처",
+        "산업폐허",
+        "로봇",
+        "탐험",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/arc-raiders.md",
+      "visuals": [],
+      "sources": [
+        "S52"
+      ],
+      "related": [
+        "art-stylized-painterly-3d",
+        "genre-third-person-action",
+        "gfx-hard-surface-sci-fi"
+      ],
+      "release_year": 2025,
+      "release_status": "released",
+      "genre": "레트로 미래 산업 환경·3인칭 탐험",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/1808500/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/5188aa2b07920afe9753409ea9fe3d1324cfc294/ss_5188aa2b07920afe9753409ea9fe3d1324cfc294.600x338.jpg?t=1796894673",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/5188aa2b07920afe9753409ea9fe3d1324cfc294/ss_5188aa2b07920afe9753409ea9fe3d1324cfc294.1920x1080.jpg?t=1796894673",
+          "observation": "나뭇잎 사이의 밝은 빛과 전경의 어두운 캐릭터, 원거리 대상 대비.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/1808500/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/1763664f3ea80080867eafa751685b7feec950c8/ss_1763664f3ea80080867eafa751685b7feec950c8.600x338.jpg?t=1796894673",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1808500/1763664f3ea80080867eafa751685b7feec950c8/ss_1763664f3ea80080867eafa751685b7feec950c8.1920x1080.jpg?t=1796894673",
+          "observation": "어두운 산업 공간 안의 캐릭터 시점과 밝은 입구·구조물.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-split-fiction",
+      "title": "Split Fiction",
+      "category": "game-reference",
+      "summary": "서로 다른 세계의 색·재질을 유지하면서 2개 화면의 주인공, 목표와 상호작용이 작은 영역에서도 읽히는지.",
+      "keywords": [
+        "Split Fiction",
+        "2025",
+        "판타지와 SF, 분할 화면 협동 3D",
+        "co-op",
+        "split-screen",
+        "stylized",
+        "sci fi",
+        "fantasy",
+        "협동",
+        "분할화면",
+        "장르혼합",
+        "액션",
+        "두 시점",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/split-fiction.md",
+      "visuals": [],
+      "sources": [
+        "S53"
+      ],
+      "related": [
+        "art-stylized-painterly-3d",
+        "genre-third-person-action",
+        "gfx-split-screen-visual-hierarchy"
+      ],
+      "release_year": 2025,
+      "release_status": "released",
+      "genre": "판타지와 SF, 분할 화면 협동 3D",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2001120/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/c631eecc779a528b0f5d5eb6c0400f700cc12a79/ss_c631eecc779a528b0f5d5eb6c0400f700cc12a79.600x338.jpg?t=1763484567",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/c631eecc779a528b0f5d5eb6c0400f700cc12a79/ss_c631eecc779a528b0f5d5eb6c0400f700cc12a79.1920x1080.jpg?t=1763484567",
+          "observation": "두 개의 서로 다른 구도/공간을 한 화면에 두고 도드라진 색·목표를 확인 가능.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2001120/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/5e3f5393e455fad3b5fa3f2fe469d9ad6b519069/ss_5e3f5393e455fad3b5fa3f2fe469d9ad6b519069.600x338.jpg?t=1763484567",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2001120/5e3f5393e455fad3b5fa3f2fe469d9ad6b519069/ss_5e3f5393e455fad3b5fa3f2fe469d9ad6b519069.1920x1080.jpg?t=1763484567",
+          "observation": "같은 주인공들이 밝은 판타지 공간에서 조명/재질을 공유하는 근경.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-south-of-midnight",
+      "title": "South of Midnight",
+      "category": "game-reference",
+      "summary": "천·목재·인형의 촉감, 큰 실루엣과 작품의 조명, 움직임의 의도적인 스타일과 입력 반응의 분리.",
+      "keywords": [
+        "South of Midnight",
+        "2025",
+        "손제작 모형·스톱모션의 3D 액션",
+        "stop motion",
+        "maquette",
+        "handcrafted",
+        "stylized",
+        "clay",
+        "스톱모션",
+        "인형",
+        "공예",
+        "3d",
+        "애니메이션",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/south-of-midnight.md",
+      "visuals": [],
+      "sources": [
+        "S54"
+      ],
+      "related": [
+        "art-clay-stop-motion",
+        "genre-third-person-action",
+        "gfx-painterly-realism",
+        "gfx-handcrafted-diorama"
+      ],
+      "release_year": 2025,
+      "release_status": "released",
+      "genre": "손제작 모형·스톱모션의 3D 액션",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/1934570/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1934570/ss_d00b68da2754c5003dc01f73a62365bc8de03c1a.600x338.jpg?t=1791208700",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1934570/ss_d00b68da2754c5003dc01f73a62365bc8de03c1a.1920x1080.jpg?t=1791208700",
+          "observation": "실제 액션 화면에 캐릭터와 나무/괴물의 유기적 형태, 안개·색 효과.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/1934570/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1934570/ss_40596f6708fcabef80fb7ef72c1b03e4134a3869.600x338.jpg?t=1791208700",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1934570/ss_40596f6708fcabef80fb7ef72c1b03e4134a3869.1920x1080.jpg?t=1791208700",
+          "observation": "근접 인물의 과장된 형태와 발광 연출로 수공예적인 시각 방향을 관찰.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-rematch",
+      "title": "REMATCH",
+      "category": "game-reference",
+      "summary": "사실적 방송 축구와 다른 플레이어 중심 구도, 단순화된 선수·구장과 공의 시각 대비.",
+      "keywords": [
+        "REMATCH",
+        "2025",
+        "스타일화 3인칭 아케이드 스포츠",
+        "football",
+        "sports",
+        "third person",
+        "arcade",
+        "stylized",
+        "축구",
+        "3인칭",
+        "아케이드",
+        "색면",
+        "경기",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/rematch.md",
+      "visuals": [],
+      "sources": [
+        "S55"
+      ],
+      "related": [
+        "art-stylized-painterly-3d",
+        "genre-sports",
+        "gfx-broadcast-sports",
+        "gfx-racing-material-and-camera"
+      ],
+      "release_year": 2025,
+      "release_status": "released",
+      "genre": "스타일화 3인칭 아케이드 스포츠",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2138720/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138720/f27b62620af398202c73f3f4990a0e3be34bba4b/ss_f27b62620af398202c73f3f4990a0e3be34bba4b.600x338.jpg?t=1796807011",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138720/f27b62620af398202c73f3f4990a0e3be34bba4b/ss_f27b62620af398202c73f3f4990a0e3be34bba4b.1920x1080.jpg?t=1796807011",
+          "observation": "밝은 팀 컬러와 녹색 경기장, 공·골대가 같이 읽히는 3인칭에 가까운 연출 구도.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2138720/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138720/ss_bbe8507b799511b9008af67ac5c32115a9765abf.600x338.jpg?t=1796807011",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2138720/ss_bbe8507b799511b9008af67ac5c32115a9765abf.1920x1080.jpg?t=1796807011",
+          "observation": "선수 뒤에서 넓은 구장·관중·밝은 구장 조명과 팀 색 대비.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-hades-ii",
+      "title": "Hades II",
+      "category": "game-reference",
+      "summary": "다크 환경·채색된 인물/효과, 아이소메트릭에 가까운 공간 읽기, 공격 구간의 색 대비.",
+      "keywords": [
+        "Hades II",
+        "2025",
+        "회화적 아이소메트릭 로그라이트",
+        "roguelite",
+        "isometric",
+        "painterly",
+        "illustrated",
+        "vfx",
+        "로그라이트",
+        "쿼터뷰",
+        "회화적",
+        "액션",
+        "이펙트",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/hades-ii.md",
+      "visuals": [],
+      "sources": [
+        "S56"
+      ],
+      "related": [
+        "art-stylized-painterly-3d",
+        "genre-roguelike",
+        "gfx-painterly-realism",
+        "gfx-combat-vfx-readability"
+      ],
+      "release_year": 2025,
+      "release_status": "released",
+      "genre": "회화적 아이소메트릭 로그라이트",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/1145350/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145350/ss_ef0f63061d0a0a9a7e46f3b84f125d25330e8f19.600x338.jpg?t=1779901265",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145350/ss_ef0f63061d0a0a9a7e46f3b84f125d25330e8f19.1920x1080.jpg?t=1779901265",
+          "observation": "아래쪽 주체의 밝은 효과와 청색/적색 계열 배경이 분리된 가상 전투 화면.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/1145350/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145350/ss_f28befd916e59b8bf0a8a801b8a498b8adaa01eb.600x338.jpg?t=1779901265",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1145350/ss_f28befd916e59b8bf0a8a801b8a498b8adaa01eb.1920x1080.jpg?t=1779901265",
+          "observation": "인물 일러스트·대화 UI가 어두운 환경과 명료하게 구분되는 장면.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-hollow-knight-silksong",
+      "title": "Hollow Knight: Silksong",
+      "category": "game-reference",
+      "summary": "실루엣이 명확한 캐릭터, 어둡거나 섬세한 다층 배경, 실제 플랫폼 경계와 전경 겹침.",
+      "keywords": [
+        "Hollow Knight: Silksong",
+        "2025",
+        "손그림 2D 다층 메트로이드바니아",
+        "metroidvania",
+        "2d",
+        "hand drawn",
+        "side scrolling",
+        "parallax",
+        "손그림",
+        "횡스크롤",
+        "메트로이드바니아",
+        "레이어",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/hollow-knight-silksong.md",
+      "visuals": [],
+      "sources": [
+        "S57"
+      ],
+      "related": [
+        "art-hand-drawn-2d",
+        "genre-platformer",
+        "gfx-cinematic-pixel-25d"
+      ],
+      "release_year": 2025,
+      "release_status": "released",
+      "genre": "손그림 2D 다층 메트로이드바니아",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/1030300/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/09ccaa6c16f158f9df8298feb5d196098506a028/ss_09ccaa6c16f158f9df8298feb5d196098506a028.600x338.jpg?t=1797001238",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/09ccaa6c16f158f9df8298feb5d196098506a028/ss_09ccaa6c16f158f9df8298feb5d196098506a028.1920x1080.jpg?t=1797001238",
+          "observation": "푸른 다층 배경과 밝은 캐릭터/효과의 대조. 화면의 이동 가능한 경계는 실행에서 별도 검증.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/1030300/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/26950369fe4b03c2268620eb9815c8a246aa0b06/ss_26950369fe4b03c2268620eb9815c8a246aa0b06.600x338.jpg?t=1797001238",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1030300/26950369fe4b03c2268620eb9815c8a246aa0b06/ss_26950369fe4b03c2268620eb9815c8a246aa0b06.1920x1080.jpg?t=1797001238",
+          "observation": "전경의 어두운 식물과 중경 캐릭터, 뒤의 밝은 녹색 원경으로 깊이를 전달.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-anno-117-pax-romana",
+      "title": "Anno 117: Pax Romana",
+      "category": "game-reference",
+      "summary": "상공의 건물 형태와 도로망, 경제 활동 개체의 눈에 보이는 규모와 구역의 디자인 차이.",
+      "keywords": [
+        "Anno 117: Pax Romana",
+        "2025",
+        "고밀도 역사 도시·아이소메트릭 시뮬레이션",
+        "city builder",
+        "strategy",
+        "isometric",
+        "history",
+        "dense",
+        "로마",
+        "도시건설",
+        "고밀도",
+        "정교",
+        "아이소메트릭",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/anno-117-pax-romana.md",
+      "visuals": [],
+      "sources": [
+        "S58"
+      ],
+      "related": [
+        "art-realistic-pbr",
+        "genre-management-sim",
+        "gfx-dense-simulation-map"
+      ],
+      "release_year": 2025,
+      "release_status": "released",
+      "genre": "고밀도 역사 도시·아이소메트릭 시뮬레이션",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/3274580/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3274580/6e939ee9883cee83dace5d690ce94d37d4e85c35/ss_6e939ee9883cee83dace5d690ce94d37d4e85c35.600x338.jpg?t=1793873126",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3274580/6e939ee9883cee83dace5d690ce94d37d4e85c35/ss_6e939ee9883cee83dace5d690ce94d37d4e85c35.1920x1080.jpg?t=1793873126",
+          "observation": "상공에서 읽히는 광장, 건물·도로 밀도, 하단의 관리 UI.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/3274580/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3274580/568fa9dc0fdc7ecc35e95d84ddb6792e140b7fd2/ss_568fa9dc0fdc7ecc35e95d84ddb6792e140b7fd2.600x338.jpg?t=1793873126",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3274580/568fa9dc0fdc7ecc35e95d84ddb6792e140b7fd2/ss_568fa9dc0fdc7ecc35e95d84ddb6792e140b7fd2.1920x1080.jpg?t=1793873126",
+          "observation": "높은 시점에 농촌/도로/건물의 공간 규모와 정보 패널이 함께 보인다.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-civilization-vii",
+      "title": "Sid Meier's Civilization VII",
+      "category": "game-reference",
+      "summary": "육각 타일의 접합, 지형/물/도시 크기와 유닛, 선택/이동 가능한 칸 구분.",
+      "keywords": [
+        "Sid Meier's Civilization VII",
+        "2025",
+        "지도·미니어처와 고밀도 4X 전략",
+        "4x",
+        "strategy",
+        "map",
+        "terrain",
+        "hex",
+        "문명",
+        "전략",
+        "육각",
+        "지도",
+        "타일",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/civilization-vii.md",
+      "visuals": [],
+      "sources": [
+        "S59"
+      ],
+      "related": [
+        "art-stylized-painterly-3d",
+        "genre-strategy",
+        "gfx-dense-simulation-map"
+      ],
+      "release_year": 2025,
+      "release_status": "released",
+      "genre": "지도·미니어처와 고밀도 4X 전략",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/1295660/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1295660/ss_ad61e86883bed33711a00965170fc4b4ae785774.600x338.jpg?t=1792718077",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1295660/ss_ad61e86883bed33711a00965170fc4b4ae785774.1920x1080.jpg?t=1792718077",
+          "observation": "넓은 지도에서 도시, 산과 물, 소형 구조물을 밀도에 맞춰 구성.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/1295660/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1295660/ss_8c1226a5c58447773b03b6c967e9d561d3315fd7.600x338.jpg?t=1792718077",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1295660/ss_8c1226a5c58447773b03b6c967e9d561d3315fd7.1920x1080.jpg?t=1792718077",
+          "observation": "상공의 지형과 유닛의 작은 실루엣·대형 구조물 사이 관계.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-two-point-museum",
+      "title": "Two Point Museum",
+      "category": "game-reference",
+      "summary": "단순한 인물 비율, 장식과 기능성 전시의 명확한 차이, 상공 카메라의 배치 가독성.",
+      "keywords": [
+        "Two Point Museum",
+        "2025",
+        "카툰형 경영·탑다운/디오라마",
+        "management",
+        "cartoon",
+        "isometric",
+        "miniature",
+        "simulation",
+        "경영",
+        "박물관",
+        "카툰",
+        "미니어처",
+        "탑다운",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/two-point-museum.md",
+      "visuals": [],
+      "sources": [
+        "S60"
+      ],
+      "related": [
+        "art-low-poly",
+        "genre-management-sim",
+        "gfx-dense-simulation-map"
+      ],
+      "release_year": 2025,
+      "release_status": "released",
+      "genre": "카툰형 경영·탑다운/디오라마",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2185060/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2185060/04ea6066192b19166cf7ef0d9c1066cd265890f6/ss_04ea6066192b19166cf7ef0d9c1066cd265890f6.600x338.jpg?t=1797527265",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2185060/04ea6066192b19166cf7ef0d9c1066cd265890f6/ss_04ea6066192b19166cf7ef0d9c1066cd265890f6.1920x1080.jpg?t=1797527265",
+          "observation": "수족관 전시 및 통로, 소형 관람객을 밝게 정리한 배치 화면.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2185060/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2185060/9e6cbc42294ab41d4ebd29f89ec8796220f92293/ss_9e6cbc42294ab41d4ebd29f89ec8796220f92293.600x338.jpg?t=1797527265",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2185060/9e6cbc42294ab41d4ebd29f89ec8796220f92293/ss_9e6cbc42294ab41d4ebd29f89ec8796220f92293.1920x1080.jpg?t=1797527265",
+          "observation": "거대 전시품과 작은 카툰 방문객으로 시설 역할과 규모가 읽히는 근경.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-blue-prince",
+      "title": "Blue Prince",
+      "category": "game-reference",
+      "summary": "방 안의 형태와 문, 도면/선택지의 시각 언어, 단서와 장식의 명도·구도 차이.",
+      "keywords": [
+        "Blue Prince",
+        "2025",
+        "스타일화 1인칭 건물 탐험 및 퍼즐",
+        "puzzle",
+        "mystery",
+        "first person",
+        "stylized",
+        "interior",
+        "architecture",
+        "퍼즐",
+        "건축",
+        "실내",
+        "수수께끼",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/blue-prince.md",
+      "visuals": [],
+      "sources": [
+        "S61"
+      ],
+      "related": [
+        "art-stylized-painterly-3d",
+        "genre-puzzle",
+        "gfx-graphic-interface-as-world"
+      ],
+      "release_year": 2025,
+      "release_status": "released",
+      "genre": "스타일화 1인칭 건물 탐험 및 퍼즐",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/1569580/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1569580/ss_7f4511e2454604568f545436f36674451fed6353.600x338.jpg?t=1794319403",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1569580/ss_7f4511e2454604568f545436f36674451fed6353.1920x1080.jpg?t=1794319403",
+          "observation": "청회색 정돈된 내부 건축과 밝은 램프·중앙 통로의 선명한 구성.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/1569580/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1569580/ss_d04f2e766f538d3680b28574ec97f06b3274aafc.600x338.jpg?t=1794319403",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1569580/ss_d04f2e766f538d3680b28574ec97f06b3274aafc.1920x1080.jpg?t=1794319403",
+          "observation": "문 위의 방 선택 패널이 플레이 공간과 동시에 보이는 1인칭 정보 화면.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-frostpunk-2",
+      "title": "Frostpunk 2",
+      "category": "game-reference",
+      "summary": "차가운 환경의 온도 대비, 국소 불빛과 대기·눈의 밀도, 지구 배치와 자원 정보 계층.",
+      "keywords": [
+        "Frostpunk 2",
+        "2024",
+        "디스토피아 대규모 도시 시뮬레이션",
+        "strategy",
+        "city builder",
+        "atmospheric",
+        "snow",
+        "steampunk",
+        "도시",
+        "눈",
+        "증기",
+        "생존",
+        "전략",
+        "차가운 분위기",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/frostpunk-2.md",
+      "visuals": [],
+      "sources": [
+        "S62"
+      ],
+      "related": [
+        "art-realistic-pbr",
+        "genre-management-sim",
+        "gfx-dense-simulation-map"
+      ],
+      "release_year": 2024,
+      "release_status": "released",
+      "genre": "디스토피아 대규모 도시 시뮬레이션",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/1601580/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601580/5fcef70d6bc626f4c0cfc74826c3a27125bd1376/ss_5fcef70d6bc626f4c0cfc74826c3a27125bd1376.600x338.jpg?t=1797276661",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601580/5fcef70d6bc626f4c0cfc74826c3a27125bd1376/ss_5fcef70d6bc626f4c0cfc74826c3a27125bd1376.1920x1080.jpg?t=1797276661",
+          "observation": "백색의 광대한 겨울 환경과 작은 주황/청색 불빛이 대비되는 도시 원경.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/1601580/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601580/c6ef7c158fb7021f840c9ef00331265b9a34ecf1/ss_c6ef7c158fb7021f840c9ef00331265b9a34ecf1.600x338.jpg?t=1797276661",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1601580/c6ef7c158fb7021f840c9ef00331265b9a34ecf1/ss_c6ef7c158fb7021f840c9ef00331265b9a34ecf1.1920x1080.jpg?t=1797276661",
+          "observation": "도시 지도의 색상 구획과 아이콘 정보가 어두운 화면 위에 표시된다.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-tekken-8",
+      "title": "TEKKEN 8",
+      "category": "game-reference",
+      "summary": "게임 카메라의 두 캐릭터 비율, 얼굴·신체·의상 재질, 강한 효과 아래 읽히는 포즈와 배경 레이어.",
+      "keywords": [
+        "TEKKEN 8",
+        "2024",
+        "하이엔드 캐릭터 3D 대전 격투",
+        "fighting",
+        "realistic",
+        "3d",
+        "character",
+        "arena",
+        "vfx",
+        "격투",
+        "근육",
+        "의상",
+        "이펙트",
+        "캐릭터",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/tekken-8.md",
+      "visuals": [],
+      "sources": [
+        "S63"
+      ],
+      "related": [
+        "art-realistic-pbr",
+        "genre-fighting",
+        "gfx-combat-vfx-readability"
+      ],
+      "release_year": 2024,
+      "release_status": "released",
+      "genre": "하이엔드 캐릭터 3D 대전 격투",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/1778820/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1778820/ss_62e6ec252bc1a641e8e42dba07f23631d5da85e6.600x338.jpg?t=1794438159",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1778820/ss_62e6ec252bc1a641e8e42dba07f23631d5da85e6.1920x1080.jpg?t=1794438159",
+          "observation": "두 가상 격투자와 선명한 청·적 효과, 체력/시간 UI의 대비.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/1778820/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1778820/ss_99dabe34abc0f92adc39d7099908c9540be7eb3f.600x338.jpg?t=1794438159",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/1778820/ss_99dabe34abc0f92adc39d7099908c9540be7eb3f.1920x1080.jpg?t=1794438159",
+          "observation": "복수의 길게 그린 아크 효과와 캐릭터 자세가 같은 화면에 보인다.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-marvel-rivals",
+      "title": "Marvel Rivals",
+      "category": "game-reference",
+      "summary": "여러 캐릭터 서로 다른 형태와 원거리 실루엣, 강한 색/선화 및 효과의 상태 정보 역할.",
+      "keywords": [
+        "Marvel Rivals",
+        "2024",
+        "코믹북 스타일화 3인칭 팀 액션",
+        "comic",
+        "hero shooter",
+        "stylized",
+        "third person",
+        "team",
+        "코믹북",
+        "만화",
+        "팀슈터",
+        "스타일화",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/marvel-rivals.md",
+      "visuals": [],
+      "sources": [
+        "S64"
+      ],
+      "related": [
+        "art-comic-book",
+        "genre-third-person-action",
+        "gfx-graphic-industrial-sci-fi",
+        "gfx-anime-3d-motion",
+        "gfx-combat-vfx-readability"
+      ],
+      "release_year": 2024,
+      "release_status": "released",
+      "genre": "코믹북 스타일화 3인칭 팀 액션",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2767030/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/c62930c07ace6ae0951756c0b5ebbd1f57cec16f/ss_c62930c07ace6ae0951756c0b5ebbd1f57cec16f.600x338.jpg?t=1796983207",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/c62930c07ace6ae0951756c0b5ebbd1f57cec16f/ss_c62930c07ace6ae0951756c0b5ebbd1f57cec16f.1920x1080.jpg?t=1796983207",
+          "observation": "큰 실루엣과 색면, 금색·적색 의상이 붉은 대형 배경과 대비되는 인물 근경.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2767030/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/2e330e5bf94dc550c6d9af845a52ab5ddd86609d/ss_2e330e5bf94dc550c6d9af845a52ab5ddd86609d.600x338.jpg?t=1796983207",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2767030/2e330e5bf94dc550c6d9af845a52ab5ddd86609d/ss_2e330e5bf94dc550c6d9af845a52ab5ddd86609d.1920x1080.jpg?t=1796983207",
+          "observation": "강한 적색 원형 효과와 HUD가 함께 표시되는 가상 팀 액션 장면.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-marvel-tokon",
+      "title": "MARVEL Tōkon: Fighting Souls",
+      "category": "game-reference",
+      "summary": "한국/일본 애니메이션풍 굵은 색면, 움직이는 중에도 읽히는 포즈, 효과와 카메라 타이밍, 대전 화면 UI.",
+      "keywords": [
+        "MARVEL Tōkon: Fighting Souls",
+        "2026",
+        "애니메이션풍 3D 격투·2D 화면 문법",
+        "anime",
+        "cel shading",
+        "fighting",
+        "stylized",
+        "anime 3d",
+        "애니풍",
+        "격투",
+        "셀셰이딩",
+        "포즈",
+        "고품질",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/marvel-tokon.md",
+      "visuals": [],
+      "sources": [
+        "S65"
+      ],
+      "related": [
+        "art-anime-cel-shaded",
+        "genre-fighting",
+        "gfx-anime-3d-motion",
+        "gfx-combat-vfx-readability"
+      ],
+      "release_year": 2026,
+      "release_status": "released",
+      "genre": "애니메이션풍 3D 격투·2D 화면 문법",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/3787240/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3787240/10c0fc19577ce7b7d5ea0fbcb257a1744d320f91/ss_10c0fc19577ce7b7d5ea0fbcb257a1744d320f91.600x338.jpg?t=1797236625",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3787240/10c0fc19577ce7b7d5ea0fbcb257a1744d320f91/ss_10c0fc19577ce7b7d5ea0fbcb257a1744d320f91.1920x1080.jpg?t=1797236625",
+          "observation": "밝은 거리의 애니풍 캐릭터, 공격 효과와 대전 게임 HUD가 한 화면에 있다.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/3787240/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3787240/695493c0bcb6f662019b22d148092b60e7de6167/ss_695493c0bcb6f662019b22d148092b60e7de6167.600x338.jpg?t=1797236625",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/3787240/695493c0bcb6f662019b22d148092b60e7de6167/ss_695493c0bcb6f662019b22d148092b60e7de6167.1920x1080.jpg?t=1797236625",
+          "observation": "커다란 녹색 효과가 화면을 차지하는 상황으로 포즈 판독과 이펙트 밀도 검수에 유용.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-black-myth-wukong",
+      "title": "Black Myth: Wukong",
+      "category": "game-reference",
+      "summary": "고밀도 자연·건축과 독특한 캐릭터 실루엣, 섬세한 재질과 카메라 거리에서의 정보량.",
+      "keywords": [
+        "Black Myth: Wukong",
+        "2024",
+        "고밀도 신화적 실사 판타지",
+        "action rpg",
+        "realism",
+        "mythology",
+        "creature",
+        "environment",
+        "신화",
+        "중국",
+        "실사",
+        "판타지",
+        "크리처",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/black-myth-wukong.md",
+      "visuals": [],
+      "sources": [
+        "S66"
+      ],
+      "related": [
+        "art-realistic-pbr",
+        "genre-action-rpg"
+      ],
+      "release_year": 2024,
+      "release_status": "released",
+      "genre": "고밀도 신화적 실사 판타지",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2358720/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/ss_86c4b7462bba219a0d0b89931a35812b9f188976.600x338.jpg?t=1760601605",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/ss_86c4b7462bba219a0d0b89931a35812b9f188976.1920x1080.jpg?t=1760601605",
+          "observation": "빛이 쏟아지는 숲속의 어두운 캐릭터 두 개와 땅의 재질·그림자 대비.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2358720/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/ss_d9391ab31a4d15dddf7ba4949bfa44f5d9170580.600x338.jpg?t=1760601605",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2358720/ss_d9391ab31a4d15dddf7ba4949bfa44f5d9170580.1920x1080.jpg?t=1760601605",
+          "observation": "어두운 건축 배경 위 밝은 곡선 효과가 강조되는 가상 액션 장면.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-hellblade-ii",
+      "title": "Senua’s Saga: Hellblade II",
+      "category": "game-reference",
+      "summary": "얼굴과 인체의 실제 3D 볼륨, 머리카락, 의상과 자연 광원, 클로즈업과 실제 이동 구도의 차이.",
+      "keywords": [
+        "Senua’s Saga: Hellblade II",
+        "2024",
+        "시네마틱 실사 얼굴·환경",
+        "cinematic",
+        "character",
+        "face",
+        "realistic",
+        "skin",
+        "motion",
+        "시네마틱",
+        "인물",
+        "표정",
+        "포토리얼",
+        "실사",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/hellblade-ii.md",
+      "visuals": [],
+      "sources": [
+        "S67"
+      ],
+      "related": [
+        "art-realistic-pbr",
+        "guide-assets-animation",
+        "gfx-cinematic-character-realism",
+        "gfx-controlled-darkness"
+      ],
+      "release_year": 2024,
+      "release_status": "released",
+      "genre": "시네마틱 실사 얼굴·환경",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2461850/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2461850/ss_067bf57d04ccc1322184d6a33fd5284e2252a6b9.600x338.jpg?t=1780854772",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2461850/ss_067bf57d04ccc1322184d6a33fd5284e2252a6b9.1920x1080.jpg?t=1780854772",
+          "observation": "눈과 피부의 영화적 근접, 청록/적색 조명 대비. 게임 카메라 거리가 아님.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2461850/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2461850/ss_10c82e3cc0f38c433975168679e93a91310ef466.600x338.jpg?t=1780854772",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2461850/ss_10c82e3cc0f38c433975168679e93a91310ef466.1920x1080.jpg?t=1780854772",
+          "observation": "작은 인물과 큰 바위·안개·푸른 저조도 환경의 스케일 대비.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-indiana-jones",
+      "title": "Indiana Jones and the Great Circle",
+      "category": "game-reference",
+      "summary": "실내·유적의 높이/크기와 재질, 인물·상호작용 물체의 화면 비율, 시야 전환.",
+      "keywords": [
+        "Indiana Jones and the Great Circle",
+        "2024",
+        "영화적 1인칭 탐험·실내와 유적",
+        "first person",
+        "cinematic",
+        "realism",
+        "architecture",
+        "adventure",
+        "고고학",
+        "유적",
+        "1인칭",
+        "탐험",
+        "시네마틱",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/indiana-jones.md",
+      "visuals": [],
+      "sources": [
+        "S68"
+      ],
+      "related": [
+        "art-realistic-pbr",
+        "genre-open-world",
+        "gfx-cinematic-character-realism"
+      ],
+      "release_year": 2024,
+      "release_status": "released",
+      "genre": "영화적 1인칭 탐험·실내와 유적",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2677660/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2677660/ss_8221cf729bc6491919a8532679be64f1c67dcdaf.600x338.jpg?t=1778168392",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2677660/ss_8221cf729bc6491919a8532679be64f1c67dcdaf.1920x1080.jpg?t=1778168392",
+          "observation": "따뜻한 실내와 인물의 피부·모자·옷 재질이 드러나는 근접 컷.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2677660/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2677660/ss_ef822ff1dca1f8badda449656bc4c969b60a784f.600x338.jpg?t=1778168392",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2677660/ss_ef822ff1dca1f8badda449656bc4c969b60a784f.1920x1080.jpg?t=1778168392",
+          "observation": "어두운 잎과 밝은 원경 유적, 작은 인물로 깊이와 탐험 공간을 표현.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-msfs-2024",
+      "title": "Microsoft Flight Simulator 2024",
+      "category": "game-reference",
+      "summary": "높이별 지형 색·상세 밀도, 대기 원근, 구름과 광원, 콕핏/외부 카메라 대비.",
+      "keywords": [
+        "Microsoft Flight Simulator 2024",
+        "2024",
+        "대기·구름·지형 대규모 시뮬레이션",
+        "flight",
+        "simulation",
+        "terrain",
+        "clouds",
+        "atmosphere",
+        "비행",
+        "구름",
+        "항공",
+        "대기",
+        "지형",
+        "시뮬레이션",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/msfs-2024.md",
+      "visuals": [],
+      "sources": [
+        "S69"
+      ],
+      "related": [
+        "art-realistic-pbr",
+        "guide-performance-quality"
+      ],
+      "release_year": 2024,
+      "release_status": "released",
+      "genre": "대기·구름·지형 대규모 시뮬레이션",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2537590/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2537590/ss_9bccd11f151b75c3b54dbaa0a972715606102925.600x338.jpg?t=1791557822",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2537590/ss_9bccd11f151b75c3b54dbaa0a972715606102925.1920x1080.jpg?t=1791557822",
+          "observation": "상공의 구름·지면 관계에 회전형 비행체와 녹색 지형.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2537590/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2537590/ss_632088560168c4be6e1b8c6b85fbf6901220ca71.600x338.jpg?t=1791557822",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2537590/ss_632088560168c4be6e1b8c6b85fbf6901220ca71.1920x1080.jpg?t=1791557822",
+          "observation": "산악 지형과 밝은 하늘·구름·비행체의 크기 대비.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-planet-coaster-2",
+      "title": "Planet Coaster 2",
+      "category": "game-reference",
+      "summary": "멀리서 읽히는 시설별 큰 실루엣과 색, 손님 군집과 건설 미리보기, 놀이기구의 재질.",
+      "keywords": [
+        "Planet Coaster 2",
+        "2024",
+        "테마파크·카툰 3D 경영",
+        "simulation",
+        "theme park",
+        "cozy",
+        "cartoon",
+        "management",
+        "테마파크",
+        "경영",
+        "공원",
+        "건설",
+        "카툰",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/planet-coaster-2.md",
+      "visuals": [],
+      "sources": [
+        "S70"
+      ],
+      "related": [
+        "art-stylized-painterly-3d",
+        "genre-management-sim",
+        "gfx-dense-simulation-map"
+      ],
+      "release_year": 2024,
+      "release_status": "released",
+      "genre": "테마파크·카툰 3D 경영",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2688950/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/2db68c93e41c8cd7312b9236010872219e5fefbe/ss_2db68c93e41c8cd7312b9236010872219e5fefbe.600x338.jpg?t=1796814336",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/2db68c93e41c8cd7312b9236010872219e5fefbe/ss_2db68c93e41c8cd7312b9236010872219e5fefbe.1920x1080.jpg?t=1796814336",
+          "observation": "밝은 테마파크 전체, 곡선형 수영장/트랙·구조물과 소형 손님.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2688950/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/ccbef6cc0e61fe7430e9bc7e96d2aad73114c189/ss_ccbef6cc0e61fe7430e9bc7e96d2aad73114c189.600x338.jpg?t=1796814336",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2688950/ccbef6cc0e61fe7430e9bc7e96d2aad73114c189/ss_ccbef6cc0e61fe7430e9bc7e96d2aad73114c189.1920x1080.jpg?t=1796814336",
+          "observation": "기구 근접 시점에서 시설과 탑승객의 스케일과 시각 밀도 변화.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-balatro",
+      "title": "Balatro",
+      "category": "game-reference",
+      "summary": "평평한 카드와 차별적 효과, 제한 컬러/복고 표현, 계산 결과를 읽는 큰 정보 계층.",
+      "keywords": [
+        "Balatro",
+        "2024",
+        "카드·CRT 레트로 그래픽 UI",
+        "card",
+        "retro",
+        "crt",
+        "pixel",
+        "minimalist",
+        "deckbuilder",
+        "카드",
+        "포커",
+        "레트로",
+        "CRT",
+        "2d",
+        "덱빌딩",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/balatro.md",
+      "visuals": [],
+      "sources": [
+        "S71"
+      ],
+      "related": [
+        "art-pixel-art",
+        "art-minimalist-vector",
+        "genre-roguelike",
+        "gfx-graphic-interface-as-world"
+      ],
+      "release_year": 2024,
+      "release_status": "released",
+      "genre": "카드·CRT 레트로 그래픽 UI",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2379780/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379780/96208723dbedef49d71bf1b0a74aee1689018c50/ss_96208723dbedef49d71bf1b0a74aee1689018c50.600x338.jpg?t=1790693638",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379780/96208723dbedef49d71bf1b0a74aee1689018c50/ss_96208723dbedef49d71bf1b0a74aee1689018c50.1920x1080.jpg?t=1790693638",
+          "observation": "카드·값·아이콘의 큰 계층, 제한된 배경색과 상태 표시.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2379780/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379780/ss_4862112e5030f74a5818cd4c31347d699ac5adf3.600x338.jpg?t=1790693638",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2379780/ss_4862112e5030f74a5818cd4c31347d699ac5adf3.1920x1080.jpg?t=1790693638",
+          "observation": "다른 카드 배열과 효과 결과, 보라색의 간결한 배경과 뚜렷한 카드 정보.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-ghost-of-yotei",
+      "title": "Ghost of Yōtei",
+      "category": "game-reference",
+      "summary": "넓은 풍경의 색 대비, 바람을 느끼게 하는 식생의 시각 연출, 캐릭터와 랜드마크 명암 비율. 포토모드와 기본 이동 화면 구분.",
+      "keywords": [
+        "Ghost of Yōtei",
+        "2025",
+        "자연풍경·역사 현대 콘솔 오픈월드",
+        "open world",
+        "natural",
+        "japan",
+        "cinematic",
+        "foliage",
+        "일본",
+        "자연",
+        "풍경",
+        "식생",
+        "색채",
+        "오픈월드",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/ghost-of-yotei.md",
+      "visuals": [],
+      "sources": [
+        "S72"
+      ],
+      "related": [
+        "art-realistic-pbr",
+        "genre-open-world",
+        "gfx-natural-landscape-realism"
+      ],
+      "release_year": 2025,
+      "release_status": "released",
+      "genre": "자연풍경·역사 현대 콘솔 오픈월드",
+      "platform_note": "PlayStation 공식 콘솔 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://www.playstation.com/en-us/games/ghost-of-yotei/",
+          "thumbnail": "https://gmedia.playstation.com/is/image/SIEPDC/ghost-of-yotei-key-features-image-block-03-en-10jul25?$800px--t$",
+          "image": "https://gmedia.playstation.com/is/image/SIEPDC/ghost-of-yotei-key-features-image-block-03-en-10jul25?$800px--t$",
+          "observation": "분홍색 나무와 먼 산, 밝은 말을 탄 인물 구도로 깊이와 경로를 읽을 수 있다.",
+          "media_note": "공식 공개 이미지 (플레이 캡처 여부 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://www.playstation.com/en-us/games/ghost-of-yotei/",
+          "thumbnail": "https://gmedia.playstation.com/is/image/SIEPDC/ghost-of-yotei-new-game-plus-image-block-04-en-03sep26?$800px--t$",
+          "image": "https://gmedia.playstation.com/is/image/SIEPDC/ghost-of-yotei-new-game-plus-image-block-04-en-03sep26?$800px--t$",
+          "observation": "밝은 녹색 초지와 흐린 하늘에 어두운 캐릭터가 구별된다.",
+          "media_note": "공식 공개 이미지 (플레이 캡처 여부 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-death-stranding-2",
+      "title": "Death Stranding 2: On The Beach",
+      "category": "game-reference",
+      "summary": "큰 원경과 작은 인간의 스케일 대비, 바위·토양의 재질, 고립감을 만드는 여백과 캐릭터 가독성.",
+      "keywords": [
+        "Death Stranding 2: On The Beach",
+        "2025",
+        "시네마틱 공상과학 광역 풍경",
+        "sci-fi",
+        "cinematic",
+        "landscape",
+        "realistic",
+        "empty space",
+        "대형풍경",
+        "자연",
+        "시네마틱",
+        "실사",
+        "이동탐험",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/death-stranding-2.md",
+      "visuals": [],
+      "sources": [
+        "S73"
+      ],
+      "related": [
+        "art-realistic-pbr",
+        "genre-open-world",
+        "gfx-natural-landscape-realism"
+      ],
+      "release_year": 2025,
+      "release_status": "released",
+      "genre": "시네마틱 공상과학 광역 풍경",
+      "platform_note": "PlayStation 공식 콘솔 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://www.playstation.com/en-us/games/death-stranding-2-on-the-beach/",
+          "thumbnail": "https://gmedia.playstation.com/is/image/SIEPDC/death-stranding-2-screenshot-09-en-10mar25?$800px$",
+          "image": "https://gmedia.playstation.com/is/image/SIEPDC/death-stranding-2-screenshot-09-en-10mar25?$800px$",
+          "observation": "모래 폭풍 속 작은 인물과 실제 크기의 차량/시설 대비.",
+          "media_note": "공식 공개 이미지 (플레이 캡처 여부 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://www.playstation.com/en-us/games/death-stranding-2-on-the-beach/",
+          "thumbnail": "https://gmedia.playstation.com/is/image/SIEPDC/death-stranding-2-screenshot-08-en-10mar25?$800px$",
+          "image": "https://gmedia.playstation.com/is/image/SIEPDC/death-stranding-2-screenshot-08-en-10mar25?$800px$",
+          "observation": "넓고 어두운 지면에 대형 시설과 석양/빛 반사가 배치된 탐험 화면.",
+          "media_note": "공식 공개 이미지 (플레이 캡처 여부 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-saros",
+      "title": "SAROS",
+      "category": "game-reference",
+      "summary": "발광 이펙트별 색·형태·크기, 어두운 SF 공간과 플레이어의 가시성, 다수 효과가 겹치는 장면.",
+      "keywords": [
+        "SAROS",
+        "2026",
+        "고해상도 SF 3인칭 및 가독성 중심 효과",
+        "sci-fi",
+        "action",
+        "bullet hell",
+        "vfx",
+        "readability",
+        "탄막",
+        "입자",
+        "시인성",
+        "3인칭",
+        "액션",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/saros.md",
+      "visuals": [],
+      "sources": [
+        "S74"
+      ],
+      "related": [
+        "art-realistic-pbr",
+        "genre-third-person-action",
+        "gfx-combat-vfx-readability"
+      ],
+      "release_year": 2026,
+      "release_status": "released",
+      "genre": "고해상도 SF 3인칭 및 가독성 중심 효과",
+      "platform_note": "PlayStation 공식 콘솔 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://www.playstation.com/en-us/games/saros/",
+          "thumbnail": "https://gmedia.playstation.com/is/image/SIEPDC/Saros-key-features-02-en-10apr26?$800px--t$",
+          "image": "https://gmedia.playstation.com/is/image/SIEPDC/Saros-key-features-02-en-10apr26?$800px--t$",
+          "observation": "어두운 구조물 및 인물 위에 푸른 흰빛의 가상 효과 군집이 대조된다.",
+          "media_note": "공식 공개 이미지 (플레이 캡처 여부 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://www.playstation.com/en-us/games/saros/",
+          "thumbnail": "https://gmedia.playstation.com/is/image/SIEPDC/Saros-key-features-03-en-10apr26?$800px--t$",
+          "image": "https://gmedia.playstation.com/is/image/SIEPDC/Saros-key-features-03-en-10apr26?$800px--t$",
+          "observation": "수직으로 높은 비정상 구조물과 빛의 분포가 규모를 전달한다.",
+          "media_note": "공식 공개 이미지 (플레이 캡처 여부 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-astro-bot",
+      "title": "ASTRO BOT",
+      "category": "game-reference",
+      "summary": "작은 주인공의 큰 실루엣·둥근 모서리, 광택/무광 재질 대비, 다채로운 공간의 동작 가능 오브젝트 구분.",
+      "keywords": [
+        "ASTRO BOT",
+        "2024",
+        "완구·광택감 있는 캐릭터 플랫포머",
+        "toy-like",
+        "cartoon",
+        "3d",
+        "platformer",
+        "polished",
+        "완구",
+        "장난감",
+        "귀여움",
+        "카툰",
+        "플랫포머",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/astro-bot.md",
+      "visuals": [],
+      "sources": [
+        "S75"
+      ],
+      "related": [
+        "art-low-poly",
+        "genre-platformer",
+        "gfx-stylized-toy-materials"
+      ],
+      "release_year": 2024,
+      "release_status": "released",
+      "genre": "완구·광택감 있는 캐릭터 플랫포머",
+      "platform_note": "PlayStation 공식 콘솔 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://www.playstation.com/en-us/games/astro-bot/",
+          "thumbnail": "https://gmedia.playstation.com/is/image/SIEPDC/Astro-Bot-key-features-screenshot-02-en-24may24?$800px$",
+          "image": "https://gmedia.playstation.com/is/image/SIEPDC/Astro-Bot-key-features-screenshot-02-en-24may24?$800px$",
+          "observation": "밝은 푸른 하늘·분홍 나무·작은 파란 로봇이 큰 형태로 구분된다.",
+          "media_note": "공식 공개 이미지 (플레이 캡처 여부 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://www.playstation.com/en-us/games/astro-bot/",
+          "thumbnail": "https://gmedia.playstation.com/is/image/SIEPDC/Astro-Bot-key-features-screenshot-04-en-24may24?$800px$",
+          "image": "https://gmedia.playstation.com/is/image/SIEPDC/Astro-Bot-key-features-screenshot-04-en-24may24?$800px$",
+          "observation": "어두운 동굴의 청록/보라 발광 오브젝트와 주인공 액션의 대비.",
+          "media_note": "공식 공개 이미지 (플레이 캡처 여부 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-mario-kart-world",
+      "title": "Mario Kart World",
+      "category": "game-reference",
+      "summary": "캐릭터 차량의 과장된 실루엣, 색감이 풍부한 환경의 도로 경계, 속도/경기 목표 읽기.",
+      "keywords": [
+        "Mario Kart World",
+        "2025",
+        "밝은 카툰 3D 오픈 레이스",
+        "cartoon",
+        "racing",
+        "stylized",
+        "bright",
+        "레이싱",
+        "카트",
+        "카툰",
+        "아케이드",
+        "알록달록",
+        "주행",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/mario-kart-world.md",
+      "visuals": [],
+      "sources": [
+        "S76"
+      ],
+      "related": [
+        "art-stylized-painterly-3d",
+        "genre-arcade-racing",
+        "gfx-stylized-toy-materials",
+        "gfx-racing-material-and-camera"
+      ],
+      "release_year": 2025,
+      "release_status": "released",
+      "genre": "밝은 카툰 3D 오픈 레이스",
+      "platform_note": "Nintendo 공식 콘솔 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://www.nintendo.com/us/store/products/mario-kart-world-switch-2/",
+          "thumbnail": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000095431/b8ca3bbb06f7a4149bea701e6764ed302b9ec0b41b3d7137d52eddb6ed05d704",
+          "image": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000095431/b8ca3bbb06f7a4149bea701e6764ed302b9ec0b41b3d7137d52eddb6ed05d704",
+          "observation": "색이 선명한 여러 카트와 넓은 도로, 독립적인 캐릭터·차량 형태.",
+          "media_note": "공식 공개 이미지 (플레이 캡처 여부 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://www.nintendo.com/us/store/products/mario-kart-world-switch-2/",
+          "thumbnail": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000095431/9d7ae6016a8ebf66742a83298fe229aaf81784ea6eb05f69625acdbd070b2b8b",
+          "image": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000095431/9d7ae6016a8ebf66742a83298fe229aaf81784ea6eb05f69625acdbd070b2b8b",
+          "observation": "주황색 밝은 환경 효과와 차량의 실루엣 대비.",
+          "media_note": "공식 공개 이미지 (플레이 캡처 여부 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-donkey-kong-bananza",
+      "title": "Donkey Kong Bananza",
+      "category": "game-reference",
+      "summary": "파괴되는 색면의 층과 단단한/부드러운 부분의 시각 구분, 과장된 캐릭터 형태와 지형 스케일.",
+      "keywords": [
+        "Donkey Kong Bananza",
+        "2025",
+        "장난감풍 파괴 가능 3D 플랫폼",
+        "cartoon",
+        "destruction",
+        "platformer",
+        "terrain",
+        "bright",
+        "카툰",
+        "지형파괴",
+        "플랫포머",
+        "컬러",
+        "모션",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/donkey-kong-bananza.md",
+      "visuals": [],
+      "sources": [
+        "S77"
+      ],
+      "related": [
+        "art-low-poly",
+        "genre-platformer",
+        "gfx-stylized-toy-materials",
+        "gfx-interactive-terrain-blocks"
+      ],
+      "release_year": 2025,
+      "release_status": "released",
+      "genre": "장난감풍 파괴 가능 3D 플랫폼",
+      "platform_note": "Nintendo 공식 콘솔 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://www.nintendo.com/us/store/products/nintendo-switch-2-donkey-kong-bananza-121485/",
+          "thumbnail": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/software/switch-2/70010000096809/b8ae4b278d62fb9683adf9939c79a3fc5ac71a671d1d644eb8774c4904e34ee2",
+          "image": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/software/switch-2/70010000096809/b8ae4b278d62fb9683adf9939c79a3fc5ac71a671d1d644eb8774c4904e34ee2",
+          "observation": "주황빛에서 큰 조형과 다양한 파편이 구별되는 시각 연출.",
+          "media_note": "공식 공개 이미지 (플레이 캡처 여부 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://www.nintendo.com/us/store/products/nintendo-switch-2-donkey-kong-bananza-121485/",
+          "thumbnail": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/software/switch-2/70010000096809/1db3e042985d95332cb7750d9353a343b33415b12fbb82be6bffbcf0848949c3",
+          "image": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/ncom/software/switch-2/70010000096809/1db3e042985d95332cb7750d9353a343b33415b12fbb82be6bffbcf0848949c3",
+          "observation": "물이 있는 환경에서 진한 캐릭터 형태와 배경 및 게임 HUD의 차이.",
+          "media_note": "공식 공개 이미지 (플레이 캡처 여부 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-yoshi-mysterious-book",
+      "title": "Yoshi and the Mysterious Book",
+      "category": "game-reference",
+      "summary": "생물 형태와 움직임의 구분, 책 페이지처럼 읽히는 연출, 배경과 상호작용의 일관성.",
+      "keywords": [
+        "Yoshi and the Mysterious Book",
+        "2026",
+        "그림책·호기심 탐험 플랫포머",
+        "storybook",
+        "handdrawn",
+        "illustration",
+        "2.5d",
+        "cartoon",
+        "그림책",
+        "탐험",
+        "동화",
+        "생물",
+        "플랫포머",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/yoshi-mysterious-book.md",
+      "visuals": [],
+      "sources": [
+        "S78"
+      ],
+      "related": [
+        "art-watercolor-storybook",
+        "genre-platformer"
+      ],
+      "release_year": 2026,
+      "release_status": "released",
+      "genre": "그림책·호기심 탐험 플랫포머",
+      "platform_note": "Nintendo 공식 콘솔 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://www.nintendo.com/us/store/products/yoshi-and-the-mysterious-book-switch-2/",
+          "thumbnail": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000119859/b85301d5f8074b6db36ba928328807c7467ddde8badc7ed51aa311a430d567ee",
+          "image": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000119859/b85301d5f8074b6db36ba928328807c7467ddde8badc7ed51aa311a430d567ee",
+          "observation": "의인화한 책 캐릭터와 밝은 녹색 환경, 읽기 쉬운 대화 표시.",
+          "media_note": "공식 공개 이미지 (플레이 캡처 여부 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://www.nintendo.com/us/store/products/yoshi-and-the-mysterious-book-switch-2/",
+          "thumbnail": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000119859/7f0de9f8889db511aa981af5d4178ff45f699b9300d25da9bc159c75d02e1ac2",
+          "image": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000119859/7f0de9f8889db511aa981af5d4178ff45f699b9300d25da9bc159c75d02e1ac2",
+          "observation": "실제 책 페이지 형태의 선택/탐험 연출, 동화 재질 표현.",
+          "media_note": "공식 공개 이미지 (플레이 캡처 여부 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-pokemon-pokopia",
+      "title": "Pokémon Pokopia",
+      "category": "game-reference",
+      "summary": "간결한 블록 단위 지형과 가구, 캐릭터의 형태 대비, 환경 변화의 상태 전달.",
+      "keywords": [
+        "Pokémon Pokopia",
+        "2026",
+        "코지 블록형 생활 시뮬레이션",
+        "cozy",
+        "block",
+        "terrain",
+        "crafting",
+        "life simulation",
+        "생활",
+        "블록",
+        "건설",
+        "귀여운",
+        "힐링",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/pokemon-pokopia.md",
+      "visuals": [],
+      "sources": [
+        "S79"
+      ],
+      "related": [
+        "art-low-poly",
+        "genre-management-sim",
+        "gfx-stylized-toy-materials",
+        "gfx-interactive-terrain-blocks"
+      ],
+      "release_year": 2026,
+      "release_status": "released",
+      "genre": "코지 블록형 생활 시뮬레이션",
+      "platform_note": "Nintendo 공식 콘솔 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://www.nintendo.com/us/store/products/pokemon-pokopia-switch-2/",
+          "thumbnail": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000107421/2045c3f67f865d333b1995562ad6b2894473b8a869e4c8efa01572539ec86019",
+          "image": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000107421/2045c3f67f865d333b1995562ad6b2894473b8a869e4c8efa01572539ec86019",
+          "observation": "작고 둥근 캐릭터, 격자처럼 읽히는 밭·나무·가구와 밝은 환경.",
+          "media_note": "공식 공개 이미지 (플레이 캡처 여부 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://www.nintendo.com/us/store/products/pokemon-pokopia-switch-2/",
+          "thumbnail": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000107421/ba24cf48fef976afa00230c5005f526c0dc5acaac260c99d378bd7d4d806e68f",
+          "image": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch2/70010000107421/ba24cf48fef976afa00230c5005f526c0dc5acaac260c99d378bd7d4d806e68f",
+          "observation": "계단형 블록 지형과 풀이 자라는 구획, 캐릭터와 환경이 대조된다.",
+          "media_note": "공식 공개 이미지 (플레이 캡처 여부 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-rhythm-heaven-groove",
+      "title": "Rhythm Heaven Groove",
+      "category": "game-reference",
+      "summary": "간결한 그림과 큰 변형/동작으로 타이밍을 전달하는 구조, 상태 정보의 과잉을 줄인 레이아웃.",
+      "keywords": [
+        "Rhythm Heaven Groove",
+        "2026",
+        "미니멀 2D 그래픽 리듬 게임",
+        "rhythm",
+        "2d",
+        "flat",
+        "graphic",
+        "silhouette",
+        "리듬게임",
+        "미니멀",
+        "색면",
+        "타이밍",
+        "카툰",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/rhythm-heaven-groove.md",
+      "visuals": [],
+      "sources": [
+        "S80"
+      ],
+      "related": [
+        "art-minimalist-vector",
+        "genre-rhythm",
+        "gfx-graphic-interface-as-world"
+      ],
+      "release_year": 2026,
+      "release_status": "released",
+      "genre": "미니멀 2D 그래픽 리듬 게임",
+      "platform_note": "Nintendo 공식 콘솔 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://www.nintendo.com/us/store/products/rhythm-heaven-groove-switch/",
+          "thumbnail": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000122818/2c1987ae6657a97619867f68d13c9e07fa104b22dd23a575fd5768fe1a839a7b",
+          "image": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000122818/2c1987ae6657a97619867f68d13c9e07fa104b22dd23a575fd5768fe1a839a7b",
+          "observation": "큰 흑색 윤곽과 흰 원형 캐릭터, 단순한 배경에 명확한 상태 표현.",
+          "media_note": "공식 공개 이미지 (플레이 캡처 여부 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://www.nintendo.com/us/store/products/rhythm-heaven-groove-switch/",
+          "thumbnail": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000122818/49b9ae1d908fdaa5d804c6c61bbd7d107864bde10988d6cc04c7258407396584",
+          "image": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000122818/49b9ae1d908fdaa5d804c6c61bbd7d107864bde10988d6cc04c7258407396584",
+          "observation": "최소한의 색으로 캐릭터와 움직이는 대상의 형태를 구분.",
+          "media_note": "공식 공개 이미지 (플레이 캡처 여부 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-metroid-prime-4",
+      "title": "Metroid Prime 4: Beyond",
+      "category": "game-reference",
+      "summary": "바이옴별 빛과 구조·문/상호작용의 시각 어휘, 플레이어 1인칭 화면과 공간의 대비.",
+      "keywords": [
+        "Metroid Prime 4: Beyond",
+        "2025",
+        "1인칭 SF 탐험·다양한 바이옴",
+        "fps",
+        "exploration",
+        "first person",
+        "sci-fi",
+        "environment",
+        "1인칭",
+        "SF",
+        "탐험",
+        "환경",
+        "바이옴",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/metroid-prime-4.md",
+      "visuals": [],
+      "sources": [
+        "S81"
+      ],
+      "related": [
+        "art-realistic-pbr",
+        "genre-open-world",
+        "gfx-hard-surface-sci-fi"
+      ],
+      "release_year": 2025,
+      "release_status": "released",
+      "genre": "1인칭 SF 탐험·다양한 바이옴",
+      "platform_note": "Nintendo 공식 콘솔 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://www.nintendo.com/us/store/products/metroid-prime-4-beyond-switch/",
+          "thumbnail": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000084766/6139fe223dbf074ae04d59fe728b5d2878e56192f2d8d9855087266353890819",
+          "image": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000084766/6139fe223dbf074ae04d59fe728b5d2878e56192f2d8d9855087266353890819",
+          "observation": "1인칭 뷰의 자연 유적과 식생, 전경 표시체·원경의 밝기 차이.",
+          "media_note": "공식 공개 이미지 (플레이 캡처 여부 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://www.nintendo.com/us/store/products/metroid-prime-4-beyond-switch/",
+          "thumbnail": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000084766/683e6ccc058af876ca5d57217b9c5eba212923a674b2d89c871b56d18d1cd0a7",
+          "image": "https://assets.nintendo.com/image/upload/ar_16:9,b_auto:border,c_lpad/b_white/f_auto/q_auto/dpr_2.0/store/software/switch/70010000084766/683e6ccc058af876ca5d57217b9c5eba212923a674b2d89c871b56d18d1cd0a7",
+          "observation": "근접 SF 장비 및 보라색 효과가 큰 비중을 갖는 연출.",
+          "media_note": "공식 공개 이미지 (플레이 캡처 여부 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-monster-hunter-stories-3",
+      "title": "Monster Hunter Stories 3: Twisted Reflection",
+      "category": "game-reference",
+      "summary": "캐릭터·크리처의 큰 실루엣, 형태와 명암을 정리한 표현, 화사한 판타지 배경과 턴제 메뉴의 가독성.",
+      "keywords": [
+        "Monster Hunter Stories 3: Twisted Reflection",
+        "2026",
+        "애니메이션풍 JRPG·생물 조형",
+        "anime",
+        "jrpg",
+        "cartoon",
+        "creature",
+        "turn based",
+        "애니메이션",
+        "몬스터",
+        "턴제",
+        "생물",
+        "캐릭터",
+        "일본",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/monster-hunter-stories-3.md",
+      "visuals": [],
+      "sources": [
+        "S82"
+      ],
+      "related": [
+        "art-anime-cel-shaded",
+        "genre-action-rpg",
+        "gfx-anime-3d-motion"
+      ],
+      "release_year": 2026,
+      "release_status": "released",
+      "genre": "애니메이션풍 JRPG·생물 조형",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2852190/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2852190/22f24ca0e8bea75ba7a2bddb9cb23f77faf607de/ss_22f24ca0e8bea75ba7a2bddb9cb23f77faf607de.600x338.jpg?t=1796191106",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2852190/22f24ca0e8bea75ba7a2bddb9cb23f77faf607de/ss_22f24ca0e8bea75ba7a2bddb9cb23f77faf607de.1920x1080.jpg?t=1796191106",
+          "observation": "붉은 날개를 펼친 비룡이 전경에 있고, 호수·산맥·성이 배경의 깊이를 만든다.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2852190/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2852190/02569c39d7ea1d7f5e68af1809e176b99f3d0ae6/ss_02569c39d7ea1d7f5e68af1809e176b99f3d0ae6.600x338.jpg?t=1796191106",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2852190/02569c39d7ea1d7f5e68af1809e176b99f3d0ae6/ss_02569c39d7ea1d7f5e68af1809e176b99f3d0ae6.1920x1080.jpg?t=1796191106",
+          "observation": "청색 결정 동굴에서 작은 캐릭터와 거대한 구조물의 크기 대비가 두드러진다.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-arknights-endfield",
+      "title": "Arknights: Endfield",
+      "category": "game-reference",
+      "summary": "애니풍 캐릭터와 정교한 산업 시설·지형의 표현 조율, 인물과 설비의 색·재질, 생산 경로의 화면 정보.",
+      "keywords": [
+        "Arknights: Endfield",
+        "2026",
+        "애니풍 3D 캐릭터·공업 SF 건설",
+        "anime",
+        "3d",
+        "industrial",
+        "anime-rpg",
+        "factory",
+        "애니풍",
+        "애니메이션",
+        "공장",
+        "산업",
+        "건설",
+        "액션",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/arknights-endfield.md",
+      "visuals": [],
+      "sources": [
+        "S83"
+      ],
+      "related": [
+        "art-anime-cel-shaded",
+        "genre-management-sim"
+      ],
+      "release_year": 2026,
+      "release_status": "released",
+      "genre": "애니풍 3D 캐릭터·공업 SF 건설",
+      "platform_note": "PlayStation 공식 콘솔 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://blog.playstation.com/2026/01/16/arknights-endfield-hits-ps5-on-january-22-new-action-rpg-gameplay-details-revealed/",
+          "thumbnail": "https://live.staticflickr.com/65535/55031636052_7163e215fe_h.jpg",
+          "image": "https://live.staticflickr.com/65535/55031636052_7163e215fe_h.jpg",
+          "observation": "산악 지형 사이의 산업 구조물과 붉은 수직 포인트. 지형의 스케일 대비와 기계 설비의 실루엣.",
+          "media_note": "공식 개발자 공개 환경 이미지 · 실제 플레이 캡처 여부 미확인",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://blog.playstation.com/2026/01/16/arknights-endfield-hits-ps5-on-january-22-new-action-rpg-gameplay-details-revealed/",
+          "thumbnail": "https://live.staticflickr.com/65535/55032534901_9f3627b737_h.jpg",
+          "image": "https://live.staticflickr.com/65535/55032534901_9f3627b737_h.jpg",
+          "observation": "초록 지면 위 흰색 모듈형 시설과 거대한 행성. 반복 설비의 색·형태 통일과 장거리 시인성.",
+          "media_note": "공식 개발자 공개 환경 이미지 · 실제 플레이 캡처 여부 미확인",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-neverness-to-everness",
+      "title": "NTE: Neverness to Everness",
+      "category": "game-reference",
+      "summary": "애니풍 캐릭터와 더 현실적인 도시 환경의 조화, 길과 건물의 스케일, 조명의 시간대와 정보 계층.",
+      "keywords": [
+        "NTE: Neverness to Everness",
+        "2026",
+        "도시 오픈월드 애니 3D",
+        "anime",
+        "urban",
+        "open world",
+        "city",
+        "stylized",
+        "애니풍",
+        "도시",
+        "오픈월드",
+        "현대",
+        "캐릭터",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/neverness-to-everness.md",
+      "visuals": [],
+      "sources": [
+        "S84"
+      ],
+      "related": [
+        "art-anime-cel-shaded",
+        "genre-open-world",
+        "gfx-anime-3d-motion"
+      ],
+      "release_year": 2026,
+      "release_status": "released",
+      "genre": "도시 오픈월드 애니 3D",
+      "platform_note": "PlayStation 공식 콘솔 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://blog.playstation.com/2024/07/17/neverness-to-everness-gameplay-showcases-supernatural-urban-open-world-rpg-coming-to-ps5/",
+          "thumbnail": "https://blog.playstation.com/tachyon/2024/07/a3426904d25668a0391f6c6e3a7cd929ece0f5b8.jpg?resize=1088%2C612&crop_strategy=smart",
+          "image": "https://blog.playstation.com/tachyon/2024/07/a3426904d25668a0391f6c6e3a7cd929ece0f5b8.jpg?resize=1088%2C612&crop_strategy=smart",
+          "observation": "오렌지색 햇빛을 받는 도시를 높은 곳에서 바라보는 애니메이션풍 캐릭터. 도시의 대형 형태와 인물 실루엣 대비.",
+          "media_note": "2024년 출시 전 개발자 공개 이미지 · 출시 버전과 다를 수 있음",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://blog.playstation.com/2024/07/17/neverness-to-everness-gameplay-showcases-supernatural-urban-open-world-rpg-coming-to-ps5/",
+          "thumbnail": "https://live.staticflickr.com/65535/53846846212_b655cc1e25_k.jpg",
+          "image": "https://live.staticflickr.com/65535/53846846212_b655cc1e25_k.jpg",
+          "observation": "애니메이션풍 캐릭터와 네온 블루 그래픽 요소의 조합. 색 포인트와 캐릭터의 인지가 핵심.",
+          "media_note": "2024년 출시 전 개발자 공개 이미지 · 출시 버전과 다를 수 있음",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "game-inzoi",
+      "title": "inZOI",
+      "category": "game-reference",
+      "summary": "현실적 인체·의상·도시/실내 조명, 모형 비례와 실제 생활 행동, 편집 UI와 게임 내 공간의 연결.",
+      "keywords": [
+        "inZOI",
+        "2025",
+        "사실적 인물 및 생활 시뮬레이션",
+        "life sim",
+        "realistic",
+        "character customization",
+        "ue5",
+        "simulation",
+        "생활시뮬레이션",
+        "실사",
+        "인물",
+        "캐릭터커스터마이징",
+        "건물",
+        "graphics",
+        "visual reference",
+        "그래픽",
+        "스크린샷"
+      ],
+      "path": "game-references/inzoi.md",
+      "visuals": [],
+      "sources": [
+        "S85"
+      ],
+      "related": [
+        "art-realistic-pbr",
+        "genre-management-sim",
+        "gfx-cinematic-character-realism"
+      ],
+      "release_year": 2025,
+      "release_status": "early-access",
+      "genre": "사실적 인물 및 생활 시뮬레이션",
+      "platform_note": "PC · Steam 공식 자료",
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2456740/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2456740/654a0eb86c9d38620c5a5992bc2a58a4b4b894f8/ss_654a0eb86c9d38620c5a5992bc2a58a4b4b894f8.600x338.jpg?t=1796200258",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2456740/654a0eb86c9d38620c5a5992bc2a58a4b4b894f8/ss_654a0eb86c9d38620c5a5992bc2a58a4b4b894f8.1920x1080.jpg?t=1796200258",
+          "observation": "나무 식탁에 모인 가족과 디테일한 가구, 따뜻한 실내 조명이 생활 공간을 만든다.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://store.steampowered.com/app/2456740/",
+          "thumbnail": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2456740/42ebcfae05adf2fdf955d9da13af76e8a8986a40/ss_42ebcfae05adf2fdf955d9da13af76e8a8986a40.600x338.jpg?t=1796200258",
+          "image": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/2456740/42ebcfae05adf2fdf955d9da13af76e8a8986a40/ss_42ebcfae05adf2fdf955d9da13af76e8a8986a40.1920x1080.jpg?t=1796200258",
+          "observation": "밝은 거리와 손거울을 든 인물: 현실적 재질·피부·일상 소품을 같은 광원에서 읽는다.",
+          "media_note": "스토어 공개 스크린샷 (플레이 여부·촬영 모드 미확인)",
+          "reviewed": "2026-12-25"
+        }
+      ]
+    },
+    {
+      "id": "gfx-cinematic-character-realism",
+      "title": "시네마틱 인물 실사 / Cinematic Character Realism",
+      "category": "graphics-technique",
+      "summary": "인물의 실제 조형·표정·피부와 옷 재질, 공간 조명이 하나의 사실적 인상을 만든다.",
+      "keywords": [
+        "realistic",
+        "photoreal",
+        "cinematic",
+        "face",
+        "skin",
+        "caricature",
+        "실사",
+        "시네마틱",
+        "인물",
+        "피부",
+        "헤어",
+        "표정",
+        "graphics",
+        "visual technique",
+        "그래픽 표현"
+      ],
+      "path": "graphics-techniques/cinematic-character-realism.md",
+      "visuals": [],
+      "sources": [
+        "S34",
+        "S67",
+        "S68",
+        "S85"
+      ],
+      "related": [
+        "game-resident-evil-requiem",
+        "game-hellblade-ii",
+        "game-indiana-jones",
+        "game-inzoi"
+      ]
+    },
+    {
+      "id": "gfx-natural-landscape-realism",
+      "title": "광대한 자연 풍경 실사 / Natural Landscape Realism",
+      "category": "graphics-technique",
+      "summary": "원경을 향하는 지형 스케일, 대기 원근, 식생·바위·물의 밀도가 세계 규모를 전달한다.",
+      "keywords": [
+        "landscape",
+        "terrain",
+        "open world",
+        "foliage",
+        "weather",
+        "atmosphere",
+        "자연",
+        "풍경",
+        "지형",
+        "숲",
+        "식생",
+        "원경",
+        "날씨",
+        "graphics",
+        "visual technique",
+        "그래픽 표현"
+      ],
+      "path": "graphics-techniques/natural-landscape-realism.md",
+      "visuals": [],
+      "sources": [
+        "S38",
+        "S72",
+        "S73",
+        "S49"
+      ],
+      "related": [
+        "game-crimson-desert",
+        "game-ghost-of-yotei",
+        "game-death-stranding-2",
+        "game-monster-hunter-wilds"
+      ]
+    },
+    {
+      "id": "gfx-painterly-realism",
+      "title": "회화적 사실주의 / High-fidelity Painterly",
+      "category": "graphics-technique",
+      "summary": "현실적인 원근과 볼륨 위에 회화적 색상, 의도적인 형태와 환상적 구성으로 정체성을 만든다.",
+      "keywords": [
+        "painterly",
+        "stylized",
+        "semi-realism",
+        "art direction",
+        "회화적",
+        "반실사",
+        "페인터리",
+        "고급스타일",
+        "색조",
+        "graphics",
+        "visual technique",
+        "그래픽 표현"
+      ],
+      "path": "graphics-techniques/painterly-realism.md",
+      "visuals": [],
+      "sources": [
+        "S47",
+        "S56",
+        "S54"
+      ],
+      "related": [
+        "game-clair-obscur-expedition-33",
+        "game-hades-ii",
+        "game-south-of-midnight"
+      ]
+    },
+    {
+      "id": "gfx-hard-surface-sci-fi",
+      "title": "산업·하드서피스 SF / Hard-surface Science Fiction",
+      "category": "graphics-technique",
+      "summary": "중대한 구조와 사용 가능한 단서를 구분하는 기능적 기계 형상, 재질과 조명 언어.",
+      "keywords": [
+        "hard surface",
+        "sci-fi",
+        "industrial",
+        "robot",
+        "metal",
+        "lighting",
+        "하드서피스",
+        "SF",
+        "산업",
+        "기계",
+        "로봇",
+        "시설",
+        "graphics",
+        "visual technique",
+        "그래픽 표현"
+      ],
+      "path": "graphics-techniques/hard-surface-sci-fi.md",
+      "visuals": [],
+      "sources": [
+        "S35",
+        "S36",
+        "S81",
+        "S52"
+      ],
+      "related": [
+        "game-pragmata",
+        "game-marathon",
+        "game-metroid-prime-4",
+        "game-arc-raiders"
+      ]
+    },
+    {
+      "id": "gfx-graphic-industrial-sci-fi",
+      "title": "그래픽 디자인형 SF / Graphic Design-led Sci-Fi",
+      "category": "graphics-technique",
+      "summary": "고채도 포인트 색과 제한된 형태, 크게 읽히는 기호·문자와 산업 디자인.",
+      "keywords": [
+        "graphic design",
+        "sci-fi",
+        "color blocking",
+        "typography",
+        "shape language",
+        "색면",
+        "타이포",
+        "그래픽",
+        "미래",
+        "산업",
+        "graphics",
+        "visual technique",
+        "그래픽 표현"
+      ],
+      "path": "graphics-techniques/graphic-industrial-sci-fi.md",
+      "visuals": [],
+      "sources": [
+        "S36",
+        "S35",
+        "S64"
+      ],
+      "related": [
+        "game-marathon",
+        "game-pragmata",
+        "game-marvel-rivals"
+      ]
+    },
+    {
+      "id": "gfx-controlled-darkness",
+      "title": "저조도 공포·영화적 조명 / Controlled Darkness",
+      "category": "graphics-technique",
+      "summary": "명도·광원 방향·공간의 여백으로 긴장감을 형성하며 필요한 탐색 정보는 보존.",
+      "keywords": [
+        "horror",
+        "low-key",
+        "cinematic",
+        "fog",
+        "volumetric",
+        "occlusion",
+        "호러",
+        "어둠",
+        "암부",
+        "안개",
+        "조명",
+        "실루엣",
+        "graphics",
+        "visual technique",
+        "그래픽 표현"
+      ],
+      "path": "graphics-techniques/controlled-darkness.md",
+      "visuals": [],
+      "sources": [
+        "S34",
+        "S43",
+        "S67"
+      ],
+      "related": [
+        "game-resident-evil-requiem",
+        "game-reanimal",
+        "game-hellblade-ii"
+      ]
+    },
+    {
+      "id": "gfx-anime-3d-motion",
+      "title": "애니풍 3D 캐릭터·포즈 / Toon 3D Motion",
+      "category": "graphics-technique",
+      "summary": "3D의 실제 체적 위에 제한된 명암 단계와 선, 과장되고 읽기 좋은 키포즈.",
+      "keywords": [
+        "anime",
+        "cel",
+        "toon",
+        "stylized",
+        "pose",
+        "keyframe",
+        "애니풍",
+        "셀셰이딩",
+        "툰",
+        "키포즈",
+        "애니메이션",
+        "graphics",
+        "visual technique",
+        "그래픽 표현"
+      ],
+      "path": "graphics-techniques/anime-3d-motion.md",
+      "visuals": [],
+      "sources": [
+        "S65",
+        "S40",
+        "S64",
+        "S82",
+        "S84"
+      ],
+      "related": [
+        "game-marvel-tokon",
+        "game-dragon-quest-vii-reimagined",
+        "game-marvel-rivals",
+        "game-monster-hunter-stories-3",
+        "game-neverness-to-everness"
+      ]
+    },
+    {
+      "id": "gfx-stylized-toy-materials",
+      "title": "완구풍 3D 캐릭터/환경 / Toy-like Stylized 3D",
+      "category": "graphics-technique",
+      "summary": "둥근 체적·과장된 크기·깨끗한 밝은 색과 재질, 플레이 환경의 명확한 구성.",
+      "keywords": [
+        "toy",
+        "cartoon",
+        "rounded",
+        "bright",
+        "plastic",
+        "cozy",
+        "완구",
+        "장난감",
+        "카툰",
+        "둥근",
+        "색면",
+        "귀여움",
+        "graphics",
+        "visual technique",
+        "그래픽 표현"
+      ],
+      "path": "graphics-techniques/stylized-toy-materials.md",
+      "visuals": [],
+      "sources": [
+        "S75",
+        "S76",
+        "S77",
+        "S79"
+      ],
+      "related": [
+        "game-astro-bot",
+        "game-mario-kart-world",
+        "game-donkey-kong-bananza",
+        "game-pokemon-pokopia"
+      ]
+    },
+    {
+      "id": "gfx-handcrafted-diorama",
+      "title": "수공예 모형·디오라마 3D / Handcrafted Diorama",
+      "category": "graphics-technique",
+      "summary": "물체의 작고 따뜻한 비율과 촉감 있는 표면, 제한된 조명의 미니어처 공간.",
+      "keywords": [
+        "diorama",
+        "miniature",
+        "handcrafted",
+        "clay",
+        "cloth",
+        "stop-motion",
+        "디오라마",
+        "인형",
+        "모형",
+        "공예",
+        "스톱모션",
+        "graphics",
+        "visual technique",
+        "그래픽 표현"
+      ],
+      "path": "graphics-techniques/handcrafted-diorama.md",
+      "visuals": [],
+      "sources": [
+        "S40",
+        "S54",
+        "S43"
+      ],
+      "related": [
+        "game-dragon-quest-vii-reimagined",
+        "game-south-of-midnight",
+        "game-reanimal"
+      ]
+    },
+    {
+      "id": "gfx-cinematic-pixel-25d",
+      "title": "시네마틱 픽셀 2.5D / Cinematic Pixel & Depth",
+      "category": "graphics-technique",
+      "summary": "작은 픽셀 캐릭터의 명확한 정보와 입체 레이어·광원·움직이는 공간의 깊이.",
+      "keywords": [
+        "pixel",
+        "2.5d",
+        "hd-2d",
+        "parallax",
+        "depth",
+        "lighting",
+        "픽셀",
+        "도트",
+        "횡스크롤",
+        "시네마틱",
+        "원근",
+        "조명",
+        "graphics",
+        "visual technique",
+        "그래픽 표현"
+      ],
+      "path": "graphics-techniques/cinematic-pixel-25d.md",
+      "visuals": [],
+      "sources": [
+        "S42",
+        "S57"
+      ],
+      "related": [
+        "game-replaced",
+        "game-hollow-knight-silksong"
+      ]
+    },
+    {
+      "id": "gfx-rubber-hose-noir",
+      "title": "흑백 러버호스·잉크 카툰 / Rubber Hose Noir",
+      "category": "graphics-technique",
+      "summary": "선과 큰 흑백 명도, 과장된 탄력적인 캐릭터 동작과 빈티지 조명.",
+      "keywords": [
+        "monochrome",
+        "noir",
+        "rubber hose",
+        "ink",
+        "cartoon",
+        "2d",
+        "흑백",
+        "러버호스",
+        "빈티지",
+        "손그림",
+        "검은잉크",
+        "동물",
+        "graphics",
+        "visual technique",
+        "그래픽 표현"
+      ],
+      "path": "graphics-techniques/rubber-hose-noir.md",
+      "visuals": [],
+      "sources": [
+        "S41"
+      ],
+      "related": [
+        "game-mouse-pi-for-hire"
+      ]
+    },
+    {
+      "id": "gfx-broadcast-sports",
+      "title": "스포츠 중계형 그래픽 / Broadcast Sports",
+      "category": "graphics-technique",
+      "summary": "사실적인 선수·경기장 정보와 실제 경기의 시각 가독성을 함께 달성한다.",
+      "keywords": [
+        "sports",
+        "broadcast",
+        "stadium",
+        "football",
+        "basketball",
+        "character",
+        "중계",
+        "축구",
+        "농구",
+        "경기장",
+        "관중",
+        "잔디",
+        "운동",
+        "graphics",
+        "visual technique",
+        "그래픽 표현"
+      ],
+      "path": "graphics-techniques/broadcast-sports.md",
+      "visuals": [],
+      "sources": [
+        "S44",
+        "S45",
+        "S55"
+      ],
+      "related": [
+        "game-fc27",
+        "game-nba2k27",
+        "game-rematch"
+      ]
+    },
+    {
+      "id": "gfx-racing-material-and-camera",
+      "title": "레이싱 재질·속도·카메라 / Racing Visual Language",
+      "category": "graphics-technique",
+      "summary": "사실적 차량과 아케이드 스타일 모두 차량 실루엣·전방 길·주행 속도가 읽혀야 한다.",
+      "keywords": [
+        "racing",
+        "vehicle",
+        "reflection",
+        "arcade",
+        "photoreal",
+        "car",
+        "레이싱",
+        "자동차",
+        "반사",
+        "속도감",
+        "카메라",
+        "차량",
+        "graphics",
+        "visual technique",
+        "그래픽 표현"
+      ],
+      "path": "graphics-techniques/racing-material-and-camera.md",
+      "visuals": [],
+      "sources": [
+        "S33",
+        "S76",
+        "S55"
+      ],
+      "related": [
+        "game-forza-horizon-6",
+        "game-mario-kart-world",
+        "game-rematch"
+      ]
+    },
+    {
+      "id": "gfx-dense-simulation-map",
+      "title": "고밀도 전략 지도·도시 / Dense Isometric Simulation",
+      "category": "graphics-technique",
+      "summary": "작은 건물·유닛·경로를 읽는 정보 계층과 규모에 맞는 렌더링.",
+      "keywords": [
+        "strategy",
+        "simulation",
+        "city",
+        "4x",
+        "isometric",
+        "zoom",
+        "전략",
+        "경영",
+        "시티빌더",
+        "지도",
+        "타일",
+        "줌",
+        "고밀도",
+        "graphics",
+        "visual technique",
+        "그래픽 표현"
+      ],
+      "path": "graphics-techniques/dense-simulation-map.md",
+      "visuals": [],
+      "sources": [
+        "S58",
+        "S59",
+        "S60",
+        "S62",
+        "S70"
+      ],
+      "related": [
+        "game-anno-117-pax-romana",
+        "game-civilization-vii",
+        "game-two-point-museum",
+        "game-frostpunk-2",
+        "game-planet-coaster-2"
+      ]
+    },
+    {
+      "id": "gfx-combat-vfx-readability",
+      "title": "액션 효과와 판정 가독성 / Combat VFX Readability",
+      "category": "graphics-technique",
+      "summary": "특수 효과가 게임 규칙의 사건을 보여 주면서 화면의 주체를 가리지 않는 구성.",
+      "keywords": [
+        "vfx",
+        "particle",
+        "animation",
+        "telegraph",
+        "contrast",
+        "이펙트",
+        "파티클",
+        "전조",
+        "가독성",
+        "가상전투",
+        "장면효과",
+        "graphics",
+        "visual technique",
+        "그래픽 표현"
+      ],
+      "path": "graphics-techniques/combat-vfx-readability.md",
+      "visuals": [],
+      "sources": [
+        "S74",
+        "S56",
+        "S63",
+        "S65",
+        "S64"
+      ],
+      "related": [
+        "game-saros",
+        "game-hades-ii",
+        "game-tekken-8",
+        "game-marvel-tokon",
+        "game-marvel-rivals"
+      ]
+    },
+    {
+      "id": "gfx-interactive-terrain-blocks",
+      "title": "블록형·변형가능 지형 / Interactive Terrain & Blocks",
+      "category": "graphics-technique",
+      "summary": "지형 모양 변화가 플레이 규칙·충돌·이동 경로와 일치하도록 보이는 세계를 만든다.",
+      "keywords": [
+        "voxel",
+        "blocks",
+        "interactive terrain",
+        "destruction",
+        "crafting",
+        "블록",
+        "복셀",
+        "지형파괴",
+        "건설",
+        "게임플레이",
+        "graphics",
+        "visual technique",
+        "그래픽 표현"
+      ],
+      "path": "graphics-techniques/interactive-terrain-blocks.md",
+      "visuals": [],
+      "sources": [
+        "S79",
+        "S77"
+      ],
+      "related": [
+        "game-pokemon-pokopia",
+        "game-donkey-kong-bananza"
+      ]
+    },
+    {
+      "id": "gfx-graphic-interface-as-world",
+      "title": "그래픽 UI 중심의 세계 표현 / Graphic Interface-led",
+      "category": "graphics-technique",
+      "summary": "그래픽 UI가 게임 세계이자 실제 규칙을 전달하는 표현이 되는 경우. 카드를 단순 웹앱 위젯처럼 만들지 않는다.",
+      "keywords": [
+        "card",
+        "ui-centric",
+        "minimalist",
+        "flat",
+        "pixel",
+        "deckbuilder",
+        "카드",
+        "인터페이스",
+        "미니멀",
+        "그래픽",
+        "색면",
+        "정보",
+        "graphics",
+        "visual technique",
+        "그래픽 표현"
+      ],
+      "path": "graphics-techniques/graphic-interface-as-world.md",
+      "visuals": [],
+      "sources": [
+        "S71",
+        "S46",
+        "S61",
+        "S80"
+      ],
+      "related": [
+        "game-balatro",
+        "game-slay-the-spire-2",
+        "game-blue-prince",
+        "game-rhythm-heaven-groove"
+      ]
+    },
+    {
+      "id": "gfx-split-screen-visual-hierarchy",
+      "title": "분할 화면·혼합 장르 연출 / Split-screen Composition",
+      "category": "graphics-technique",
+      "summary": "한 화면의 멋짐보다 여러 플레이어/카메라가 필요한 정보를 동시에 보여 주는 설계.",
+      "keywords": [
+        "split screen",
+        "co-op",
+        "dual camera",
+        "composition",
+        "협동",
+        "분할화면",
+        "혼합장르",
+        "두화면",
+        "시각계층",
+        "graphics",
+        "visual technique",
+        "그래픽 표현"
+      ],
+      "path": "graphics-techniques/split-screen-visual-hierarchy.md",
+      "visuals": [],
+      "sources": [
+        "S53",
+        "S43"
+      ],
+      "related": [
+        "game-split-fiction",
+        "game-reanimal"
+      ]
     }
   ]
 }

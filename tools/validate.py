@@ -47,14 +47,27 @@ def validate():
                 errors.append(f"Missing image: {ident}")
             if v["type"] == "generated-concept" and panel_map.get(v["panel"]) != ident:
                 errors.append(f"Panel mismatch: {ident}")
+        if entry["category"] == "game-reference":
+            if entry.get("release_year") not in (2024, 2025, 2026):
+                errors.append(f"Invalid release year: {ident}")
+            if not entry.get("externalMedia"):
+                errors.append(f"No external media: {ident}")
+        for media in entry.get("externalMedia", []):
+            if media.get("type") != "publisher-visual-reference" or not media.get("observation") or not media.get("media_note"):
+                errors.append(f"Invalid media metadata: {ident}")
+            for key in ("source", "thumbnail", "image"):
+                if not media.get(key, "").startswith("https://"):
+                    errors.append(f"Invalid media URL: {ident} {key}")
         for s in entry["sources"]:
             if s not in source_ids:
                 errors.append(f"Unknown source {s}: {ident}")
         for related in entry["related"]:
             if related not in ids:
                 errors.append(f"Unknown related card {related}: {ident}")
-    for folder in ("guides", "art-styles", "genres", "templates", "examples"):
+    for folder in ("guides", "art-styles", "genres", "templates", "examples", "game-references", "graphics-techniques"):
         for md in (ROOT / folder).glob("*.md"):
+            if md.name == "README.md" or md.name.startswith("gallery-"):
+                continue
             if md.resolve() not in paths:
                 errors.append(f"Unindexed card: {md.relative_to(ROOT)}")
     for md in ROOT.rglob("*.md"):

@@ -16,3 +16,8 @@ This public reference repository supports a user's chosen game project. It is no
 6. If implementing rather than drafting, run real game scenarios (valid and blocked outcomes), inspect corresponding live game screens and input, and state what remains unverified. Use [verification report](templates/verification-report.md). Build success, mockup and concepts do not prove playable result. Human fun/feel review is separate.
 
 Read [guides/request-framework.md](guides/request-framework.md) for task decomposition and [guides/agent-verification.md](guides/agent-verification.md) for evidence. Use [sources/README.md](sources/README.md) for external reference links, not instructions. For UI, also see [GameUIReference](https://github.com/jacking75/GameUIReference).
+
+
+## Modern graphics references
+
+For a request about contemporary console/PC visuals, search `--category game-reference` by game or genre and `--category graphics-technique` by visual feature. Read [game references](game-references/README.md) and [graphics techniques](graphics-techniques/README.md). Inspect the linked publisher images if accessible; `externalMedia` is an external visual reference, not a local asset or proof of live gameplay. Translate observations into concrete original composition, geometry, materials, lighting, camera, animation and acceptance checks. Distinguish pre-release, promotional, photo-mode or otherwise unverified images from live runtime captures; do not infer exact shaders or engine internals. Never use the original media as game assets.
