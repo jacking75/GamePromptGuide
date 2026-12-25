@@ -25,3 +25,6 @@ ID: `art-anime-cel-shaded` · Atlas A5 · [전체 비교표](../assets/visual-at
 
 ## 출처 / Further reading
 - [S03 Unity — Video Game Art Styles](../sources/README.md#s03)
+
+## 실제 게임 스크린샷 참고 링크
+[Hi-Fi RUSH — Xbox Wire](https://news.xbox.com/en-us/2023/01/25/hi-fi-rush-preview-out-now-hands-on/) — 공식 소개의 셀 셰이딩과 색면, 윤곽선, 게임 내 코믹한 연출을 참고. 음악을 재사용하지 않는다. 원문 사이트에서 실제 게임 화면을 확인하고, 개별 에셋의 재사용 및 재배포 권한은 별도로 판단한다. [출처 S25](../sources/README.md#s25).

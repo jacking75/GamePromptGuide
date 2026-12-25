@@ -26,3 +26,6 @@ ID: `art-stylized-painterly-3d` · Atlas A6 · [전체 비교표](../assets/visu
 ## 출처 / Further reading
 - [S03 Unity — Video Game Art Styles](../sources/README.md#s03)
 - [S12 SproutForge — SHALLOWS: Where the Agents Stall](../sources/README.md#s12)
+
+## 실제 게임 스크린샷 참고 링크
+[Kena: Bridge of Spirits — PlayStation](https://www.playstation.com/en-us/games/kena-bridge-of-spirits/) — 스타일화 3D 캐릭터·환경의 과장된 실루엣과 부드러운 조명 비교(특정 텍스처 제작 방식은 단정하지 않는다). 원문 사이트에서 실제 게임 화면을 확인하고, 개별 에셋의 재사용 및 재배포 권한은 별도로 판단한다. [출처 S26](../sources/README.md#s26).

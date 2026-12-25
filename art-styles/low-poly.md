@@ -25,3 +25,6 @@ ID: `art-low-poly` · Atlas A4 · [전체 비교표](../assets/visual-atlas/READ
 
 ## 출처 / Further reading
 - [S03 Unity — Video Game Art Styles](../sources/README.md#s03)
+
+## 실제 게임 스크린샷 참고 링크
+[art of rally — 공식 모바일 퍼블리셔](https://noodlecake.com/games/art-of-rally/) — 스타일화된 간결한 차량·배경 형태와 한눈에 읽히는 상공 시점 비교. 실제 모델 면수는 추정하지 않는다. 원문 사이트에서 실제 게임 화면을 확인하고, 개별 에셋의 재사용 및 재배포 권한은 별도로 판단한다. [출처 S24](../sources/README.md#s24).

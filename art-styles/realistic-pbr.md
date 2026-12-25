@@ -26,3 +26,6 @@ ID: `art-realistic-pbr` · Atlas B1 · [전체 비교표](../assets/visual-atlas
 ## 출처 / Further reading
 - [S03 Unity — Video Game Art Styles](../sources/README.md#s03)
 - [S12 SproutForge — SHALLOWS: Where the Agents Stall](../sources/README.md#s12)
+
+## 실제 게임 스크린샷 참고 링크
+[Gran Turismo 7 — PlayStation](https://www.playstation.com/en-us/games/gran-turismo-7/) — 실사 지향 차량 외관과 재질·환경 반응을 참고. 포토모드와 실제 경기 화면을 분리해 관찰. 원문 사이트에서 실제 게임 화면을 확인하고, 개별 에셋의 재사용 및 재배포 권한은 별도로 판단한다. [출처 S27](../sources/README.md#s27).

@@ -25,3 +25,6 @@ ID: `art-clay-stop-motion` · Atlas B5 · [전체 비교표](../assets/visual-at
 
 ## 출처 / Further reading
 - [S03 Unity — Video Game Art Styles](../sources/README.md#s03)
+
+## 실제 게임 스크린샷 참고 링크
+[Harold Halibut — Slow Bros. Press Kit](https://press.slow-bros.com/harold_halibut/) — 실제 제작사가 만든 수공예 세트/캐릭터 기반의 촉감, 표면 질감·미니어처 시각 참고. 모든 자산이 점토라는 뜻은 아니다. 원문 사이트에서 실제 게임 화면을 확인하고, 개별 에셋의 재사용 및 재배포 권한은 별도로 판단한다. [출처 S31](../sources/README.md#s31).

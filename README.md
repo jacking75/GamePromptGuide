@@ -27,7 +27,7 @@ python tools/search.py --id art-anime-cel-shaded
 
 ## 그래픽 스타일 비교 (12종)
 
-같은 풍경의 표현을 바꾸어 시각 용어를 직관적으로 이해하기 위한 AI 생성 콘셉트 시안이다. **실제 게임·엔진 스크린샷이 아니다.** 출시 게임의 실제 스크린샷과 미술 사례는 [시각 아틀라스 안내](assets/visual-atlas/README.md)에서 공식 원문 및 게임 화면 레퍼런스 사이트로 연결한다.
+같은 풍경의 표현을 바꾸어 시각 용어를 직관적으로 이해하기 위한 AI 생성 콘셉트 시안이다. **실제 게임·엔진 스크린샷이 아니다.** 12가지 스타일 각각에 대응하는 출시 게임의 공식 스크린샷· 미술 사례는 [시각 아틀라스 안내](assets/visual-atlas/README.md)에서 공식 원문 및 게임 화면 레퍼런스 사이트로 연결한다.
 
 ![Atlas A: 픽셀, 손그림, HD-2D, 로우폴리, 셀 셰이딩, 스타일화 페인터리](assets/visual-atlas/styles-a.png)
 
@@ -103,7 +103,7 @@ genres/                    장르별 게임 설계와 성공·실패 검증
 templates/                 복사해 채울 문서
 examples/                  완성된 프롬프트 예시
 assets/visual-atlas/       원본 생성 시각 자료 및 출처
-sources/                   20개 공개 출처와 요약/태그
+sources/                   32개 공개 출처와 요약/태그
 tools/                     로컬 검색 및 색인 검사
 tests/                     검색/색인 회귀 시험
 ```

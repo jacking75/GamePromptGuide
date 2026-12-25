@@ -25,3 +25,6 @@ ID: `art-psx-retro-3d` · Atlas B2 · [전체 비교표](../assets/visual-atlas/
 
 ## 출처 / Further reading
 - [S03 Unity — Video Game Art Styles](../sources/README.md#s03)
+
+## 실제 게임 스크린샷 참고 링크
+[Dread Delusion — LovelyHellplace Steam page](https://store.steampowered.com/app/1574240/Dread_Delusion/) — 공식 개발자 상점 화면의 레트로 3D 판타지 스타일, 낮은 밀도의 텍스처와 공간 실루엣 참고. 원문 사이트에서 실제 게임 화면을 확인하고, 개별 에셋의 재사용 및 재배포 권한은 별도로 판단한다. [출처 S28](../sources/README.md#s28).

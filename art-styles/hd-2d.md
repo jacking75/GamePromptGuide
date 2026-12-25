@@ -26,3 +26,6 @@ ID: `art-hd-2d` · Atlas A3 · [전체 비교표](../assets/visual-atlas/README.
 ## 출처 / Further reading
 - [S03 Unity — Video Game Art Styles](../sources/README.md#s03)
 - [S04 Unity — 2D game art style reference](../sources/README.md#s04)
+
+## 실제 게임 스크린샷 참고 링크
+[OCTOPATH TRAVELER II — Square Enix](https://www.square-enix-games.com/en_US/news/octopath-traveler-ii) — 공식 화면에서 픽셀 캐릭터와 입체 환경, 조명과 원근 관계를 참고. 원문 사이트에서 실제 게임 화면을 확인하고, 개별 에셋의 재사용 및 재배포 권한은 별도로 판단한다. [출처 S23](../sources/README.md#s23).

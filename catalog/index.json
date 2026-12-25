@@ -14,7 +14,8 @@
         "sprite",
         "도트",
         "픽셀",
-        "레트로"
+        "레트로",
+        "Celeste"
       ],
       "path": "art-styles/pixel-art.md",
       "visuals": [
@@ -26,7 +27,8 @@
       ],
       "sources": [
         "S03",
-        "S04"
+        "S04",
+        "S21"
       ],
       "related": [
         "guide-visual-direction",
@@ -46,7 +48,8 @@
         "frame by frame",
         "손그림",
         "애니메이션",
-        "선화"
+        "선화",
+        "Cuphead"
       ],
       "path": "art-styles/hand-drawn-2d.md",
       "visuals": [
@@ -58,7 +61,8 @@
       ],
       "sources": [
         "S03",
-        "S04"
+        "S04",
+        "S22"
       ],
       "related": [
         "guide-visual-direction",
@@ -78,7 +82,8 @@
         "pixel sprite",
         "3d environment",
         "도트캐릭터",
-        "입체배경"
+        "입체배경",
+        "OCTOPATH TRAVELER II"
       ],
       "path": "art-styles/hd-2d.md",
       "visuals": [
@@ -90,7 +95,8 @@
       ],
       "sources": [
         "S03",
-        "S04"
+        "S04",
+        "S23"
       ],
       "related": [
         "guide-visual-direction",
@@ -109,7 +115,8 @@
         "flat shaded",
         "faceted",
         "로우폴리",
-        "단순다각형"
+        "단순다각형",
+        "art of rally"
       ],
       "path": "art-styles/low-poly.md",
       "visuals": [
@@ -120,7 +127,8 @@
         }
       ],
       "sources": [
-        "S03"
+        "S03",
+        "S24"
       ],
       "related": [
         "guide-visual-direction",
@@ -141,7 +149,8 @@
         "anime style",
         "애니풍",
         "셀채색",
-        "툰셰이딩"
+        "툰셰이딩",
+        "Hi-Fi RUSH"
       ],
       "path": "art-styles/anime-cel-shaded.md",
       "visuals": [
@@ -152,7 +161,8 @@
         }
       ],
       "sources": [
-        "S03"
+        "S03",
+        "S25"
       ],
       "related": [
         "guide-visual-direction",
@@ -172,7 +182,8 @@
         "sculpted",
         "스타일화",
         "페인터리",
-        "핸드페인팅"
+        "핸드페인팅",
+        "Kena: Bridge of Spirits"
       ],
       "path": "art-styles/stylized-painterly-3d.md",
       "visuals": [
@@ -184,7 +195,8 @@
       ],
       "sources": [
         "S03",
-        "S12"
+        "S12",
+        "S26"
       ],
       "related": [
         "guide-visual-direction",
@@ -204,7 +216,8 @@
         "physical",
         "실사",
         "리얼리스틱",
-        "사실적"
+        "사실적",
+        "Gran Turismo 7"
       ],
       "path": "art-styles/realistic-pbr.md",
       "visuals": [
@@ -216,7 +229,8 @@
       ],
       "sources": [
         "S03",
-        "S12"
+        "S12",
+        "S27"
       ],
       "related": [
         "guide-visual-direction",
@@ -237,7 +251,8 @@
         "affine",
         "플스1",
         "레트로3d",
-        "저해상도"
+        "저해상도",
+        "Dread Delusion"
       ],
       "path": "art-styles/psx-retro-3d.md",
       "visuals": [
@@ -248,7 +263,8 @@
         }
       ],
       "sources": [
-        "S03"
+        "S03",
+        "S28"
       ],
       "related": [
         "guide-visual-direction",
@@ -268,7 +284,8 @@
         "wash",
         "수채화",
         "동화",
-        "종이질감"
+        "종이질감",
+        "GRIS"
       ],
       "path": "art-styles/watercolor-storybook.md",
       "visuals": [
@@ -280,7 +297,8 @@
       ],
       "sources": [
         "S03",
-        "S04"
+        "S04",
+        "S29"
       ],
       "related": [
         "guide-visual-direction",
@@ -300,7 +318,8 @@
         "graphic novel",
         "만화",
         "코믹북",
-        "망점"
+        "망점",
+        "Rollerdrome"
       ],
       "path": "art-styles/comic-book.md",
       "visuals": [
@@ -312,7 +331,8 @@
       ],
       "sources": [
         "S03",
-        "S08"
+        "S08",
+        "S30"
       ],
       "related": [
         "guide-visual-direction",
@@ -332,7 +352,8 @@
         "plasticine",
         "클레이",
         "점토",
-        "미니어처"
+        "미니어처",
+        "Harold Halibut"
       ],
       "path": "art-styles/clay-stop-motion.md",
       "visuals": [
@@ -343,7 +364,8 @@
         }
       ],
       "sources": [
-        "S03"
+        "S03",
+        "S31"
       ],
       "related": [
         "guide-visual-direction",
@@ -363,7 +385,8 @@
         "geometric",
         "미니멀",
         "벡터",
-        "평면"
+        "평면",
+        "Mini Metro"
       ],
       "path": "art-styles/minimalist-vector.md",
       "visuals": [
@@ -375,7 +398,8 @@
       ],
       "sources": [
         "S04",
-        "S08"
+        "S08",
+        "S32"
       ],
       "related": [
         "guide-visual-direction",

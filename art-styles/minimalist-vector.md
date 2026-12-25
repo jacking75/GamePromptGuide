@@ -26,3 +26,6 @@ ID: `art-minimalist-vector` · Atlas B6 · [전체 비교표](../assets/visual-a
 ## 출처 / Further reading
 - [S04 Unity — 2D game art style reference](../sources/README.md#s04)
 - [S08 Microsoft — Xbox Accessibility Guideline 102](../sources/README.md#s08)
+
+## 실제 게임 스크린샷 참고 링크
+[Mini Metro — Dinosaur Polo Club Press Kit](https://dinopoloclub.com/press/mini-metro/) — 미니멀 색·기하 형태로 기능 정보를 읽게 하는 실제 게임 화면 참고. 특정 벡터 기술 사용을 단정하지 않는다. 원문 사이트에서 실제 게임 화면을 확인하고, 개별 에셋의 재사용 및 재배포 권한은 별도로 판단한다. [출처 S32](../sources/README.md#s32).

@@ -26,3 +26,6 @@ ID: `art-watercolor-storybook` · Atlas B3 · [전체 비교표](../assets/visua
 ## 출처 / Further reading
 - [S03 Unity — Video Game Art Styles](../sources/README.md#s03)
 - [S04 Unity — 2D game art style reference](../sources/README.md#s04)
+
+## 실제 게임 스크린샷 참고 링크
+[GRIS — Devolver Digital](https://www.devolverdigital.com/games/gris) — 공식 소개의 수채화 스타일 및 세밀한 애니메이션, 배경과 캐릭터의 명암 관계 참고. 원문 사이트에서 실제 게임 화면을 확인하고, 개별 에셋의 재사용 및 재배포 권한은 별도로 판단한다. [출처 S29](../sources/README.md#s29).

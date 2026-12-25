@@ -26,3 +26,6 @@ HD 일러스트를 작게 줄이고 흐릿한 필터를 씌운 것, 다른 크�
 ## 출처 / Further reading
 - [S03 Unity — Video Game Art Styles](../sources/README.md#s03)
 - [S04 Unity — 2D game art style reference](../sources/README.md#s04)
+
+## 실제 게임 스크린샷 참고 링크
+[Celeste — Maddy Makes Games](https://maddymakesgamesinc.itch.io/celeste) — 실제 2D 플랫포머의 픽셀 크기, 캐릭터와 장애물 가독성을 스크린샷에서 관찰. 원문 사이트에서 실제 게임 화면을 확인하고, 개별 에셋의 재사용 및 재배포 권한은 별도로 판단한다. [출처 S21](../sources/README.md#s21).

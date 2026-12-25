@@ -26,3 +26,6 @@ ID: `art-comic-book` · Atlas B4 · [전체 비교표](../assets/visual-atlas/RE
 ## 출처 / Further reading
 - [S03 Unity — Video Game Art Styles](../sources/README.md#s03)
 - [S08 Microsoft — Xbox Accessibility Guideline 102](../sources/README.md#s08)
+
+## 실제 게임 스크린샷 참고 링크
+[Rollerdrome — PlayStation](https://www.playstation.com/en-us/games/rollerdrome/) — 공식 화면의 만화풍 스타일화 및 큰 색면과 전투/경기 공간 가독성 참고. 원문 사이트에서 실제 게임 화면을 확인하고, 개별 에셋의 재사용 및 재배포 권한은 별도로 판단한다. [출처 S30](../sources/README.md#s30).

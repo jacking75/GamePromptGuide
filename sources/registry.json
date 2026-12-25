@@ -247,5 +247,161 @@
       "gameplay"
     ],
     "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S21",
+    "title": "Celeste — Maddy Makes Games",
+    "url": "https://maddymakesgamesinc.itch.io/celeste",
+    "type": "official-game-visual-reference",
+    "lesson": "실제 2D 플랫포머의 픽셀 크기, 캐릭터와 장애물 가독성을 스크린샷에서 관찰.",
+    "tags": [
+      "art-pixel-art",
+      "screenshots",
+      "art-style"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S22",
+    "title": "Cuphead — Studio MDHR Press Kit",
+    "url": "https://studiomdhr.com/press-kits/",
+    "type": "official-game-visual-reference",
+    "lesson": "제작사 제공 게임 스크린샷에서 손그림 애니메이션 윤곽과 수채화 배경의 대비를 참고.",
+    "tags": [
+      "art-hand-drawn-2d",
+      "screenshots",
+      "art-style"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S23",
+    "title": "OCTOPATH TRAVELER II — Square Enix",
+    "url": "https://www.square-enix-games.com/en_US/news/octopath-traveler-ii",
+    "type": "official-game-visual-reference",
+    "lesson": "공식 화면에서 픽셀 캐릭터와 입체 환경, 조명과 원근 관계를 참고.",
+    "tags": [
+      "art-hd-2d",
+      "screenshots",
+      "art-style"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S24",
+    "title": "art of rally — 공식 모바일 퍼블리셔",
+    "url": "https://noodlecake.com/games/art-of-rally/",
+    "type": "official-game-visual-reference",
+    "lesson": "스타일화된 간결한 차량·배경 형태와 한눈에 읽히는 상공 시점 비교. 실제 모델 면수는 추정하지 않는다.",
+    "tags": [
+      "art-low-poly",
+      "screenshots",
+      "art-style"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S25",
+    "title": "Hi-Fi RUSH — Xbox Wire",
+    "url": "https://news.xbox.com/en-us/2023/01/25/hi-fi-rush-preview-out-now-hands-on/",
+    "type": "official-game-visual-reference",
+    "lesson": "공식 소개의 셀 셰이딩과 색면, 윤곽선, 게임 내 코믹한 연출을 참고. 음악을 재사용하지 않는다.",
+    "tags": [
+      "art-anime-cel-shaded",
+      "screenshots",
+      "art-style"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S26",
+    "title": "Kena: Bridge of Spirits — PlayStation",
+    "url": "https://www.playstation.com/en-us/games/kena-bridge-of-spirits/",
+    "type": "official-game-visual-reference",
+    "lesson": "스타일화 3D 캐릭터·환경의 과장된 실루엣과 부드러운 조명 비교(특정 텍스처 제작 방식은 단정하지 않는다).",
+    "tags": [
+      "art-stylized-painterly-3d",
+      "screenshots",
+      "art-style"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S27",
+    "title": "Gran Turismo 7 — PlayStation",
+    "url": "https://www.playstation.com/en-us/games/gran-turismo-7/",
+    "type": "official-game-visual-reference",
+    "lesson": "실사 지향 차량 외관과 재질·환경 반응을 참고. 포토모드와 실제 경기 화면을 분리해 관찰.",
+    "tags": [
+      "art-realistic-pbr",
+      "screenshots",
+      "art-style"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S28",
+    "title": "Dread Delusion — LovelyHellplace Steam page",
+    "url": "https://store.steampowered.com/app/1574240/Dread_Delusion/",
+    "type": "official-game-visual-reference",
+    "lesson": "공식 개발자 상점 화면의 레트로 3D 판타지 스타일, 낮은 밀도의 텍스처와 공간 실루엣 참고.",
+    "tags": [
+      "art-psx-retro-3d",
+      "screenshots",
+      "art-style"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S29",
+    "title": "GRIS — Devolver Digital",
+    "url": "https://www.devolverdigital.com/games/gris",
+    "type": "official-game-visual-reference",
+    "lesson": "공식 소개의 수채화 스타일 및 세밀한 애니메이션, 배경과 캐릭터의 명암 관계 참고.",
+    "tags": [
+      "art-watercolor-storybook",
+      "screenshots",
+      "art-style"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S30",
+    "title": "Rollerdrome — PlayStation",
+    "url": "https://www.playstation.com/en-us/games/rollerdrome/",
+    "type": "official-game-visual-reference",
+    "lesson": "공식 화면의 만화풍 스타일화 및 큰 색면과 전투/경기 공간 가독성 참고.",
+    "tags": [
+      "art-comic-book",
+      "screenshots",
+      "art-style"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S31",
+    "title": "Harold Halibut — Slow Bros. Press Kit",
+    "url": "https://press.slow-bros.com/harold_halibut/",
+    "type": "official-game-visual-reference",
+    "lesson": "실제 제작사가 만든 수공예 세트/캐릭터 기반의 촉감, 표면 질감·미니어처 시각 참고. 모든 자산이 점토라는 뜻은 아니다.",
+    "tags": [
+      "art-clay-stop-motion",
+      "screenshots",
+      "art-style"
+    ],
+    "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S32",
+    "title": "Mini Metro — Dinosaur Polo Club Press Kit",
+    "url": "https://dinopoloclub.com/press/mini-metro/",
+    "type": "official-game-visual-reference",
+    "lesson": "미니멀 색·기하 형태로 기능 정보를 읽게 하는 실제 게임 화면 참고. 특정 벡터 기술 사용을 단정하지 않는다.",
+    "tags": [
+      "art-minimalist-vector",
+      "screenshots",
+      "art-style"
+    ],
+    "reviewed": "2026-12-25"
   }
 ]

@@ -26,3 +26,6 @@ ID: `art-hand-drawn-2d` · Atlas A2 · [전체 비교표](../assets/visual-atlas
 ## 출처 / Further reading
 - [S03 Unity — Video Game Art Styles](../sources/README.md#s03)
 - [S04 Unity — 2D game art style reference](../sources/README.md#s04)
+
+## 실제 게임 스크린샷 참고 링크
+[Cuphead — Studio MDHR Press Kit](https://studiomdhr.com/press-kits/) — 제작사 제공 게임 스크린샷에서 손그림 애니메이션 윤곽과 수채화 배경의 대비를 참고. 원문 사이트에서 실제 게임 화면을 확인하고, 개별 에셋의 재사용 및 재배포 권한은 별도로 판단한다. [출처 S22](../sources/README.md#s22).

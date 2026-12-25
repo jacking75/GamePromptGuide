@@ -163,3 +163,99 @@
 - 유형: practitioner-guide
 - 참고할 점: 게임 유형, 시각 설명, 조작, 규칙, 승패와 점수 같은 필수 요소를 구체화한 학습 사례.
 - 태그: workflow, gameplay
+
+<a id="s21"></a>
+## S21 · Celeste — Maddy Makes Games
+
+- 원문: https://maddymakesgamesinc.itch.io/celeste
+- 유형: official-game-visual-reference
+- 참고할 점: 실제 2D 플랫포머의 픽셀 크기, 캐릭터와 장애물 가독성을 스크린샷에서 관찰.
+- 태그: art-pixel-art, screenshots, art-style
+
+<a id="s22"></a>
+## S22 · Cuphead — Studio MDHR Press Kit
+
+- 원문: https://studiomdhr.com/press-kits/
+- 유형: official-game-visual-reference
+- 참고할 점: 제작사 제공 게임 스크린샷에서 손그림 애니메이션 윤곽과 수채화 배경의 대비를 참고.
+- 태그: art-hand-drawn-2d, screenshots, art-style
+
+<a id="s23"></a>
+## S23 · OCTOPATH TRAVELER II — Square Enix
+
+- 원문: https://www.square-enix-games.com/en_US/news/octopath-traveler-ii
+- 유형: official-game-visual-reference
+- 참고할 점: 공식 화면에서 픽셀 캐릭터와 입체 환경, 조명과 원근 관계를 참고.
+- 태그: art-hd-2d, screenshots, art-style
+
+<a id="s24"></a>
+## S24 · art of rally — 공식 모바일 퍼블리셔
+
+- 원문: https://noodlecake.com/games/art-of-rally/
+- 유형: official-game-visual-reference
+- 참고할 점: 스타일화된 간결한 차량·배경 형태와 한눈에 읽히는 상공 시점 비교. 실제 모델 면수는 추정하지 않는다.
+- 태그: art-low-poly, screenshots, art-style
+
+<a id="s25"></a>
+## S25 · Hi-Fi RUSH — Xbox Wire
+
+- 원문: https://news.xbox.com/en-us/2023/01/25/hi-fi-rush-preview-out-now-hands-on/
+- 유형: official-game-visual-reference
+- 참고할 점: 공식 소개의 셀 셰이딩과 색면, 윤곽선, 게임 내 코믹한 연출을 참고. 음악을 재사용하지 않는다.
+- 태그: art-anime-cel-shaded, screenshots, art-style
+
+<a id="s26"></a>
+## S26 · Kena: Bridge of Spirits — PlayStation
+
+- 원문: https://www.playstation.com/en-us/games/kena-bridge-of-spirits/
+- 유형: official-game-visual-reference
+- 참고할 점: 스타일화 3D 캐릭터·환경의 과장된 실루엣과 부드러운 조명 비교(특정 텍스처 제작 방식은 단정하지 않는다).
+- 태그: art-stylized-painterly-3d, screenshots, art-style
+
+<a id="s27"></a>
+## S27 · Gran Turismo 7 — PlayStation
+
+- 원문: https://www.playstation.com/en-us/games/gran-turismo-7/
+- 유형: official-game-visual-reference
+- 참고할 점: 실사 지향 차량 외관과 재질·환경 반응을 참고. 포토모드와 실제 경기 화면을 분리해 관찰.
+- 태그: art-realistic-pbr, screenshots, art-style
+
+<a id="s28"></a>
+## S28 · Dread Delusion — LovelyHellplace Steam page
+
+- 원문: https://store.steampowered.com/app/1574240/Dread_Delusion/
+- 유형: official-game-visual-reference
+- 참고할 점: 공식 개발자 상점 화면의 레트로 3D 판타지 스타일, 낮은 밀도의 텍스처와 공간 실루엣 참고.
+- 태그: art-psx-retro-3d, screenshots, art-style
+
+<a id="s29"></a>
+## S29 · GRIS — Devolver Digital
+
+- 원문: https://www.devolverdigital.com/games/gris
+- 유형: official-game-visual-reference
+- 참고할 점: 공식 소개의 수채화 스타일 및 세밀한 애니메이션, 배경과 캐릭터의 명암 관계 참고.
+- 태그: art-watercolor-storybook, screenshots, art-style
+
+<a id="s30"></a>
+## S30 · Rollerdrome — PlayStation
+
+- 원문: https://www.playstation.com/en-us/games/rollerdrome/
+- 유형: official-game-visual-reference
+- 참고할 점: 공식 화면의 만화풍 스타일화 및 큰 색면과 전투/경기 공간 가독성 참고.
+- 태그: art-comic-book, screenshots, art-style
+
+<a id="s31"></a>
+## S31 · Harold Halibut — Slow Bros. Press Kit
+
+- 원문: https://press.slow-bros.com/harold_halibut/
+- 유형: official-game-visual-reference
+- 참고할 점: 실제 제작사가 만든 수공예 세트/캐릭터 기반의 촉감, 표면 질감·미니어처 시각 참고. 모든 자산이 점토라는 뜻은 아니다.
+- 태그: art-clay-stop-motion, screenshots, art-style
+
+<a id="s32"></a>
+## S32 · Mini Metro — Dinosaur Polo Club Press Kit
+
+- 원문: https://dinopoloclub.com/press/mini-metro/
+- 유형: official-game-visual-reference
+- 참고할 점: 미니멀 색·기하 형태로 기능 정보를 읽게 하는 실제 게임 화면 참고. 특정 벡터 기술 사용을 단정하지 않는다.
+- 태그: art-minimalist-vector, screenshots, art-style
