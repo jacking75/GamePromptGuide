@@ -48,8 +48,14 @@ def validate():
             if v["type"] == "generated-concept" and panel_map.get(v["panel"]) != ident:
                 errors.append(f"Panel mismatch: {ident}")
         if entry["category"] == "game-reference":
-            if entry.get("release_year") not in (2024, 2025, 2026):
+            if entry.get("release_year") not in (2023, 2024, 2025, 2026):
                 errors.append(f"Invalid release year: {ident}")
+            rec = entry.get("recognition")
+            if rec is None or ("illustrative" == entry.get("reference_priority")) == bool(rec):
+                errors.append(f"Recognition classification missing/inconsistent: {ident}")
+            for evidence in rec or []:
+                if evidence.get("source") not in source_ids or evidence.get("source") not in entry["sources"] or not evidence.get("outcome") or not evidence.get("year"):
+                    errors.append(f"Invalid recognition evidence: {ident}")
             if not entry.get("externalMedia"):
                 errors.append(f"No external media: {ident}")
         for media in entry.get("externalMedia", []):

@@ -45,3 +45,14 @@ PRAGMATA의 공업시설과 장비, Marathon의 강한 그래픽 디자인형 �
 겹겹이 불필요한 greeble, 모두 반사 재질, 광원이 없는데 과한 발광, 2D 사진을 복잡한 기계로 붙이기.
 
 > 위 게임의 내부 기술을 확인한 것이 아니라 공식 공개 시각 자료에서 읽을 수 있는 특징을 일반적인 구현 요구로 바꾼 예시다. 원본 이미지의 저작권은 각 권리자에게 있다.
+
+
+## 2026-12-25 평가 리뷰에서 추가된 사례
+
+- [Still Wakes the Deep](../game-references/still-wakes-the-deep.md) · 아트 부문 후보 — 녹색 계열 자연스러운 실내, 책상·문·난간 등 현실적인 배치. 파란 조명과 밝은 문이 어둠 속에서 공간의 깊이를 만든다.
+- [Stellar Blade](../game-references/stellar-blade.md) · 개별 전문 리뷰 — 차가운 원형 구조 조명과 인물 의상·머리카락의 질감 대비. 먼지 낀 넓은 도시 폐허와 중앙의 기계적 대형 구조물.
+- [Riven (2024 remake)](../game-references/riven.md) · 전문가 그래픽 선정 — 호박색 창과 반복 금속 프레임의 복도. 푸른 하늘과 암벽, 계단과 목재·석재의 질감 대비.
+- [Star Wars Outlaws](../game-references/star-wars-outlaws.md) · 전문가 그래픽 선정 — 금속·주황 조명·사람들이 모인 생활 공간. 햇빛 아래 황갈색 지형과 원경 산맥, 작은 이동 피사체.
+- [ROUTINE](../game-references/routine.md) · 전문가 그래픽 선정 — 실물 기기처럼 보이는 버튼·금속·디스플레이. 녹색 계열 방과 화면 안의 기기, 물리적 제어 장치.
+- [Halo: Campaign Evolved](../game-references/halo-campaign-evolved.md) · 전문가 그래픽 선정 — 어두운 거대한 SF 건축과 밝은 구름, 큰 스케일 대비. 따뜻한 석양 아래 황갈색 지형·차량·보라색 발광 효과.
+- [Star Wars: Galactic Racer](../game-references/star-wars-galactic-racer.md) · 특별 언급 — 따뜻한 역광의 사막과 바위, 부유 레이싱 기체. 밝은 링 구조물과 물 위 주행, 주황색 광량 대비.

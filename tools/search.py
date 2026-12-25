@@ -21,7 +21,7 @@ def compact(text):
     return re.sub(r"[\s_-]+", "", norm(text))
 
 
-def lookup(query="", category=None, entry_id=None, limit=10):
+def lookup(query="", category=None, entry_id=None, limit=10, recognition=None):
     """Return stable scored results; category and id filters are exact."""
     terms = list(dict.fromkeys(re.findall(r"[\w-]+", norm(query))))
     hits = []
@@ -30,6 +30,18 @@ def lookup(query="", category=None, entry_id=None, limit=10):
             continue
         if entry_id and entry["id"] != entry_id:
             continue
+        if recognition:
+            if entry["category"] != "game-reference":
+                continue
+            outcomes = {x["outcome"] for x in entry.get("recognition", [])}
+            if recognition == "any":
+                if not outcomes:
+                    continue
+            elif recognition == "none":
+                if outcomes:
+                    continue
+            elif recognition not in outcomes:
+                continue
         fields = [entry["id"], entry["title"], *entry["keywords"]]
         keys = [norm(value) for value in fields]
         body = norm(entry["summary"])
@@ -62,6 +74,7 @@ def main():
     parser.add_argument("query", nargs="?", default="", help="Korean or English keywords")
     parser.add_argument("--category", help="exact category, e.g. art-style, genre, ui, qa, template")
     parser.add_argument("--id", help="exact stable entry identifier")
+    parser.add_argument("--recognition", choices=["any", "none", "award-winner", "award-finalist", "technical-award", "technical-finalist", "animation-award", "technical-selection", "honorable-mention", "critic-pick"], help="filter games by evidence type; any matches any linked evidence, none matches illustrative games")
     parser.add_argument("--limit", type=int, default=10)
     parser.add_argument("--text", action="store_true", help="short human-readable result")
     parser.add_argument("--categories", action="store_true", help="list available categories")
@@ -71,10 +84,12 @@ def main():
     if args.categories:
         print(json.dumps(sorted({e["category"] for e in read_catalog()}), ensure_ascii=False, indent=2))
         return
-    result = lookup(args.query, args.category, args.id, args.limit)
+    result = lookup(args.query, args.category, args.id, args.limit, args.recognition)
     if args.text:
         for e in result:
             print(f'{e["id"]} [{e["category"]}] {e["title"]} — {e["path"]}')
+            if e.get("reference_priority"):
+                print(f'  recognition: {e["reference_priority"]}')
             for v in e["visuals"]:
                 print(f'  visual: {v["path"]} (panel {v["panel"]}, {v["type"]})')
     else:

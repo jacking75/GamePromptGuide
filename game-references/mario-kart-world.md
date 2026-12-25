@@ -43,3 +43,12 @@
 - [레이싱 재질·속도·카메라 / Racing Visual Language](../graphics-techniques/racing-material-and-camera.md)
 
 > 공식 공개 자료를 바탕으로 한 관찰과 독립적인 구현 제안이다. 원작의 엔진 내부 구현, 실제 프레임 성능, 플레이 감각을 확인한 것은 아니다. 원작의 캐릭터·텍스처·로고·음악·UI 디자인을 그대로 복제하지 말고 관찰된 일반 원리만 적용한다. 이미지 파일을 저장소에 복제하지 않았다.
+
+
+## 평가 근거 (2026-12-25 리뷰)
+
+**특별 언급**
+
+- 2025 · Best Game Graphics · 특별 언급: [Digital Foundry — Best Game Graphics of 2025](https://shows.acast.com/digital-foundry-direct-weekly/episodes/69f9a665d9139f13fbe00ac9) ([S103](../sources/README.md#s103))
+
+아트 수상과 기술적 그래픽 선정은 별개의 근거이며, 이 평가가 모든 플랫폼의 품질·성능을 보증하지 않는다.

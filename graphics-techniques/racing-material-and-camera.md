@@ -39,3 +39,11 @@ Forza Horizon 6의 도시 야경/주간 차량 화면과 Mario Kart World의 밝
 차량 사진 평면, FOV나 화면 흔들림 최대치로 속도감 대신, 단순 배경 이미지와 노면 경계 불일치.
 
 > 위 게임의 내부 기술을 확인한 것이 아니라 공식 공개 시각 자료에서 읽을 수 있는 특징을 일반적인 구현 요구로 바꾼 예시다. 원본 이미지의 저작권은 각 권리자에게 있다.
+
+
+## 2026-12-25 평가 리뷰에서 추가된 사례
+
+- [Sword of the Sea](../game-references/sword-of-the-sea.md) · 특별 언급 — 청록 물결과 황금 피라미드, 밝은 수평선 위 이동 피사체. 길게 내려오는 빛과 청록색 이동 궤적, 수직 공간.
+- [Assassin's Creed Black Flag Resynced](../game-references/assassins-creed-black-flag-resynced.md) · 전문가 그래픽 선정 — 청록색 바닷물과 해안 식생, 높이에서 내려다보는 배. 수중의 푸른 색감과 산호, 인물과 깊이감.
+- [007 First Light](../game-references/007-first-light.md) · 전문가 그래픽 선정 — 밝은 역광과 두 인물의 명확한 측면 키포즈. 황색 차량과 도시 도로, 이동 방향과 속도 흐름.
+- [Star Wars: Galactic Racer](../game-references/star-wars-galactic-racer.md) · 특별 언급 — 따뜻한 역광의 사막과 바위, 부유 레이싱 기체. 밝은 링 구조물과 물 위 주행, 주황색 광량 대비.

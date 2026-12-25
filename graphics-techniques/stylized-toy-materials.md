@@ -45,3 +45,9 @@ ASTRO BOT의 작은 주인공과 놀이 공간, Mario Kart World의 과장된 �
 지나치게 단순한 큐브·구체만 사용, 전부 같은 플라스틱 재질, 배경을 포스터처럼 붙임.
 
 > 위 게임의 내부 기술을 확인한 것이 아니라 공식 공개 시각 자료에서 읽을 수 있는 특징을 일반적인 구현 요구로 바꾼 예시다. 원본 이미지의 저작권은 각 권리자에게 있다.
+
+
+## 2026-12-25 평가 리뷰에서 추가된 사례
+
+- [The Legend of Zelda: Ocarina of Time (2026 remake)](../game-references/zelda-ocarina-of-time-2026.md) · 아트 부문 수상 — 따뜻한 숲속 광원과 요정 빛, 작은 인물과 나무의 조형. 3인칭 전경 인물, 밝은 마을의 길과 지붕·상점 원경.
+- [Penny's Big Breakaway](../game-references/pennys-big-breakaway.md) · 전문가 그래픽 선정 — 분홍색 외벽과 초록 발판, 단순하고 대비 높은 기하 형태. 주황·갈색 구역의 용암과 도약 가능한 발판.

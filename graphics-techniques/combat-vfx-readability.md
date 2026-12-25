@@ -51,3 +51,14 @@ SAROS와 Hades II의 빛/효과가 많은 화면, TEKKEN 8과 MARVEL Tōkon의 �
 VFX를 무제한으로 생성하거나 판정과 무관한 타격 표시, 모든 장면 카메라 흔들림, 실제 시야 방해.
 
 > 위 게임의 내부 기술을 확인한 것이 아니라 공식 공개 시각 자료에서 읽을 수 있는 특징을 일반적인 구현 요구로 바꾼 예시다. 원본 이미지의 저작권은 각 권리자에게 있다.
+
+
+## 2026-12-25 평가 리뷰에서 추가된 사례
+
+- [Ultros](../game-references/ultros.md) · 특별 언급 — 선명한 라임색 발광 물체와 어두운 전경, 다색 유기적 장식. 강한 마젠타·녹색 발광과 검은 하단 실루엣이 교차한다.
+- [Absolum](../game-references/absolum.md) · 아트 부문 후보 — 회색 석재 배경에서 보라색 공격 궤적과 밝은 명중 효과. 대도시 입구의 원근과 밝은 바닥, 작은 캐릭터 실루엣.
+- [CONTROL Resonant](../game-references/control-resonant.md) · 아트 부문 후보 — 회색 도시에서 붉은 발광 인물과 효과가 강한 대비를 만든다. 기하학적으로 뒤틀린 도시와 황색 빛, 인물의 작은 실루엣.
+- [Phantom Blade Zero](../game-references/phantom-blade-zero.md) · 아트 부문 후보 — 비에 젖은 회청색 공간과 서로 대비되는 인물 실루엣. 불꽃의 주황색이 어두운 흙·연기와 분리되어 보인다.
+- [SHINOBI: Art of Vengeance](../game-references/shinobi-art-of-vengeance.md) · 개별 전문 리뷰 — 먹색과 옅은 종이색 배경에 황색과 붉은 포인트. 눈 덮인 푸른 흑백풍 공간에 불꽃과 강한 캐릭터 윤곽.
+- [Dragon Age: The Veilguard](../game-references/dragon-age-veilguard.md) · 전문가 그래픽 선정 — 청색 발광 바위와 어두운 숲/건축의 거대한 형태. 도시 골목의 냉·난색 조명과 전투 UI.
+- [Earthion](../game-references/earthion.md) · 전문가 그래픽 선정 — 작은 기체와 하늘·수목·지면이 픽셀 레이어로 구분된다. 밝은 구름이 반복되는 배경과 거대한 적 기체, 작은 탄환.

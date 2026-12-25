@@ -38,7 +38,19 @@ class CatalogTests(unittest.TestCase):
         self.assertTrue(hits[0]["externalMedia"])
         self.assertEqual(lookup("흑백 러버호스", category="graphics-technique", limit=1)[0]["id"], "gfx-rubber-hose-noir")
         self.assertGreaterEqual(len(lookup(category="game-reference", limit=100)), 50)
-        self.assertEqual(len(lookup(category="graphics-technique", limit=100)), 18)
+        self.assertEqual(len(lookup(category="graphics-technique", limit=100)), 22)
+
+    def test_recognition_filters(self):
+        winners = lookup(category="game-reference", recognition="award-winner", limit=200)
+        self.assertIn("game-metaphor-refantazio", {e["id"] for e in winners})
+        self.assertIn("game-neva", {e["id"] for e in winners})
+        self.assertIn("game-zelda-ocarina-of-time-2026", {e["id"] for e in winners})
+        technical = lookup(category="game-reference", recognition="technical-selection", limit=200)
+        self.assertIn("game-gta-vi", {e["id"] for e in technical})
+        self.assertTrue(all(any(x["outcome"] == "technical-selection" for x in e["recognition"]) for e in technical))
+        general = lookup(category="game-reference", recognition="none", limit=200)
+        self.assertTrue(all(not e["recognition"] for e in general))
+        self.assertEqual(len(lookup(category="game-reference", recognition="any", limit=200)) + len(general), len(lookup(category="game-reference", limit=200)))
 
     def test_explicit_id_and_missing(self):
         self.assertEqual(lookup(entry_id="guide-agent-verification")[0]["id"], "guide-agent-verification")

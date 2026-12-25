@@ -25,13 +25,15 @@ python tools/search.py --id art-anime-cel-shaded
 
 [게임 브리프](templates/game-brief.md) · [그래픽 브리프](templates/visual-brief.md) · [기존 게임 수정 요청](templates/change-request.md) · [코딩 에이전트 스킬](SKILL.md)
 
-## 최신 콘솔·PC 게임의 그래픽 표현 (2024~2026)
+## 최신 콘솔·PC 게임의 그래픽 표현 (2024~2026 + 2023 기준작)
 
-실제 공식 공개 이미지로 게임 53개를 비교하고, 구현에 활용할 표현 기법 18개를 정리했다. 각 카드에는 화면 관찰, 구현 요청 예시, 검수 조건과 공식 이미지 출처가 있다. 생성 콘셉트 아틀라스와 별개이며, 원본 게임 이미지 파일은 복제하지 않는다.
+실제 공식 공개 이미지로 게임 91개를 비교하고, 구현에 활용할 표현 기법 22개를 정리했다. 각 카드에는 화면 관찰, 구현 요청 예시, 검수 조건과 공식 이미지 출처가 있다. 생성 콘셉트 아틀라스와 별개이며, 원본 게임 이미지 파일은 복제하지 않는다.
 
-- [게임별 실제 사례 53개](game-references/README.md) · [2026 갤러리](game-references/gallery-2026.md) · [2025 갤러리](game-references/gallery-2025.md) · [2024 갤러리](game-references/gallery-2024.md)
-- [그래픽 표현 기법 18개](graphics-techniques/README.md) · 실사 인물, 자연 환경, 애니메이션풍 3D, 카툰, 픽셀 2.5D, 스포츠, 레이싱, 공포, 시뮬레이션, 그래픽 UI 등
+- [게임별 실제 사례 91개](game-references/README.md) · [2026 갤러리](game-references/gallery-2026.md) · [2025 갤러리](game-references/gallery-2025.md) · [2024 갤러리](game-references/gallery-2024.md)
+- [그래픽 표현 기법 22개](graphics-techniques/README.md) · 실사 인물, 자연 환경, 애니메이션풍 3D, 카툰, 픽셀 2.5D, 스포츠, 레이싱, 공포, 시뮬레이션, 그래픽 UI 등
 - AI 검색 예시: `python tools/search.py "Forza Horizon 6" --category game-reference`, `python tools/search.py "cinematic character" --category graphics-technique`.
+
+**평가 리뷰 (2026-12-25):** [누락 및 평가 근거 보고서](reviews/graphics-coverage-2026-12-25.md). 59개 게임의 시상·전문가 선정/리뷰 근거를 연결했다. 나머지는 일반 표현 참고작. `python tools/search.py "lighting" --category game-reference --recognition technical-selection` 또는 `--recognition any`로 검색한다. [2023 기준작](game-references/gallery-2023.md).
 
 ## 그래픽 스타일 비교 (12종)
 
@@ -103,17 +105,17 @@ python tools/search.py --id art-anime-cel-shaded
 ```
 AGENTS.md                  에이전트 진입점
 SKILL.md                   필요한 자료를 선택하는 방식
-catalog/index.json         119개 카드의 안정적인 ID, 분류, 한국어/영어 태그, 경로
+catalog/index.json         161개 카드의 안정적인 ID, 분류, 한국어/영어 태그, 경로
 catalog/schema.json        색인 형식
 guides/                    요청 작성, 그래픽, 플레이, 조작, UI, QA
 art-styles/                아틀라스 연결 12종
-game-references/           53개 최신 게임 사례 및 공식 이미지 갤러리
-graphics-techniques/       18개 그래픽 표현 기법
+game-references/           91개 최신 게임 사례 및 공식 이미지 갤러리
+graphics-techniques/       22개 그래픽 표현 기법
 genres/                    장르별 게임 설계와 성공·실패 검증
 templates/                 복사해 채울 문서
 examples/                  완성된 프롬프트 예시
 assets/visual-atlas/       원본 생성 시각 자료 및 출처
-sources/                   85개 공개 출처와 요약/태그
+sources/                   144개 공개 출처와 요약/태그
 tools/                     로컬 검색 및 색인 검사
 tests/                     검색/색인 회귀 시험
 ```

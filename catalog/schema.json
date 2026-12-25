@@ -141,6 +141,54 @@
                 }
               }
             }
+          },
+          "recognition": {
+            "type": "array",
+            "items": {
+              "type": "object",
+              "required": [
+                "source",
+                "year",
+                "category",
+                "outcome"
+              ],
+              "properties": {
+                "source": {
+                  "type": "string"
+                },
+                "year": {
+                  "type": "integer"
+                },
+                "category": {
+                  "type": "string"
+                },
+                "outcome": {
+                  "enum": [
+                    "award-winner",
+                    "award-finalist",
+                    "technical-award",
+                    "technical-finalist",
+                    "animation-award",
+                    "technical-selection",
+                    "honorable-mention",
+                    "critic-pick"
+                  ]
+                }
+              }
+            }
+          },
+          "reference_priority": {
+            "enum": [
+              "award-winner",
+              "award-finalist",
+              "technical-award",
+              "technical-finalist",
+              "animation-award",
+              "technical-selection",
+              "honorable-mention",
+              "critic-pick",
+              "illustrative"
+            ]
           }
         }
       }

@@ -10,3 +10,6 @@ When contributing, add cards to the index, validate definitions, references and 
 ## Modern graphics references
 
 For a request about contemporary console/PC visuals, search `--category game-reference` by game or genre and `--category graphics-technique` by visual feature. Read [game references](game-references/README.md) and [graphics techniques](graphics-techniques/README.md). Inspect the linked publisher images if accessible; `externalMedia` is an external visual reference, not a local asset or proof of live gameplay. Translate observations into concrete original composition, geometry, materials, lighting, camera, animation and acceptance checks. Distinguish pre-release, promotional, photo-mode or otherwise unverified images from live runtime captures; do not infer exact shaders or engine internals. Never use the original media as game assets.
+
+
+For visually acclaimed games use the [coverage review](reviews/graphics-coverage-2026-12-25.md) and the `--recognition` filter in tools/search.py. Use `any` for evidence-linked cards; specific outcomes include `award-winner`, `award-finalist` and `technical-selection`. Inspect every recognition entry and source, not merely its priority label. An art award does not prove technical performance; general examples remain valid when suited to the requested genre.

@@ -45,3 +45,16 @@ Resident Evil Requiem과 Hellblade II의 가까운 인물 프레임은 얼굴·�
 정면 사진을 텍스처로 붙여 입체 얼굴인 척, 샤프닝/블룸으로 피부 디테일 대신, 컷신 캡처를 실제 플레이로 주장.
 
 > 위 게임의 내부 기술을 확인한 것이 아니라 공식 공개 시각 자료에서 읽을 수 있는 특징을 일반적인 구현 요구로 바꾼 예시다. 원본 이미지의 저작권은 각 권리자에게 있다.
+
+
+## 2026-12-25 평가 리뷰에서 추가된 사례
+
+- [Harold Halibut](../game-references/harold-halibut.md) · 아트 부문 후보 — 조그만 인물과 실내 모형, 녹색 창과 따뜻한 실용광. 인형 얼굴과 옷의 물리적인 표면, 얕은 배경 심도.
+- [Final Fantasy VII Rebirth](../game-references/final-fantasy-vii-rebirth.md) · 특별 언급 — 밝은 야외 풍경 속 각기 다른 파티 실루엣. 청록색 공간과 보라색 공격 효과가 겹치는 3D 액션 장면.
+- [Silent Hill 2 (2024 remake)](../game-references/silent-hill-2.md) · 전문가 그래픽 선정 — 습한 도로의 반사와 자동차, 먼 거리의 짙은 회색 안개. 어두운 복도에서 국소 광원이 공간의 끝을 강조한다.
+- [Stellar Blade](../game-references/stellar-blade.md) · 개별 전문 리뷰 — 차가운 원형 구조 조명과 인물 의상·머리카락의 질감 대비. 먼지 낀 넓은 도시 폐허와 중앙의 기계적 대형 구조물.
+- [Grand Theft Auto VI](../game-references/gta-vi.md) · 아트 부문 후보 — 밝은 구름과 청록 바다, 해안선 위 비행기의 크기 대비. 도심 도로, 차량과 점포, 강한 낮 빛과 그림자의 대비.
+- [Alan Wake 2](../game-references/alan-wake-2.md) · 아트 부문 수상 — 따뜻한 역광이 나무 사이를 비추고 원경이 안개로 분리된다. 자주색 광원 아래 어두운 인물 실루엣과 국소광.
+- [Dragon's Dogma 2](../game-references/dragons-dogma-2.md) · 전문가 그래픽 선정 — 울창한 숲 위로 보이는 산맥과 성의 원경. 인물 얼굴과 천 소재, 손의 작은 발광 광원.
+- [Mafia: The Old Country](../game-references/mafia-old-country.md) · 전문가 그래픽 선정 — 역광이 들어오는 석재 아치형 공간과 걷는 인물들. 낮 광원의 오래된 석벽과 거리, 시대 소품.
+- [007 First Light](../game-references/007-first-light.md) · 전문가 그래픽 선정 — 밝은 역광과 두 인물의 명확한 측면 키포즈. 황색 차량과 도시 도로, 이동 방향과 속도 흐름.

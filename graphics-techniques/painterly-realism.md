@@ -39,3 +39,17 @@ Clair Obscur의 자연/도시와 비현실적 환경 요소, Hades II의 색과 
 랜덤 컬러 LUT, 모든 텍스처에 과도한 붓질, 만능 블룸이나 화면 전체 콘셉트 그림 투영.
 
 > 위 게임의 내부 기술을 확인한 것이 아니라 공식 공개 시각 자료에서 읽을 수 있는 특징을 일반적인 구현 요구로 바꾼 예시다. 원본 이미지의 저작권은 각 권리자에게 있다.
+
+
+## 2026-12-25 평가 리뷰에서 추가된 사례
+
+- [Neva](../game-references/neva.md) · 아트 부문 수상 — 연두색 넓은 여백과 흰색 꽃, 작은 인물의 실루엣. 청록색 동굴, 어두운 전경과 밝은 원경의 깊이 대비.
+- [Elden Ring: Shadow of the Erdtree (DLC)](../game-references/shadow-of-the-erdtree.md) · 아트 부문 후보 — 거대한 발광 나무와 성곽이 먼 풍경의 중심을 차지한다. 숲과 부드러운 햇빛 속 작은 기마 인물, 길과 자연물 계층.
+- [Keeper](../game-references/keeper.md) · 아트 부문 후보 — 노을 역광과 등대 실루엣, 넓은 여백 속 자연물. 마젠타·보라색 풍경과 수면, 원경의 큰 유기적 형태.
+- [Sword of the Sea](../game-references/sword-of-the-sea.md) · 특별 언급 — 청록 물결과 황금 피라미드, 밝은 수평선 위 이동 피사체. 길게 내려오는 빛과 청록색 이동 궤적, 수직 공간.
+- [Phantom Blade Zero](../game-references/phantom-blade-zero.md) · 아트 부문 후보 — 비에 젖은 회청색 공간과 서로 대비되는 인물 실루엣. 불꽃의 주황색이 어두운 흙·연기와 분리되어 보인다.
+- [SHINOBI: Art of Vengeance](../game-references/shinobi-art-of-vengeance.md) · 개별 전문 리뷰 — 먹색과 옅은 종이색 배경에 황색과 붉은 포인트. 눈 덮인 푸른 흑백풍 공간에 불꽃과 강한 캐릭터 윤곽.
+- [The Legend of Zelda: Ocarina of Time (2026 remake)](../game-references/zelda-ocarina-of-time-2026.md) · 아트 부문 수상 — 따뜻한 숲속 광원과 요정 빛, 작은 인물과 나무의 조형. 3인칭 전경 인물, 밝은 마을의 길과 지붕·상점 원경.
+- [Dragon Age: The Veilguard](../game-references/dragon-age-veilguard.md) · 전문가 그래픽 선정 — 청색 발광 바위와 어두운 숲/건축의 거대한 형태. 도시 골목의 냉·난색 조명과 전투 UI.
+- [Silent Hill f](../game-references/silent-hill-f.md) · 전문가 그래픽 선정 — 짙은 회색 일본 마을 거리와 전선, 축소된 시야. 중앙의 작은 인물을 둘러싼 붉은 꽃의 강렬한 패턴.
+- [Assassin's Creed Shadows](../game-references/assassins-creed-shadows.md) · 전문가 그래픽 선정 — 노을과 산맥, 여러 겹으로 이어진 원경. 눈 덮인 성곽과 인물, 밝은 지면에서 명확한 실루엣.

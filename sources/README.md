@@ -418,3 +418,180 @@
 
 <a id="s85"></a>
 - **S85 · inZOI** — [공식 게임 페이지](https://store.steampowered.com/app/2456740/inZOI/) · [공개 이미지 출처](https://store.steampowered.com/app/2456740/). 현실적 인체·의상·도시/실내 조명, 모형 비례와 실제 생활 행동, 편집 UI와 게임 내 공간의 연결.
+
+<a id="s86"></a>
+- **S86 · The Game Awards 2023 — Best Art Direction** — [출처](https://thegameawards.com/rewind/year-2023). 이 자료의 명시적인 수상·후보·선정 또는 언급 결과를 확인. 실제 런타임 측정값을 뜻하지 않는다.
+
+<a id="s87"></a>
+- **S87 · The Game Awards 2024 — Best Art Direction** — [출처](https://thegameawards.com/rewind/year-2024). 이 자료의 명시적인 수상·후보·선정 또는 언급 결과를 확인. 실제 런타임 측정값을 뜻하지 않는다.
+
+<a id="s88"></a>
+- **S88 · The Game Awards 2024 nominees (공식 발표 인용)** — [출처](https://www.gematsu.com/2024/11/the-game-awards-2024-nominees-announced). 이 자료의 명시적인 수상·후보·선정 또는 언급 결과를 확인. 실제 런타임 측정값을 뜻하지 않는다.
+
+<a id="s89"></a>
+- **S89 · The Game Awards 2025 — Best Art Direction** — [출처](https://origin-stage.thegameawards.com/news/the-game-awards-2025-breaks-record-171-million-livestreams). 이 자료의 명시적인 수상·후보·선정 또는 언급 결과를 확인. 실제 런타임 측정값을 뜻하지 않는다.
+
+<a id="s90"></a>
+- **S90 · The Game Awards 2026 — Best Art Direction** — [출처](https://thegameawards.com/winners/best-art-direction). 이 자료의 명시적인 수상·후보·선정 또는 언급 결과를 확인. 실제 런타임 측정값을 뜻하지 않는다.
+
+<a id="s91"></a>
+- **S91 · BAFTA Games 2024 — Artistic Achievement** — [출처](https://www.bafta.org/awards/games/artistic-achievement/). 이 자료의 명시적인 수상·후보·선정 또는 언급 결과를 확인. 실제 런타임 측정값을 뜻하지 않는다.
+
+<a id="s92"></a>
+- **S92 · BAFTA Games 2025 — Artistic Achievement** — [출처](https://www.bafta.org/awards/games/?award-year=2025). 이 자료의 명시적인 수상·후보·선정 또는 언급 결과를 확인. 실제 런타임 측정값을 뜻하지 않는다.
+
+<a id="s93"></a>
+- **S93 · BAFTA Games 2026 — Artistic Achievement** — [출처](https://www.bafta.org/awards/games/?award-year=2026). 이 자료의 명시적인 수상·후보·선정 또는 언급 결과를 확인. 실제 런타임 측정값을 뜻하지 않는다.
+
+<a id="s94"></a>
+- **S94 · BAFTA Games 2025 — Technical Achievement** — [출처](https://www.bafta.org/awards/games/?award-year=2025). 이 자료의 명시적인 수상·후보·선정 또는 언급 결과를 확인. 실제 런타임 측정값을 뜻하지 않는다.
+
+<a id="s95"></a>
+- **S95 · BAFTA Games 2026 — Technical Achievement** — [출처](https://www.bafta.org/media-centre/press-releases/winners-2026-games-awards/). 이 자료의 명시적인 수상·후보·선정 또는 언급 결과를 확인. 실제 런타임 측정값을 뜻하지 않는다.
+
+<a id="s96"></a>
+- **S96 · BAFTA Games 2026 — Animation** — [출처](https://www.bafta.org/media-centre/press-releases/winners-2026-games-awards/). 이 자료의 명시적인 수상·후보·선정 또는 언급 결과를 확인. 실제 런타임 측정값을 뜻하지 않는다.
+
+<a id="s97"></a>
+- **S97 · D.I.C.E. Awards 2024 — Art Direction** — [출처](https://www.interactive.org/awards/2024_27th_annual_dice_awards_93E8dk2_.asp?tab=cat). 이 자료의 명시적인 수상·후보·선정 또는 언급 결과를 확인. 실제 런타임 측정값을 뜻하지 않는다.
+
+<a id="s98"></a>
+- **S98 · D.I.C.E. Awards 2025 — Art Direction** — [출처](https://www.interactive.org/awards/2025_28th_annual_dice_awards.asp). 이 자료의 명시적인 수상·후보·선정 또는 언급 결과를 확인. 실제 런타임 측정값을 뜻하지 않는다.
+
+<a id="s99"></a>
+- **S99 · D.I.C.E. Awards 2026 — Art Direction** — [출처](https://www.interactive.org/awards/2026_dice_awards_winners.asp). 이 자료의 명시적인 수상·후보·선정 또는 언급 결과를 확인. 실제 런타임 측정값을 뜻하지 않는다.
+
+<a id="s100"></a>
+- **S100 · Game Developers Choice Awards 2025 — Best Visual Art** — [출처](https://gamechoiceawards.com/archive-gdca-2025/). 이 자료의 명시적인 수상·후보·선정 또는 언급 결과를 확인. 실제 런타임 측정값을 뜻하지 않는다.
+
+<a id="s101"></a>
+- **S101 · Game Developers Choice Awards 2026 — Best Visual Art** — [출처](https://gamechoiceawards.com/recipients/). 이 자료의 명시적인 수상·후보·선정 또는 언급 결과를 확인. 실제 런타임 측정값을 뜻하지 않는다.
+
+<a id="s102"></a>
+- **S102 · Digital Foundry — Best Game Graphics of 2024** — [출처](https://shows.acast.com/digital-foundry-direct-weekly/episodes/69f9a66e68235ca3bc40af9f). 이 자료의 명시적인 수상·후보·선정 또는 언급 결과를 확인. 실제 런타임 측정값을 뜻하지 않는다.
+
+<a id="s103"></a>
+- **S103 · Digital Foundry — Best Game Graphics of 2025** — [출처](https://shows.acast.com/digital-foundry-direct-weekly/episodes/69f9a665d9139f13fbe00ac9). 이 자료의 명시적인 수상·후보·선정 또는 언급 결과를 확인. 실제 런타임 측정값을 뜻하지 않는다.
+
+<a id="s104"></a>
+- **S104 · Digital Foundry — Best Game Graphics of 2026** — [출처](https://shows.acast.com/digital-foundry-direct-weekly/episodes/df-direct-special-digital-foundrys-best-game-graphics-of-202). 이 자료의 명시적인 수상·후보·선정 또는 언급 결과를 확인. 실제 런타임 측정값을 뜻하지 않는다.
+
+<a id="s105"></a>
+- **S105 · Digital Foundry — Stellar Blade PS5 Tech Review** — [출처](https://www.youtube.com/watch?v=qhCXilVBVv0). 이 자료의 명시적인 수상·후보·선정 또는 언급 결과를 확인. 실제 런타임 측정값을 뜻하지 않는다.
+
+<a id="s106"></a>
+- **S106 · Nintendo Life — SHINOBI: Art of Vengeance review** — [출처](https://www.nintendolife.com/reviews/switch-eshop/shinobi-art-of-vengeance). 이 자료의 명시적인 수상·후보·선정 또는 언급 결과를 확인. 실제 런타임 측정값을 뜻하지 않는다.
+
+<a id="s107"></a>
+- **S107 · Metaphor: ReFantazio — official game/media** — [출처](https://store.steampowered.com/app/2679460/). 종이 지도처럼 보이는 따뜻한 지형 위에 타이포그래피와 비대칭 탐색 표식. 대화창과 인물 초상, 화면 가장자리의 회화적 콜라주가 통합된다.
+
+<a id="s108"></a>
+- **S108 · Neva — official game/media** — [출처](https://store.steampowered.com/app/2420660/). 연두색 넓은 여백과 흰색 꽃, 작은 인물의 실루엣. 청록색 동굴, 어두운 전경과 밝은 원경의 깊이 대비.
+
+<a id="s109"></a>
+- **S109 · Animal Well — official game/media** — [출처](https://store.steampowered.com/app/813230/). 어두운 픽셀 공간에 발광 눈과 밝은 생물의 형태가 떠오른다. 보라색 타일·수직 구조·소형 발광 오브젝트가 공간을 조직한다.
+
+<a id="s110"></a>
+- **S110 · Elden Ring: Shadow of the Erdtree (DLC) — official game/media** — [출처](https://store.steampowered.com/app/2778580/). 거대한 발광 나무와 성곽이 먼 풍경의 중심을 차지한다. 숲과 부드러운 햇빛 속 작은 기마 인물, 길과 자연물 계층.
+
+<a id="s111"></a>
+- **S111 · Tiny Glade — official game/media** — [출처](https://store.steampowered.com/app/2198150/). 따뜻한 조명 아래 동화풍 석재·목재 집과 장식, 미니어처 구도. 차가운 밤과 창문의 점 조명; 여러 구조물이 하나의 마을로 읽힌다.
+
+<a id="s112"></a>
+- **S112 · Ultros — official game/media** — [출처](https://store.steampowered.com/app/2386310/). 선명한 라임색 발광 물체와 어두운 전경, 다색 유기적 장식. 강한 마젠타·녹색 발광과 검은 하단 실루엣이 교차한다.
+
+<a id="s113"></a>
+- **S113 · Harold Halibut — official game/media** — [출처](https://store.steampowered.com/app/924750/). 조그만 인물과 실내 모형, 녹색 창과 따뜻한 실용광. 인형 얼굴과 옷의 물리적인 표면, 얕은 배경 심도.
+
+<a id="s114"></a>
+- **S114 · Still Wakes the Deep — official game/media** — [출처](https://store.steampowered.com/app/1622910/). 녹색 계열 자연스러운 실내, 책상·문·난간 등 현실적인 배치. 파란 조명과 밝은 문이 어둠 속에서 공간의 깊이를 만든다.
+
+<a id="s115"></a>
+- **S115 · Final Fantasy VII Rebirth — official game/media** — [출처](https://store.steampowered.com/app/2909400/). 밝은 야외 풍경 속 각기 다른 파티 실루엣. 청록색 공간과 보라색 공격 효과가 겹치는 3D 액션 장면.
+
+<a id="s116"></a>
+- **S116 · Silent Hill 2 (2024 remake) — official game/media** — [출처](https://store.steampowered.com/app/2124490/). 습한 도로의 반사와 자동차, 먼 거리의 짙은 회색 안개. 어두운 복도에서 국소 광원이 공간의 끝을 강조한다.
+
+<a id="s117"></a>
+- **S117 · Dispatch — official game/media** — [출처](https://store.steampowered.com/app/2592160/). 다양한 실루엣의 애니풍 인물과 하단 대화 선택지. 청록색 지도·작전 구역·인물 카드가 한 화면에 모인다.
+
+<a id="s118"></a>
+- **S118 · Absolum — official game/media** — [출처](https://store.steampowered.com/app/1904480/). 회색 석재 배경에서 보라색 공격 궤적과 밝은 명중 효과. 대도시 입구의 원근과 밝은 바닥, 작은 캐릭터 실루엣.
+
+<a id="s119"></a>
+- **S119 · Keeper — official game/media** — [출처](https://store.steampowered.com/app/3043580/). 노을 역광과 등대 실루엣, 넓은 여백 속 자연물. 마젠타·보라색 풍경과 수면, 원경의 큰 유기적 형태.
+
+<a id="s120"></a>
+- **S120 · Sword of the Sea — official game/media** — [출처](https://store.steampowered.com/app/2453160/). 청록 물결과 황금 피라미드, 밝은 수평선 위 이동 피사체. 길게 내려오는 빛과 청록색 이동 궤적, 수직 공간.
+
+<a id="s121"></a>
+- **S121 · The Midnight Walk — official game/media** — [출처](https://store.steampowered.com/app/2863640/). 푸른 밤 하늘과 비틀린 건물, 따뜻한 작은 불빛. 붉은 지붕과 푸른 어둠 속 작은 인물·모닥불 대비.
+
+<a id="s122"></a>
+- **S122 · CONTROL Resonant — official game/media** — [출처](https://store.steampowered.com/app/3669870/). 회색 도시에서 붉은 발광 인물과 효과가 강한 대비를 만든다. 기하학적으로 뒤틀린 도시와 황색 빛, 인물의 작은 실루엣.
+
+<a id="s123"></a>
+- **S123 · Phantom Blade Zero — official game/media** — [출처](https://store.steampowered.com/app/4115450/). 비에 젖은 회청색 공간과 서로 대비되는 인물 실루엣. 불꽃의 주황색이 어두운 흙·연기와 분리되어 보인다.
+
+<a id="s124"></a>
+- **S124 · SHINOBI: Art of Vengeance — official game/media** — [출처](https://store.steampowered.com/app/2361770/). 먹색과 옅은 종이색 배경에 황색과 붉은 포인트. 눈 덮인 푸른 흑백풍 공간에 불꽃과 강한 캐릭터 윤곽.
+
+<a id="s125"></a>
+- **S125 · Stellar Blade — official game/media** — [출처](https://store.steampowered.com/app/3489700/). 차가운 원형 구조 조명과 인물 의상·머리카락의 질감 대비. 먼지 낀 넓은 도시 폐허와 중앙의 기계적 대형 구조물.
+
+<a id="s126"></a>
+- **S126 · The Legend of Zelda: Ocarina of Time (2026 remake) — official game/media** — [출처](https://www.nintendo.com/en-gb/Games/Nintendo-Switch-2-games/The-Legend-of-Zelda-Ocarina-of-Time-3115664.html). 따뜻한 숲속 광원과 요정 빛, 작은 인물과 나무의 조형. 3인칭 전경 인물, 밝은 마을의 길과 지붕·상점 원경.
+
+<a id="s127"></a>
+- **S127 · Grand Theft Auto VI — official game/media** — [출처](https://www.rockstargames.com/VI/launch-gallery). 밝은 구름과 청록 바다, 해안선 위 비행기의 크기 대비. 도심 도로, 차량과 점포, 강한 낮 빛과 그림자의 대비.
+
+<a id="s128"></a>
+- **S128 · Alan Wake 2 — official game/media** — [출처](https://www.playstation.com/en-us/games/alan-wake-2/). 따뜻한 역광이 나무 사이를 비추고 원경이 안개로 분리된다. 자주색 광원 아래 어두운 인물 실루엣과 국소광.
+
+<a id="s129"></a>
+- **S129 · Dragon's Dogma 2 — official game/media** — [출처](https://store.steampowered.com/app/2054970/). 울창한 숲 위로 보이는 산맥과 성의 원경. 인물 얼굴과 천 소재, 손의 작은 발광 광원.
+
+<a id="s130"></a>
+- **S130 · Riven (2024 remake) — official game/media** — [출처](https://store.steampowered.com/app/1712350/). 호박색 창과 반복 금속 프레임의 복도. 푸른 하늘과 암벽, 계단과 목재·석재의 질감 대비.
+
+<a id="s131"></a>
+- **S131 · Dragon Age: The Veilguard — official game/media** — [출처](https://store.steampowered.com/app/1845910/). 청색 발광 바위와 어두운 숲/건축의 거대한 형태. 도시 골목의 냉·난색 조명과 전투 UI.
+
+<a id="s132"></a>
+- **S132 · Penny's Big Breakaway — official game/media** — [출처](https://store.steampowered.com/app/1955230/). 분홍색 외벽과 초록 발판, 단순하고 대비 높은 기하 형태. 주황·갈색 구역의 용암과 도약 가능한 발판.
+
+<a id="s133"></a>
+- **S133 · Star Wars Outlaws — official game/media** — [출처](https://store.steampowered.com/app/2842040/). 금속·주황 조명·사람들이 모인 생활 공간. 햇빛 아래 황갈색 지형과 원경 산맥, 작은 이동 피사체.
+
+<a id="s134"></a>
+- **S134 · ROUTINE — official game/media** — [출처](https://store.steampowered.com/app/606160/). 실물 기기처럼 보이는 버튼·금속·디스플레이. 녹색 계열 방과 화면 안의 기기, 물리적 제어 장치.
+
+<a id="s135"></a>
+- **S135 · Earthion — official game/media** — [출처](https://store.steampowered.com/app/3597580/). 작은 기체와 하늘·수목·지면이 픽셀 레이어로 구분된다. 밝은 구름이 반복되는 배경과 거대한 적 기체, 작은 탄환.
+
+<a id="s136"></a>
+- **S136 · Silent Hill f — official game/media** — [출처](https://store.steampowered.com/app/2947440/). 짙은 회색 일본 마을 거리와 전선, 축소된 시야. 중앙의 작은 인물을 둘러싼 붉은 꽃의 강렬한 패턴.
+
+<a id="s137"></a>
+- **S137 · Mafia: The Old Country — official game/media** — [출처](https://store.steampowered.com/app/1941540/). 역광이 들어오는 석재 아치형 공간과 걷는 인물들. 낮 광원의 오래된 석벽과 거리, 시대 소품.
+
+<a id="s138"></a>
+- **S138 · Dying Light: The Beast — official game/media** — [출처](https://store.steampowered.com/app/3008130/). 밝은 원경 산악 지역과 건물 지붕, 1인칭 시점의 공간감. 석재·목재 벽 사이 좁은 도시 골목의 낮 빛.
+
+<a id="s139"></a>
+- **S139 · Assassin's Creed Shadows — official game/media** — [출처](https://store.steampowered.com/app/3159330/). 노을과 산맥, 여러 겹으로 이어진 원경. 눈 덮인 성곽과 인물, 밝은 지면에서 명확한 실루엣.
+
+<a id="s140"></a>
+- **S140 · Assassin's Creed Black Flag Resynced — official game/media** — [출처](https://store.steampowered.com/app/3751950/). 청록색 바닷물과 해안 식생, 높이에서 내려다보는 배. 수중의 푸른 색감과 산호, 인물과 깊이감.
+
+<a id="s141"></a>
+- **S141 · 007 First Light — official game/media** — [출처](https://store.steampowered.com/app/3768760/). 밝은 역광과 두 인물의 명확한 측면 키포즈. 황색 차량과 도시 도로, 이동 방향과 속도 흐름.
+
+<a id="s142"></a>
+- **S142 · Halo: Campaign Evolved — official game/media** — [출처](https://store.steampowered.com/app/2806050/). 어두운 거대한 SF 건축과 밝은 구름, 큰 스케일 대비. 따뜻한 석양 아래 황갈색 지형·차량·보라색 발광 효과.
+
+<a id="s143"></a>
+- **S143 · Star Wars: Galactic Racer — official game/media** — [출처](https://store.steampowered.com/app/4078430/). 따뜻한 역광의 사막과 바위, 부유 레이싱 기체. 밝은 링 구조물과 물 위 주행, 주황색 광량 대비.
+
+<a id="s144"></a>
+- **S144 · Ace Combat 8: Wings of Theve — official game/media** — [출처](https://store.steampowered.com/app/2288340/). 고도 높은 하늘의 강한 태양광과 조종사·캐노피 실루엣. 활주로, 여러 기체의 외형과 원거리 HUD 표식.

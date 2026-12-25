@@ -39,3 +39,15 @@ REANIMAL의 작고 밝은 중심 공간과 주변 암부, RE Requiem의 인물 �
 화면을 무조건 검게, 전 화면 노이즈/블룸/플레어, 컷신의 어둠을 플레이에 그대로 적용.
 
 > 위 게임의 내부 기술을 확인한 것이 아니라 공식 공개 시각 자료에서 읽을 수 있는 특징을 일반적인 구현 요구로 바꾼 예시다. 원본 이미지의 저작권은 각 권리자에게 있다.
+
+
+## 2026-12-25 평가 리뷰에서 추가된 사례
+
+- [Animal Well](../game-references/animal-well.md) · 아트 부문 후보 — 어두운 픽셀 공간에 발광 눈과 밝은 생물의 형태가 떠오른다. 보라색 타일·수직 구조·소형 발광 오브젝트가 공간을 조직한다.
+- [Still Wakes the Deep](../game-references/still-wakes-the-deep.md) · 아트 부문 후보 — 녹색 계열 자연스러운 실내, 책상·문·난간 등 현실적인 배치. 파란 조명과 밝은 문이 어둠 속에서 공간의 깊이를 만든다.
+- [Silent Hill 2 (2024 remake)](../game-references/silent-hill-2.md) · 전문가 그래픽 선정 — 습한 도로의 반사와 자동차, 먼 거리의 짙은 회색 안개. 어두운 복도에서 국소 광원이 공간의 끝을 강조한다.
+- [The Midnight Walk](../game-references/the-midnight-walk.md) · 특별 언급 — 푸른 밤 하늘과 비틀린 건물, 따뜻한 작은 불빛. 붉은 지붕과 푸른 어둠 속 작은 인물·모닥불 대비.
+- [Alan Wake 2](../game-references/alan-wake-2.md) · 아트 부문 수상 — 따뜻한 역광이 나무 사이를 비추고 원경이 안개로 분리된다. 자주색 광원 아래 어두운 인물 실루엣과 국소광.
+- [ROUTINE](../game-references/routine.md) · 전문가 그래픽 선정 — 실물 기기처럼 보이는 버튼·금속·디스플레이. 녹색 계열 방과 화면 안의 기기, 물리적 제어 장치.
+- [Silent Hill f](../game-references/silent-hill-f.md) · 전문가 그래픽 선정 — 짙은 회색 일본 마을 거리와 전선, 축소된 시야. 중앙의 작은 인물을 둘러싼 붉은 꽃의 강렬한 패턴.
+- [Dying Light: The Beast](../game-references/dying-light-beast.md) · 전문가 그래픽 선정 — 밝은 원경 산악 지역과 건물 지붕, 1인칭 시점의 공간감. 석재·목재 벽 사이 좁은 도시 골목의 낮 빛.

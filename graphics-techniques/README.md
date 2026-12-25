@@ -1,8 +1,8 @@
-# 그래픽 표현 기법 18종
+# 그래픽 표현 기법 22종
 
-특정 게임을 모사하지 않고, 화면에서 읽히는 요소를 재현·검수할 수 있는 요구로 바꾸는 카드. 공식 게임 사례와 원본 이미지 링크를 함께 제공한다.
+특정 게임을 모사하지 않고, 관찰 가능한 요소를 독립적인 구현·검수 요구로 바꾸는 카드다. 평가 근거는 각 게임 카드에서 확인한다.
 
-| 표현 기법 | 의미 |
+| 기법 | 설명 |
 |---|---|
 | [시네마틱 인물 실사 / Cinematic Character Realism](cinematic-character-realism.md) | 인물의 실제 조형·표정·피부와 옷 재질, 공간 조명이 하나의 사실적 인상을 만든다. |
 | [광대한 자연 풍경 실사 / Natural Landscape Realism](natural-landscape-realism.md) | 원경을 향하는 지형 스케일, 대기 원근, 식생·바위·물의 밀도가 세계 규모를 전달한다. |
@@ -22,3 +22,7 @@
 | [블록형·변형가능 지형 / Interactive Terrain & Blocks](interactive-terrain-blocks.md) | 지형 모양 변화가 플레이 규칙·충돌·이동 경로와 일치하도록 보이는 세계를 만든다. |
 | [그래픽 UI 중심의 세계 표현 / Graphic Interface-led](graphic-interface-as-world.md) | 그래픽 UI가 게임 세계이자 실제 규칙을 전달하는 표현이 되는 경우. 카드를 단순 웹앱 위젯처럼 만들지 않는다. |
 | [분할 화면·혼합 장르 연출 / Split-screen Composition](split-screen-visual-hierarchy.md) | 한 화면의 멋짐보다 여러 플레이어/카메라가 필요한 정보를 동시에 보여 주는 설계. |
+| [레이어 손그림 2D / Layered Illustrative 2D](layered-illustrative-2d.md) | 그림의 회화적 밀도와 조작 인지 사이 균형을 잡는다. |
+| [시간대·날씨·대기 표현 / Lighting, Weather & Time](lighting-weather-time.md) | 동일 장소의 광원·재질·대기 변화를 일관된 세계 규칙으로 구현한다. |
+| [리메이크 시각 정체성 / Remake Visual Identity](remake-visual-identity.md) | 그래픽 기술을 갱신해도 원래 게임의 형태 언어와 탐색 정보를 유지한다. |
+| [촉각적 소품·공간 내 UI / Tactile Diegetic Materials](tactile-diegetic-materials.md) | 표면 질감과 물리적인 장치가 화면의 현실감을 만들어낸다. |
