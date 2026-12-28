@@ -4,3 +4,5 @@ This repository contains independently written summaries, original prompt exampl
 
 
 The modern graphics cards include external inline thumbnails from official storefronts/publishers. No third-party screenshot binary is stored in this repository; direct links and source pages are identified in each card. Preview availability may change. Do not treat linked media as reusable assets.
+
+The Visual Boost Lab uses original runtime captures generated from its own procedural geometry and Three.js. The FSR/DLSS vendor images and shader-skills previews are externally linked, not redistributed. The bilinear render-scale capture is not FSR/DLSS. Refer to upstream licenses before reusing any external project code or assets.

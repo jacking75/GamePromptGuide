@@ -32,6 +32,12 @@ probeBlend, updateFrequency, roughnessCutoff, SSR maxSteps, planarResolution, ra
 
 모든 재질에 ray tracing 켜기, SSR을 완전한 물리적 반사라 홍보.
 
+## 실전 A/B 요청 및 캡처
+
+[실전 그래픽 개선 프롬프트](visual-boost-prompts.md)에서 짧은 요청, 구체화 및 합격 조건을 확인한다. 같은 장면의 교육용 실제 렌더링 비교:
+
+- [planar OFF/ON 비교](../examples/visual-boost-lab/captures/planar.png)
+
 ## 참고 게임·표현 카드
 
 - [레이싱 재질·속도·카메라 / Racing Visual Language](../graphics-techniques/racing-material-and-camera.md)

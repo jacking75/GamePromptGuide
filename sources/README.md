@@ -673,3 +673,50 @@
 
 <a id="s170"></a>
 - **S170 · Unity 6 · Reduce shader variants in URP** — [공식 문서](https://docs.unity.com/en-us/engine/6000.0/manual/materials-and-shaders/built-in/shaders-in-universalrp/shader-stripping). Variant stripping and render pipeline feature settings.
+
+## 2026-12-28 · 실전 시각 효과, 업스케일링 및 GLSL 스킬
+
+<a id="s171"></a>
+- **S171 · Epic Games · Volumetric Fog** — [공식 자료](https://dev.epicgames.com/documentation/unreal-engine/volumetric-fog-in-unreal-engine). Participating media, light scattering, volumetric shadows and scalability.
+
+<a id="s172"></a>
+- **S172 · Three.js · Reflector** — [공식 자료](https://threejs.org/docs/pages/Reflector.html). Mirror-camera planar reflection and texture resolution.
+
+<a id="s173"></a>
+- **S173 · Three.js · FogExp2** — [공식 자료](https://threejs.org/docs/pages/FogExp2.html). Depth-dependent exponential squared fog.
+
+<a id="s174"></a>
+- **S174 · Three.js · BokehPass** — [공식 자료](https://threejs.org/docs/pages/BokehPass.html). Depth-of-field focus, aperture and maxblur.
+
+<a id="s175"></a>
+- **S175 · Three.js · UnrealBloomPass** — [공식 자료](https://threejs.org/docs/pages/UnrealBloomPass.html). Threshold and multiscale bloom blur.
+
+<a id="s176"></a>
+- **S176 · AMD GPUOpen · FSR SDK** — [공식 자료](https://gpuopen.com/amd-fsr-sdk/). Version-specific upscaling, analytical fallback, ML and Frame Generation support.
+
+<a id="s177"></a>
+- **S177 · AMD GPUOpen · FSR 2.2 game comparisons** — [공식 자료](https://gpuopen.com/news/meet-fsr2-2/). Official Need for Speed Unbound off/quality game comparison screenshots.
+
+<a id="s178"></a>
+- **S178 · AMD GPUOpen · FSR temporal upscaler** — [공식 자료](https://gpuopen.com/manuals/fidelityfx_sdk/techniques/super-resolution-upscaler/). Temporal feedback, motion vectors, reactive masks and integration.
+
+<a id="s179"></a>
+- **S179 · NVIDIA · DLSS versus spatial scaling (2021)** — [공식 자료](https://www.nvidia.com/en-us/geforce/news/nvidia-image-scaler-dlss-rtx-november-2021-updates/). Official Necromunda comparison with historical versions and settings.
+
+<a id="s180"></a>
+- **S180 · NVIDIA Developer · DLSS 4 integration with Streamline** — [공식 자료](https://developer.nvidia.com/blog/how-to-integrate-nvidia-dlss-4-into-your-game-with-nvidia-streamline). Super Resolution, Frame Generation, Ray Reconstruction integration and feature-specific support.
+
+<a id="s181"></a>
+- **S181 · NVIDIA Developer · Streamline SDK** — [공식 자료](https://developer.nvidia.com/rtx/streamline/get-started). Official SDK and temporal integration requirements including feature support and evaluation.
+
+<a id="s182"></a>
+- **S182 · gokayfem · Shader Skills** — [공식 자료](https://github.com/gokayfem/shader-skills/tree/6b5b79a60355a65126fede68501b22306bfc43be). External agent skill, procedural GLSL building blocks, bundler, checker, previews and docs.
+
+<a id="s183"></a>
+- **S183 · AMD GPUOpen · FSR Upscaling** — [공식 자료](https://gpuopen.com/amd-fsr-upscaling/). Upscaler support, current ML and analytical fallback distinctions.
+
+<a id="s184"></a>
+- **S184 · AMD GPUOpen · FSR Frame Generation** — [공식 자료](https://gpuopen.com/amd-fsr-framegeneration/). Frame interpolation, base FPS and feature-specific availability.
+
+<a id="s185"></a>
+- **S185 · AMD GPUOpen · FSR 2** — [공식 자료](https://gpuopen.com/fidelityfx-superresolution-2/). DEATHLOOP comparisons and temporal reconstruction for FSR 2.

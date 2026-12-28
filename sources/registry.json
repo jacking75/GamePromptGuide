@@ -2930,5 +2930,233 @@
       "official docs"
     ],
     "reviewed": "2026-12-25"
+  },
+  {
+    "id": "S171",
+    "title": "Epic Games · Volumetric Fog",
+    "url": "https://dev.epicgames.com/documentation/unreal-engine/volumetric-fog-in-unreal-engine",
+    "type": "official-rendering-documentation",
+    "lesson": "Participating media, light scattering, volumetric shadows and scalability.",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더"
+    ],
+    "reviewed": "2026-12-28"
+  },
+  {
+    "id": "S172",
+    "title": "Three.js · Reflector",
+    "url": "https://threejs.org/docs/pages/Reflector.html",
+    "type": "official-rendering-documentation",
+    "lesson": "Mirror-camera planar reflection and texture resolution.",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더"
+    ],
+    "reviewed": "2026-12-28"
+  },
+  {
+    "id": "S173",
+    "title": "Three.js · FogExp2",
+    "url": "https://threejs.org/docs/pages/FogExp2.html",
+    "type": "official-rendering-documentation",
+    "lesson": "Depth-dependent exponential squared fog.",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더"
+    ],
+    "reviewed": "2026-12-28"
+  },
+  {
+    "id": "S174",
+    "title": "Three.js · BokehPass",
+    "url": "https://threejs.org/docs/pages/BokehPass.html",
+    "type": "official-rendering-documentation",
+    "lesson": "Depth-of-field focus, aperture and maxblur.",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더"
+    ],
+    "reviewed": "2026-12-28"
+  },
+  {
+    "id": "S175",
+    "title": "Three.js · UnrealBloomPass",
+    "url": "https://threejs.org/docs/pages/UnrealBloomPass.html",
+    "type": "official-rendering-documentation",
+    "lesson": "Threshold and multiscale bloom blur.",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더"
+    ],
+    "reviewed": "2026-12-28"
+  },
+  {
+    "id": "S176",
+    "title": "AMD GPUOpen · FSR SDK",
+    "url": "https://gpuopen.com/amd-fsr-sdk/",
+    "type": "official-rendering-documentation",
+    "lesson": "Version-specific upscaling, analytical fallback, ML and Frame Generation support.",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더",
+      "FSR",
+      "DLSS"
+    ],
+    "reviewed": "2026-12-28"
+  },
+  {
+    "id": "S177",
+    "title": "AMD GPUOpen · FSR 2.2 game comparisons",
+    "url": "https://gpuopen.com/news/meet-fsr2-2/",
+    "type": "official-rendering-documentation",
+    "lesson": "Official Need for Speed Unbound off/quality game comparison screenshots.",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더",
+      "FSR",
+      "DLSS"
+    ],
+    "reviewed": "2026-12-28"
+  },
+  {
+    "id": "S178",
+    "title": "AMD GPUOpen · FSR temporal upscaler",
+    "url": "https://gpuopen.com/manuals/fidelityfx_sdk/techniques/super-resolution-upscaler/",
+    "type": "official-rendering-documentation",
+    "lesson": "Temporal feedback, motion vectors, reactive masks and integration.",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더",
+      "FSR",
+      "DLSS"
+    ],
+    "reviewed": "2026-12-28"
+  },
+  {
+    "id": "S179",
+    "title": "NVIDIA · DLSS versus spatial scaling (2021)",
+    "url": "https://www.nvidia.com/en-us/geforce/news/nvidia-image-scaler-dlss-rtx-november-2021-updates/",
+    "type": "official-rendering-documentation",
+    "lesson": "Official Necromunda comparison with historical versions and settings.",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더",
+      "FSR",
+      "DLSS"
+    ],
+    "reviewed": "2026-12-28"
+  },
+  {
+    "id": "S180",
+    "title": "NVIDIA Developer · DLSS 4 integration with Streamline",
+    "url": "https://developer.nvidia.com/blog/how-to-integrate-nvidia-dlss-4-into-your-game-with-nvidia-streamline",
+    "type": "official-rendering-documentation",
+    "lesson": "Super Resolution, Frame Generation, Ray Reconstruction integration and feature-specific support.",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더",
+      "FSR",
+      "DLSS"
+    ],
+    "reviewed": "2026-12-28"
+  },
+  {
+    "id": "S181",
+    "title": "NVIDIA Developer · Streamline SDK",
+    "url": "https://developer.nvidia.com/rtx/streamline/get-started",
+    "type": "official-rendering-documentation",
+    "lesson": "Official SDK and temporal integration requirements including feature support and evaluation.",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더",
+      "FSR",
+      "DLSS"
+    ],
+    "reviewed": "2026-12-28"
+  },
+  {
+    "id": "S182",
+    "title": "gokayfem · Shader Skills",
+    "url": "https://github.com/gokayfem/shader-skills/tree/6b5b79a60355a65126fede68501b22306bfc43be",
+    "type": "open-source-project",
+    "lesson": "External agent skill, procedural GLSL building blocks, bundler, checker, previews and docs.",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더"
+    ],
+    "reviewed": "2026-12-28"
+  },
+  {
+    "id": "S183",
+    "title": "AMD GPUOpen · FSR Upscaling",
+    "url": "https://gpuopen.com/amd-fsr-upscaling/",
+    "type": "official-rendering-documentation",
+    "lesson": "Upscaler support, current ML and analytical fallback distinctions.",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더",
+      "FSR",
+      "DLSS"
+    ],
+    "reviewed": "2026-12-28"
+  },
+  {
+    "id": "S184",
+    "title": "AMD GPUOpen · FSR Frame Generation",
+    "url": "https://gpuopen.com/amd-fsr-framegeneration/",
+    "type": "official-rendering-documentation",
+    "lesson": "Frame interpolation, base FPS and feature-specific availability.",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더",
+      "FSR",
+      "DLSS"
+    ],
+    "reviewed": "2026-12-28"
+  },
+  {
+    "id": "S185",
+    "title": "AMD GPUOpen · FSR 2",
+    "url": "https://gpuopen.com/fidelityfx-superresolution-2/",
+    "type": "official-rendering-documentation",
+    "lesson": "DEATHLOOP comparisons and temporal reconstruction for FSR 2.",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "셰이더",
+      "FSR",
+      "DLSS"
+    ],
+    "reviewed": "2026-12-28"
   }
 ]

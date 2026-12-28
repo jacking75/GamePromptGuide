@@ -1,0 +1,1 @@
+{"name":"gamepromptguide-visual-boost-lab","version":"1.0.0","private":true,"type":"module","scripts":{"serve":"node serve.mjs","capture":"node capture.mjs"},"dependencies":{"three":"0.188.0"},"devDependencies":{"playwright-core":"1.66.1"}}

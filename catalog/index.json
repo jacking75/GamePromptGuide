@@ -8513,13 +8513,22 @@
         "shader",
         "셰이더",
         "쉐이더",
-        "그래픽"
+        "그래픽",
+        "물리 기반 렌더링",
+        "physically based rendering",
+        "러프니스",
+        "메탈릭"
       ],
       "path": "shaders/pbr.md",
       "visuals": [
         {
           "path": "examples/shader-lab/shader-atlas.png",
           "panel": "S01",
+          "type": "runtime-capture"
+        },
+        {
+          "path": "examples/visual-boost-lab/captures/pbr.png",
+          "panel": "A/B",
           "type": "runtime-capture"
         }
       ],
@@ -8540,14 +8549,24 @@
         "guide-shader-engines",
         "guide-shader-qa",
         "guide-shader-recipes",
-        "template-shader-brief"
+        "template-shader-brief",
+        "guide-visual-boost-prompts",
+        "example-visual-boost-lab"
       ],
       "shaderFamily": "material",
       "useCase": "실사풍 금속·돌·나무·플라스틱·의복, 대부분의 3D 게임",
       "parameters": "baseColor, metallic 0/1 중심, roughness 0.1~0.9, normalStrength, environmentIntensity",
       "costAndFallback": "낮음~중간: 표준 Lit을 유지, 채널 팩과 텍스처 공유; 저사양은 normal/환경 반사를 줄인다.",
       "requestExample": "자동차·벽·나무에 같은 PBR 조명 환경을 쓰되 금속/비금속을 마스크로 분리하고 거칠기를 0~1로 조절할 수 있게 하라. 그림자를 색 텍스처에 굽지 말고 명암을 조명으로 만들며, 임의로 새 커스텀 BRDF를 만들지 마라.",
-      "verification": "무광·금속·플라스틱 구를 동일한 광원과 카메라에서 3종 비교. 회전 시 반사 변화, sRGB/linear, 과도한 광택·검은 금속 확인."
+      "verification": "무광·금속·플라스틱 구를 동일한 광원과 카메라에서 3종 비교. 회전 시 반사 변화, sRGB/linear, 과도한 광택·검은 금속 확인.",
+      "quickPrompts": [
+        {
+          "effect": "pbr",
+          "prompt": "사실적인 러프니스, 메탈릭, 노멀 맵이 적용된 PBR 머티리얼을 사용해. 표면에 미세한 결함을 추가해서 머티리얼이 빛에 자연스럽게 반응하게 해 줘.",
+          "visual": "examples/visual-boost-lab/captures/pbr.png",
+          "guide": "shaders/visual-boost-prompts.md"
+        }
+      ]
     },
     {
       "id": "shader-normal-height",
@@ -8572,13 +8591,22 @@
         "shader",
         "셰이더",
         "쉐이더",
-        "그래픽"
+        "그래픽",
+        "normal map",
+        "노멀 맵",
+        "micro surface",
+        "미세 표면"
       ],
       "path": "shaders/normal-height.md",
       "visuals": [
         {
           "path": "examples/shader-lab/shader-atlas.png",
           "panel": "S02",
+          "type": "runtime-capture"
+        },
+        {
+          "path": "examples/visual-boost-lab/captures/normal.png",
+          "panel": "A/B",
           "type": "runtime-capture"
         }
       ],
@@ -8599,14 +8627,24 @@
         "guide-shader-engines",
         "guide-shader-qa",
         "guide-shader-recipes",
-        "template-shader-brief"
+        "template-shader-brief",
+        "guide-visual-boost-prompts",
+        "example-visual-boost-lab"
       ],
       "shaderFamily": "material",
       "useCase": "돌 벽·벽돌·금속 흠집·도로의 미세 요철, 탑뷰·근접 시점",
       "parameters": "normalScale, heightScale(미터 또는 UV 명시), min/max POM steps, distanceFade",
       "costAndFallback": "중간~높음: POM 반복·가려짐 비용, 낮은 LOD normal-only.",
       "requestExample": "벽돌은 먼저 normal map으로 표면 방향을 표현하고 근접에서 깊이가 필요한 영역만 POM을 적용하라. 스케일을 미터와 UV 기준으로 명시하고 먼 거리에는 normal-only로 전환하라.",
-      "verification": "비스듬한 각도·정면·근거리/원거리에서 깊이와 UV 떨림 확인. 실루엣이 변해야 하는 물체에서는 실제 메시와 비교."
+      "verification": "비스듬한 각도·정면·근거리/원거리에서 깊이와 UV 떨림 확인. 실루엣이 변해야 하는 물체에서는 실제 메시와 비교.",
+      "quickPrompts": [
+        {
+          "effect": "normal",
+          "prompt": "미세한 요철을 노멀 맵과 거칠기 변화로 표현하고 큰 실루엣은 실제 geometry로 만들어 줘.",
+          "visual": "examples/visual-boost-lab/captures/normal.png",
+          "guide": "shaders/visual-boost-prompts.md"
+        }
+      ]
     },
     {
       "id": "shader-clearcoat-carpaint",
@@ -8630,13 +8668,21 @@
         "shader",
         "셰이더",
         "쉐이더",
-        "그래픽"
+        "그래픽",
+        "clear coat",
+        "클리어 코트",
+        "차량 도장"
       ],
       "path": "shaders/clearcoat-carpaint.md",
       "visuals": [
         {
           "path": "examples/shader-lab/shader-atlas.png",
           "panel": "S03",
+          "type": "runtime-capture"
+        },
+        {
+          "path": "examples/visual-boost-lab/captures/clearcoat.png",
+          "panel": "A/B",
           "type": "runtime-capture"
         }
       ],
@@ -8656,14 +8702,24 @@
         "guide-shader-engines",
         "guide-shader-qa",
         "guide-shader-recipes",
-        "template-shader-brief"
+        "template-shader-brief",
+        "guide-visual-boost-prompts",
+        "example-visual-boost-lab"
       ],
       "shaderFamily": "material",
       "useCase": "자동차, 헬멧, 고광택 페인트, 래커 목재",
       "parameters": "coatWeight 0~1, coatRoughness 0.05~0.35 예시, baseRoughness, flakeStrength",
       "costAndFallback": "중간: 모바일/저사양은 standard PBR+환경맵으로 대체; 실시간 평면 반사는 우선 피함.",
       "requestExample": "자동차 외장은 기본 도장과 투명 코팅을 분리하라. 차체 곡면 반사는 환경맵에서 계산하고 흠집 마스크는 코팅 거칠기에만 제한적으로 적용하라. 도로·창·타이어와 동일 환경에서 검증하라.",
-      "verification": "같은 차를 회전·정지·주행, 흐린 날/맑은 날에 평가; 과도한 미러 반사, 반사가 고정되는지 확인."
+      "verification": "같은 차를 회전·정지·주행, 흐린 날/맑은 날에 평가; 과도한 미러 반사, 반사가 고정되는지 확인.",
+      "quickPrompts": [
+        {
+          "effect": "clearcoat",
+          "prompt": "차체 기본 도장 위 얇은 투명 광택층을 더하고 코팅 강도와 거칠기를 별도 제어해 줘.",
+          "visual": "examples/visual-boost-lab/captures/clearcoat.png",
+          "guide": "shaders/visual-boost-prompts.md"
+        }
+      ]
     },
     {
       "id": "shader-anisotropy-hair",
@@ -8799,13 +8855,22 @@
         "shader",
         "셰이더",
         "쉐이더",
-        "그래픽"
+        "그래픽",
+        "rim lighting",
+        "backlight",
+        "림 라이트",
+        "역광"
       ],
       "path": "shaders/toon.md",
       "visuals": [
         {
           "path": "examples/shader-lab/shader-atlas.png",
           "panel": "S06",
+          "type": "runtime-capture"
+        },
+        {
+          "path": "examples/visual-boost-lab/captures/rim.png",
+          "panel": "A/B",
           "type": "runtime-capture"
         }
       ],
@@ -8826,14 +8891,24 @@
         "guide-shader-engines",
         "guide-shader-qa",
         "guide-shader-recipes",
-        "template-shader-brief"
+        "template-shader-brief",
+        "guide-visual-boost-prompts",
+        "example-visual-boost-lab"
       ],
       "shaderFamily": "material",
       "useCase": "일본 애니메이션풍 3D, 캐릭터, 카툰, 명암 단계 제어",
       "parameters": "bands 2~4, rampTexture, threshold, softness, shadowTint, rimAmount",
       "costAndFallback": "낮음~중간: ramp lookup, 한정된 추가 광원, 외곽선은 별도 비용.",
       "requestExample": "애니풍 캐릭터에 명부/중간/암부 3단계 색을 지정하고 그림자색은 짙은 보라색 계열로 유지하라. 얼굴은 별도 그림자 마스크, 눈·머리 하이라이트는 형태를 유지하며 배경은 부드럽게. 캐릭터용 외곽선을 선택적으로 추가하라.",
-      "verification": "캐릭터를 회전하고 광원을 옮겼을 때 경계 안정성, 얼굴 검은 덩어리·계단 깜빡임, 배경 대비 확인."
+      "verification": "캐릭터를 회전하고 광원을 옮겼을 때 경계 안정성, 얼굴 검은 덩어리·계단 깜빡임, 배경 대비 확인.",
+      "quickPrompts": [
+        {
+          "effect": "rim",
+          "prompt": "어두운 배경의 캐릭터 뒤쪽에 부드러운 림 라이트를 추가해 실루엣을 분리해 줘.",
+          "visual": "examples/visual-boost-lab/captures/rim.png",
+          "guide": "shaders/visual-boost-prompts.md"
+        }
+      ]
     },
     {
       "id": "shader-outline",
@@ -9080,13 +9155,20 @@
         "shader",
         "셰이더",
         "쉐이더",
-        "그래픽"
+        "그래픽",
+        "블룸",
+        "selective bloom"
       ],
       "path": "shaders/unlit-emissive.md",
       "visuals": [
         {
           "path": "examples/shader-lab/shader-atlas.png",
           "panel": "S10",
+          "type": "runtime-capture"
+        },
+        {
+          "path": "examples/visual-boost-lab/captures/bloom.png",
+          "panel": "A/B",
           "type": "runtime-capture"
         }
       ],
@@ -9095,7 +9177,8 @@
         "S159",
         "S154",
         "S164",
-        "S168"
+        "S168",
+        "S175"
       ],
       "related": [
         "gfx-graphic-industrial-sci-fi",
@@ -9105,14 +9188,24 @@
         "guide-shader-engines",
         "guide-shader-qa",
         "guide-shader-recipes",
-        "template-shader-brief"
+        "template-shader-brief",
+        "guide-visual-boost-prompts",
+        "example-visual-boost-lab"
       ],
       "shaderFamily": "material / postprocess",
       "useCase": "네온 사인, 마법 룬, UI 아이콘, 에너지 효과",
       "parameters": "emissionColor, intensity, bloomThreshold, radius, mask",
       "costAndFallback": "낮음~중간: emissive 단순, bloom은 다운샘플·반경 제한; low는 선명한 emissive만.",
       "requestExample": "SF 패널은 지정 마스크만 HDR emission을 출력하고 bloom은 임계값·강도·반경 조절 가능하게 하라. LED 주변 벽에는 필요하면 작은 보조 광원, UI 텍스트와 밝은 하늘은 bloom 제외.",
-      "verification": "발광 on/off, 암실·햇빛·HUD에서 눈부심/클리핑/주변 조명 차이 확인."
+      "verification": "발광 on/off, 암실·햇빛·HUD에서 눈부심/클리핑/주변 조명 차이 확인.",
+      "quickPrompts": [
+        {
+          "effect": "bloom",
+          "prompt": "발광부 주변으로 부드러운 후광이 퍼지게 하되 화면 전체 UI가 번지지 않도록 해 줘.",
+          "visual": "examples/visual-boost-lab/captures/bloom.png",
+          "guide": "shaders/visual-boost-prompts.md"
+        }
+      ]
     },
     {
       "id": "shader-glass",
@@ -9253,13 +9346,21 @@
         "shader",
         "셰이더",
         "쉐이더",
-        "그래픽"
+        "그래픽",
+        "젖은 표면",
+        "puddles",
+        "웅덩이"
       ],
       "path": "shaders/wetness.md",
       "visuals": [
         {
           "path": "examples/shader-lab/shader-atlas.png",
           "panel": "S13",
+          "type": "runtime-capture"
+        },
+        {
+          "path": "examples/visual-boost-lab/captures/wetness.png",
+          "panel": "A/B",
           "type": "runtime-capture"
         }
       ],
@@ -9280,14 +9381,24 @@
         "guide-shader-engines",
         "guide-shader-qa",
         "guide-shader-recipes",
-        "template-shader-brief"
+        "template-shader-brief",
+        "guide-visual-boost-prompts",
+        "example-visual-boost-lab"
       ],
       "shaderFamily": "material / renderer",
       "useCase": "비 오는 도로, 젖은 옷, 습한 벽·돌, 웅덩이",
       "parameters": "wetness 0~1, dry/wetRoughness, puddleMask, rippleSpeed, drainTime",
       "costAndFallback": "중간: SSR 지원시만, low에서는 roughness/normal+probe.",
       "requestExample": "비 오는 레이싱 도로는 아스팔트 재질에 따른 wetness를 시간으로 변화시키고 고인 물은 지형 저점/마스크로 제한하라. 마른 부분과 젖은 부분 비교, 미러 반사를 모든 벽에 적용 금지.",
-      "verification": "맑음→비→건조 상태 같은 카메라 비교. 미끄럼 물리는 별도 확인, 지나친 반사·물기 경계 검수."
+      "verification": "맑음→비→건조 상태 같은 카메라 비교. 미끄럼 물리는 별도 확인, 지나친 반사·물기 경계 검수.",
+      "quickPrompts": [
+        {
+          "effect": "wetness",
+          "prompt": "젖은 도로와 마른 표면을 구분하고 오목한 곳에 물이 고여 반사되도록 해 줘.",
+          "visual": "examples/visual-boost-lab/captures/wetness.png",
+          "guide": "shaders/visual-boost-prompts.md"
+        }
+      ]
     },
     {
       "id": "shader-terrain-blending",
@@ -9736,13 +9847,31 @@
         "shader",
         "셰이더",
         "쉐이더",
-        "그래픽"
+        "그래픽",
+        "볼류메트릭 라이팅",
+        "god rays",
+        "light shafts",
+        "volumetric lighting",
+        "대기 원근법",
+        "aerial perspective",
+        "atmospheric perspective",
+        "distance fog"
       ],
       "path": "shaders/fog-volumetric.md",
       "visuals": [
         {
           "path": "examples/shader-lab/shader-atlas.png",
           "panel": "S16",
+          "type": "runtime-capture"
+        },
+        {
+          "path": "examples/visual-boost-lab/captures/volumetric.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        },
+        {
+          "path": "examples/visual-boost-lab/captures/aerial.png",
+          "panel": "A/B",
           "type": "runtime-capture"
         }
       ],
@@ -9751,7 +9880,9 @@
         "S159",
         "S154",
         "S164",
-        "S168"
+        "S168",
+        "S171",
+        "S173"
       ],
       "related": [
         "gfx-controlled-darkness",
@@ -9761,14 +9892,30 @@
         "guide-shader-engines",
         "guide-shader-qa",
         "guide-shader-recipes",
-        "template-shader-brief"
+        "template-shader-brief",
+        "guide-visual-boost-prompts",
+        "example-visual-boost-lab"
       ],
       "shaderFamily": "renderer / postprocess",
       "useCase": "숲, 공포, SF 실내, 산악 원경, 빛줄기",
       "parameters": "fogColor, density, start/end(m), heightFalloff, anisotropy g, volumeResolution",
       "costAndFallback": "낮음~높음: distance fog 저비용, volumetric 해상도/steps/광원 수 제한. low height fog만.",
       "requestExample": "호러 마을은 거리/높이 안개를 우선하고 가시거리를 명시하며, 실내에서 특정 광원만 국소 볼륨을 사용하라. 이동 경로와 물체는 일정 거리에서 읽히게 하고 볼륨 off fallback 허용.",
-      "verification": "가까운 캐릭터와 먼 도로, 실내→실외, 역광·카메라 이동, 투명 오브젝트와의 일치 검사."
+      "verification": "가까운 캐릭터와 먼 도로, 실내→실외, 역광·카메라 이동, 투명 오브젝트와의 일치 검사.",
+      "quickPrompts": [
+        {
+          "effect": "volumetric",
+          "prompt": "볼류메트릭 라이팅을 추가해서 햇빛이 나무 수관 사이로 뚫고 들어오며 눈에 보이는 광선을 만들고, 그 광선이 안개 속으로 서서히 사라지게 해 줘.",
+          "visual": "examples/visual-boost-lab/captures/volumetric.png",
+          "guide": "shaders/visual-boost-prompts.md"
+        },
+        {
+          "effect": "aerial",
+          "prompt": "멀리 있는 건물들의 대비와 채도를 점차 낮춰. 은은한 푸른 안개를 추가해서 도시의 깊이감과 규모감을 더 크게 느껴지게 해 줘.",
+          "visual": "examples/visual-boost-lab/captures/aerial.png",
+          "guide": "shaders/visual-boost-prompts.md"
+        }
+      ]
     },
     {
       "id": "shader-sky",
@@ -9847,10 +9994,20 @@
         "shader",
         "셰이더",
         "쉐이더",
-        "그래픽"
+        "그래픽",
+        "contact shadows",
+        "cast shadows",
+        "접촉 그림자",
+        "AO"
       ],
       "path": "shaders/shadows-ao.md",
-      "visuals": [],
+      "visuals": [
+        {
+          "path": "examples/visual-boost-lab/captures/contact.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        }
+      ],
       "sources": [
         "S152",
         "S159",
@@ -9866,14 +10023,24 @@
         "guide-shader-engines",
         "guide-shader-qa",
         "guide-shader-recipes",
-        "template-shader-brief"
+        "template-shader-brief",
+        "guide-visual-boost-prompts",
+        "example-visual-boost-lab"
       ],
       "shaderFamily": "renderer / material",
       "useCase": "물체가 공중에 떠 보임, 실내 접촉, 모델의 공간감",
       "parameters": "shadowBias/normalBias, resolution, cascade splits, AO radius, intensity, temporalWeight",
       "costAndFallback": "중간~높음: cascade 수·해상도/광원 수 제한, low blob/베이크 AO+단일 shadow.",
       "requestExample": "캐릭터 발·차 바퀴·벽 모서리의 접촉을 가독성 있게 만들되 AO 반경/강도를 제한하라. 주광원 그림자는 cascades와 bias를 조정하고 근거리 contact shadow 사용. 그림자가 발밑에서 분리되지 않도록 비교.",
-      "verification": "바닥에서 물체 들어올림→접촉음영 사라짐, 낮은 태양 각도, 카메라 이동에서 Peter-panning/acne/halo 확인."
+      "verification": "바닥에서 물체 들어올림→접촉음영 사라짐, 낮은 태양 각도, 카메라 이동에서 Peter-panning/acne/halo 확인.",
+      "quickPrompts": [
+        {
+          "effect": "contact",
+          "prompt": "오브젝트가 바닥에 떠 보이지 않도록 접촉부 그림자와 광원 방향에 맞춘 부드러운 그림자, 약한 AO를 추가해 줘.",
+          "visual": "examples/visual-boost-lab/captures/contact.png",
+          "guide": "shaders/visual-boost-prompts.md"
+        }
+      ]
     },
     {
       "id": "shader-reflection",
@@ -9897,10 +10064,19 @@
         "shader",
         "셰이더",
         "쉐이더",
-        "그래픽"
+        "그래픽",
+        "평면 반사",
+        "planar reflection",
+        "수면 반사"
       ],
       "path": "shaders/reflection.md",
-      "visuals": [],
+      "visuals": [
+        {
+          "path": "examples/visual-boost-lab/captures/planar.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        }
+      ],
       "sources": [
         "S145",
         "S146",
@@ -9908,7 +10084,8 @@
         "S147",
         "S153",
         "S162",
-        "S149"
+        "S149",
+        "S172"
       ],
       "related": [
         "gfx-racing-material-and-camera",
@@ -9918,14 +10095,24 @@
         "guide-shader-engines",
         "guide-shader-qa",
         "guide-shader-recipes",
-        "template-shader-brief"
+        "template-shader-brief",
+        "guide-visual-boost-prompts",
+        "example-visual-boost-lab"
       ],
       "shaderFamily": "renderer / material",
       "useCase": "유광 금속·차·물·유리·거울·실내, 실사풍",
       "parameters": "probeBlend, updateFrequency, roughnessCutoff, SSR maxSteps, planarResolution, rayBudget",
       "costAndFallback": "낮음~높음: baked probe 기본, SSR/planar/RT 선택적. 반사 렌더 빈도/해상도 제한.",
       "requestExample": "자동차/금속은 prefiltered HDRI와 위치별 probe 먼저. 웅덩이는 제한적으로 SSR+probe fallback, 실제 거울이 중요한 장면만 planar/RT. 화면 밖 반사 한계를 명확히 하고 지원 GPU를 확인하라.",
-      "verification": "카메라 회전·화면 밖 밝은 물체·여러 평면·거친 표면, artifact와 비용 비교."
+      "verification": "카메라 회전·화면 밖 밝은 물체·여러 평면·거친 표면, artifact와 비용 비교.",
+      "quickPrompts": [
+        {
+          "effect": "planar",
+          "prompt": "수면에 실시간 평면 반사를 구현해. 주변 건축물과 식생이 반사되도록 하고, 잔물결로 인해 미세하게 왜곡되게 해 줘.",
+          "visual": "examples/visual-boost-lab/captures/planar.png",
+          "guide": "shaders/visual-boost-prompts.md"
+        }
+      ]
     },
     {
       "id": "shader-color-grade",
@@ -9952,10 +10139,19 @@
         "shader",
         "셰이더",
         "쉐이더",
-        "그래픽"
+        "그래픽",
+        "color grading",
+        "컬러 그레이딩",
+        "tone mapping"
       ],
       "path": "shaders/color-grade.md",
-      "visuals": [],
+      "visuals": [
+        {
+          "path": "examples/visual-boost-lab/captures/grade.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        }
+      ],
       "sources": [
         "S152",
         "S159",
@@ -9971,14 +10167,24 @@
         "guide-shader-engines",
         "guide-shader-qa",
         "guide-shader-recipes",
-        "template-shader-brief"
+        "template-shader-brief",
+        "guide-visual-boost-prompts",
+        "example-visual-boost-lab"
       ],
       "shaderFamily": "postprocess / renderer",
       "useCase": "영화적/애니/공포 분위기, 장면별 통일된 색감",
       "parameters": "exposure EV, whiteBalance, saturation, contrast, LUT strength, toneMapper",
       "costAndFallback": "낮음~중간: 1 pass 결합, LUT texture; low fixed tone mapping.",
       "requestExample": "공포 장면은 낮은 채도와 제한된 강조색, 코지 장면은 따뜻한 중간톤을 목표로 하고 노출·색온도·LUT 강도를 공개하라. 고정 테스트 광원과 카메라로 비교하며 sRGB 변환을 중복하지 않고 UI색을 보존하라.",
-      "verification": "그레이카드·색상 패치·밝은 발광/어두운 피부를 비교; HDR/SDR, UI 색 및 이중 gamma 검사."
+      "verification": "그레이카드·색상 패치·밝은 발광/어두운 피부를 비교; HDR/SDR, UI 색 및 이중 gamma 검사.",
+      "quickPrompts": [
+        {
+          "effect": "grade",
+          "prompt": "따뜻한 하이라이트와 차가운 그림자로 영화적 대비를 만들되 원래 캐릭터 색과 UI는 유지해 줘.",
+          "visual": "examples/visual-boost-lab/captures/grade.png",
+          "guide": "shaders/visual-boost-prompts.md"
+        }
+      ]
     },
     {
       "id": "shader-depth-of-field",
@@ -10004,16 +10210,26 @@
         "shader",
         "셰이더",
         "쉐이더",
-        "그래픽"
+        "그래픽",
+        "시네마틱 피사계 심도",
+        "bokeh",
+        "cinematic depth of field"
       ],
       "path": "shaders/depth-of-field.md",
-      "visuals": [],
+      "visuals": [
+        {
+          "path": "examples/visual-boost-lab/captures/dof.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        }
+      ],
       "sources": [
         "S152",
         "S159",
         "S154",
         "S164",
-        "S168"
+        "S168",
+        "S174"
       ],
       "related": [
         "gfx-handcrafted-diorama",
@@ -10023,14 +10239,24 @@
         "guide-shader-engines",
         "guide-shader-qa",
         "guide-shader-recipes",
-        "template-shader-brief"
+        "template-shader-brief",
+        "guide-visual-boost-prompts",
+        "example-visual-boost-lab"
       ],
       "shaderFamily": "postprocess",
       "useCase": "대화·연출·디오라마·포토 모드, 원거리 배경 분리",
       "parameters": "focusDistance(m), aperture 또는 fStop, maxCoC(px), gameplayStrength",
       "costAndFallback": "중간~높음: depth+blur pass, downsample, low off.",
       "requestExample": "컷신 인물에게 초점을 두고 배경만 자연스럽게 흐리게 하라. 플레이에서는 이동 경로와 중요 상호작용이 선명하도록 기본 off 또는 매우 약하게, 포토 모드에서 강도 조절. 카메라 거리 단위와 near/far 범위 지정.",
-      "verification": "앞/뒤 물체 겹침·초점 변경·HUD·플레이 목표 가독성, 화면 가장자리 bleeding 확인."
+      "verification": "앞/뒤 물체 겹침·초점 변경·HUD·플레이 목표 가독성, 화면 가장자리 bleeding 확인.",
+      "quickPrompts": [
+        {
+          "effect": "dof",
+          "prompt": "실제 카메라로 조리개를 크게 열었을 때처럼 캐릭터의 눈은 선명하게 유지하면서 배경은 자연스럽게 흐리게 해 줘.",
+          "visual": "examples/visual-boost-lab/captures/dof.png",
+          "guide": "shaders/visual-boost-prompts.md"
+        }
+      ]
     },
     {
       "id": "shader-motion-blur",
@@ -10107,16 +10333,36 @@
         "shader",
         "셰이더",
         "쉐이더",
-        "그래픽"
+        "그래픽",
+        "DLAA",
+        "Super Resolution",
+        "Frame Generation",
+        "업스케일링",
+        "프레임 생성",
+        "해상도 복원",
+        "AMD",
+        "NVIDIA"
       ],
       "path": "shaders/aa-upscale.md",
-      "visuals": [],
+      "visuals": [
+        {
+          "path": "examples/visual-boost-lab/captures/upscale.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        }
+      ],
       "sources": [
         "S152",
         "S159",
         "S154",
         "S164",
-        "S168"
+        "S168",
+        "S176",
+        "S178",
+        "S180",
+        "S181",
+        "S183",
+        "S184"
       ],
       "related": [
         "guide-performance-quality",
@@ -10126,14 +10372,24 @@
         "guide-shader-engines",
         "guide-shader-qa",
         "guide-shader-recipes",
-        "template-shader-brief"
+        "template-shader-brief",
+        "guide-fsr-dlss",
+        "example-visual-boost-lab"
       ],
       "shaderFamily": "renderer / postprocess",
       "useCase": "모서리 계단, temporal shimmering, 해상도 성능 타협",
       "parameters": "internalScale, outputResolution, sharpness, historyWeight, reactiveMask, qualityMode",
       "costAndFallback": "낮음~높음: 엔진 내 구현 사용, 목표 GPU/지원 SDK 확인. frame generation과 실제 렌더 fps 구별.",
       "requestExample": "1080p 내부 렌더와 1440p 출력 등 요구를 구체화하고 이동 시 깜빡임과 잔상 균형 최적화. 정지/회전/캐릭터 움직임 비교. 지원되지 않는 벤더 업스케일러는 일반 TAA/FXAA fallback; UI는 최종 해상도로 렌더.",
-      "verification": "같은 카메라/해상도에서 정지·이동·얇은 선 비교, ghosting, 새로 드러난 영역, 실제 p95/p99 측정."
+      "verification": "같은 카메라/해상도에서 정지·이동·얇은 선 비교, ghosting, 새로 드러난 영역, 실제 p95/p99 측정.",
+      "quickPrompts": [
+        {
+          "effect": "upscale",
+          "prompt": "실제 FSR 업스케일링과 DLSS Super Resolution을 지원되는 GPU/SDK에서만 적용하고, 렌더 해상도·출력 해상도·실제 렌더 FPS·표시 FPS·지연을 분리해 검수해 줘.",
+          "visual": "examples/visual-boost-lab/captures/upscale.png",
+          "guide": "shaders/upscaling-fsr-dlss.md"
+        }
+      ]
     },
     {
       "id": "shader-crt-film",
@@ -10485,7 +10741,10 @@
         "shader-toon",
         "shader-water",
         "shader-color-grade",
-        "shader-gpu-compute"
+        "shader-gpu-compute",
+        "guide-visual-boost-prompts",
+        "guide-fsr-dlss",
+        "guide-shader-skills"
       ]
     },
     {
@@ -10521,7 +10780,10 @@
         "shader-toon",
         "shader-water",
         "shader-color-grade",
-        "shader-gpu-compute"
+        "shader-gpu-compute",
+        "guide-visual-boost-prompts",
+        "guide-fsr-dlss",
+        "guide-shader-skills"
       ]
     },
     {
@@ -10556,7 +10818,10 @@
         "shader-toon",
         "shader-water",
         "shader-color-grade",
-        "shader-gpu-compute"
+        "shader-gpu-compute",
+        "guide-visual-boost-prompts",
+        "guide-fsr-dlss",
+        "guide-shader-skills"
       ]
     },
     {
@@ -10591,7 +10856,10 @@
         "shader-toon",
         "shader-water",
         "shader-color-grade",
-        "shader-gpu-compute"
+        "shader-gpu-compute",
+        "guide-visual-boost-prompts",
+        "guide-fsr-dlss",
+        "guide-shader-skills"
       ]
     },
     {
@@ -10630,7 +10898,334 @@
         "shader-toon",
         "shader-water",
         "shader-color-grade",
-        "shader-gpu-compute"
+        "shader-gpu-compute",
+        "guide-visual-boost-prompts",
+        "guide-fsr-dlss",
+        "guide-shader-skills"
+      ]
+    },
+    {
+      "id": "guide-visual-boost-prompts",
+      "title": "그래픽 개선 실전 프롬프트 12종 / Visual Boost Recipes",
+      "category": "shader-guide",
+      "summary": "볼류메트릭 라이팅, PBR, 평면 반사, 대기 원근법, DOF와 7가지 추가 기술의 복사할 프롬프트·실제 A/B 스크린샷·합격 조건.",
+      "keywords": [
+        "게임 그래픽 개선",
+        "프롬프트",
+        "프롬프트 모음",
+        "visual boost",
+        "볼류메트릭 라이팅",
+        "PBR",
+        "평면 반사",
+        "대기 원근법",
+        "피사계 심도",
+        "DOF",
+        "bloom",
+        "림 라이트",
+        "clearcoat",
+        "노멀 맵",
+        "wetness",
+        "color grading",
+        "접촉 그림자"
+      ],
+      "path": "shaders/visual-boost-prompts.md",
+      "visuals": [
+        {
+          "path": "examples/visual-boost-lab/captures/volumetric.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        },
+        {
+          "path": "examples/visual-boost-lab/captures/pbr.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        },
+        {
+          "path": "examples/visual-boost-lab/captures/planar.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        },
+        {
+          "path": "examples/visual-boost-lab/captures/aerial.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        },
+        {
+          "path": "examples/visual-boost-lab/captures/dof.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        },
+        {
+          "path": "examples/visual-boost-lab/captures/contact.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        },
+        {
+          "path": "examples/visual-boost-lab/captures/bloom.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        },
+        {
+          "path": "examples/visual-boost-lab/captures/normal.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        },
+        {
+          "path": "examples/visual-boost-lab/captures/clearcoat.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        },
+        {
+          "path": "examples/visual-boost-lab/captures/wetness.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        },
+        {
+          "path": "examples/visual-boost-lab/captures/rim.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        },
+        {
+          "path": "examples/visual-boost-lab/captures/grade.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        }
+      ],
+      "sources": [
+        "S145",
+        "S147",
+        "S171",
+        "S172",
+        "S173",
+        "S174",
+        "S175"
+      ],
+      "related": [
+        "shader-fog-volumetric",
+        "shader-pbr",
+        "shader-reflection",
+        "shader-depth-of-field",
+        "shader-shadows-ao",
+        "shader-unlit-emissive",
+        "shader-normal-height",
+        "shader-clearcoat-carpaint",
+        "shader-wetness",
+        "shader-toon",
+        "shader-color-grade",
+        "guide-fsr-dlss",
+        "guide-shader-skills",
+        "example-visual-boost-lab"
+      ]
+    },
+    {
+      "id": "guide-fsr-dlss",
+      "title": "FSR / DLSS · 슈퍼 해상도와 프레임 생성 비교",
+      "category": "shader-guide",
+      "summary": "FSR/DLSS의 업스케일링·FG 차이, 내장 해상도 원리 실제 캡처, AMD/NVIDIA 공식 게임 비교 링크, 실제 성능 및 지연 검증.",
+      "keywords": [
+        "FSR",
+        "DLSS",
+        "DLAA",
+        "AMD FSR",
+        "NVIDIA DLSS",
+        "업스케일링",
+        "프레임 생성",
+        "super resolution",
+        "frame generation",
+        "MFG",
+        "render scale",
+        "해상도 복원"
+      ],
+      "path": "shaders/upscaling-fsr-dlss.md",
+      "visuals": [
+        {
+          "path": "examples/visual-boost-lab/captures/upscale.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        }
+      ],
+      "sources": [
+        "S176",
+        "S177",
+        "S178",
+        "S179",
+        "S180",
+        "S181",
+        "S183",
+        "S184",
+        "S185"
+      ],
+      "related": [
+        "shader-aa-upscale",
+        "guide-shader-qa",
+        "guide-visual-boost-prompts",
+        "example-visual-boost-lab"
+      ],
+      "externalMedia": [
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://gpuopen.com/news/meet-fsr2-2/",
+          "thumbnail": "https://gpuopen.com/images/fullsize_FSR_2_2_NFS_1_Off.6ZMX_X0x.jpg",
+          "image": "https://gpuopen.com/images/fullsize_FSR_2_2_NFS_1_Off.6ZMX_X0x.jpg",
+          "observation": "NFS Unbound: FSR 2.2 off.",
+          "media_note": "AMD 공식 구버전 비교; 외부 링크, 자체 테스트가 아님."
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://gpuopen.com/news/meet-fsr2-2/",
+          "thumbnail": "https://gpuopen.com/images/fullsize_FSR_2_2_NFS_1_On.IvOtZzdt.jpg",
+          "image": "https://gpuopen.com/images/fullsize_FSR_2_2_NFS_1_On.IvOtZzdt.jpg",
+          "observation": "NFS Unbound: FSR 2.2 Quality.",
+          "media_note": "AMD 공식 구버전 비교; 외부 링크, 실제 게임 설정별 결과는 달라짐."
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://www.nvidia.com/en-us/geforce/news/nvidia-image-scaler-dlss-rtx-november-2021-updates/",
+          "thumbnail": "https://images.nvidia.com/aem-dam/Solutions/geforce/news/battlefield-2042-game-ready-driver/nvidia-dlss-image-scaling-november-2021-necromunda-hired-gun-scaling-techniques-compared.png",
+          "image": "https://images.nvidia.com/aem-dam/Solutions/geforce/news/battlefield-2042-game-ready-driver/nvidia-dlss-image-scaling-november-2021-necromunda-hired-gun-scaling-techniques-compared.png",
+          "observation": "Necromunda Hired Gun: native, spatial scaling and DLSS comparison.",
+          "media_note": "NVIDIA 2021년 공식 비교; 독립 벤치마크 또는 AMD와 직접 비교 아님."
+        },
+        {
+          "type": "publisher-visual-reference",
+          "source": "https://developer.nvidia.com/blog/how-to-integrate-nvidia-dlss-4-into-your-game-with-nvidia-streamline/",
+          "thumbnail": "https://developer-blogs.nvidia.com/wp-content/uploads/2025/01/dlss-4-multi-frame-generation-1024x576.png",
+          "image": "https://developer-blogs.nvidia.com/wp-content/uploads/2025/01/dlss-4-multi-frame-generation-1024x576.png",
+          "observation": "DLSS 4 기능 조합; MFG 포함.",
+          "media_note": "NVIDIA 공식 비교. 표시 FPS는 SR 단독 성능 또는 base FPS가 아님."
+        }
+      ]
+    },
+    {
+      "id": "guide-shader-skills",
+      "title": "Shader Skills · 코딩 에이전트 GLSL 레퍼런스",
+      "category": "shader-guide",
+      "summary": "외부 gokayfem/shader-skills: GLSL ES/WebGL2/Shadertoy 함수, 번들, 검사, 갤러리, 프롬프트와 검수. HLSL/엔진용 코드를 그대로 복사하지 않는다.",
+      "keywords": [
+        "shader-skills",
+        "gokayfem",
+        "shader-art-coding",
+        "GLSL",
+        "Shadertoy",
+        "WebGL2",
+        "coding agent",
+        "셰이더 스킬",
+        "코딩 에이전트",
+        "raymarch",
+        "glsl_tools",
+        "bundler"
+      ],
+      "path": "shaders/shader-skills-reference.md",
+      "visuals": [],
+      "sources": [
+        "S182"
+      ],
+      "related": [
+        "guide-visual-boost-prompts",
+        "guide-shader-engines",
+        "guide-shader-qa",
+        "example-shader-lab"
+      ]
+    },
+    {
+      "id": "example-visual-boost-lab",
+      "title": "Visual Boost Lab · 실제 3D ON/OFF 비교 13종",
+      "category": "example",
+      "summary": "고정 장면/카메라에서 실제 Three.js WebGL2로 12가지 시각 효과와 1가지 bilinear 해상도 비교를 캡처. 직접 실행 코드와 결과 제공.",
+      "keywords": [
+        "visual boost lab",
+        "A/B",
+        "on off",
+        "전후 비교",
+        "실제 스크린샷",
+        "volumetric lighting",
+        "PBR",
+        "planar reflection",
+        "DOF",
+        "atmospheric perspective",
+        "render scale",
+        "upscaling",
+        "Three.js"
+      ],
+      "path": "examples/visual-boost-lab/README.md",
+      "visuals": [
+        {
+          "path": "examples/visual-boost-lab/captures/volumetric.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        },
+        {
+          "path": "examples/visual-boost-lab/captures/pbr.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        },
+        {
+          "path": "examples/visual-boost-lab/captures/planar.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        },
+        {
+          "path": "examples/visual-boost-lab/captures/aerial.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        },
+        {
+          "path": "examples/visual-boost-lab/captures/dof.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        },
+        {
+          "path": "examples/visual-boost-lab/captures/contact.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        },
+        {
+          "path": "examples/visual-boost-lab/captures/bloom.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        },
+        {
+          "path": "examples/visual-boost-lab/captures/normal.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        },
+        {
+          "path": "examples/visual-boost-lab/captures/clearcoat.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        },
+        {
+          "path": "examples/visual-boost-lab/captures/wetness.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        },
+        {
+          "path": "examples/visual-boost-lab/captures/rim.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        },
+        {
+          "path": "examples/visual-boost-lab/captures/grade.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        },
+        {
+          "path": "examples/visual-boost-lab/captures/upscale.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        }
+      ],
+      "sources": [
+        "S147",
+        "S172",
+        "S173",
+        "S174",
+        "S175"
+      ],
+      "related": [
+        "guide-visual-boost-prompts",
+        "guide-fsr-dlss",
+        "example-shader-lab"
       ]
     }
   ]

@@ -32,6 +32,12 @@ focusDistance(m), aperture 또는 fStop, maxCoC(px), gameplayStrength.
 
 항상 배경 과도한 blur, 경계 halo, 포토 모드 화면을 일반 게임 품질 증거로 사용.
 
+## 실전 A/B 요청 및 캡처
+
+[실전 그래픽 개선 프롬프트](visual-boost-prompts.md)에서 짧은 요청, 구체화 및 합격 조건을 확인한다. 같은 장면의 교육용 실제 렌더링 비교:
+
+- [dof OFF/ON 비교](../examples/visual-boost-lab/captures/dof.png)
+
 ## 참고 게임·표현 카드
 
 - [수공예 모형·디오라마 3D / Handcrafted Diorama](../graphics-techniques/handcrafted-diorama.md)

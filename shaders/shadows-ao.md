@@ -32,6 +32,12 @@ shadowBias/normalBias, resolution, cascade splits, AO radius, intensity, tempora
 
 검은 타원만 붙이고 실제 조명인 척, SSAO로 모든 그림자 대체.
 
+## 실전 A/B 요청 및 캡처
+
+[실전 그래픽 개선 프롬프트](visual-boost-prompts.md)에서 짧은 요청, 구체화 및 합격 조건을 확인한다. 같은 장면의 교육용 실제 렌더링 비교:
+
+- [contact OFF/ON 비교](../examples/visual-boost-lab/captures/contact.png)
+
 ## 참고 게임·표현 카드
 
 - [시네마틱 인물 실사 / Cinematic Character Realism](../graphics-techniques/cinematic-character-realism.md)

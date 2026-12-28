@@ -32,6 +32,10 @@ internalScale, outputResolution, sharpness, historyWeight, reactiveMask, quality
 
 선명도 필터만 적용, 내부 해상도 감춤, 업스케일/프레임 생성 성능 수치 과장.
 
+## FSR / DLSS 실전 비교
+
+[FSR/DLSS 간단 설명·비교 화면·공식 자료](upscaling-fsr-dlss.md). [직접 실행한 해상도 비교](../examples/visual-boost-lab/captures/upscale.png)는 단순 bilinear 실습이며 실제 FSR/DLSS가 아니다.
+
 ## 참고 게임·표현 카드
 
 - [성능·품질 목표·프로파일링](../guides/performance-quality.md)

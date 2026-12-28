@@ -36,6 +36,12 @@ wetness 0~1, dry/wetRoughness, puddleMask, rippleSpeed, drainTime.
 
 [Shader Study Lab의 S13 패널](../examples/shader-lab/README.md) · [실제 GLSL 캡처](../examples/shader-lab/shader-atlas.png). 직접 실행한 수학적 표면의 교육용 근사 예제다. 실제 특정 엔진 구현/게임의 기술을 증명하지 않는다.
 
+## 실전 A/B 요청 및 캡처
+
+[실전 그래픽 개선 프롬프트](visual-boost-prompts.md)에서 짧은 요청, 구체화 및 합격 조건을 확인한다. 같은 장면의 교육용 실제 렌더링 비교:
+
+- [wetness OFF/ON 비교](../examples/visual-boost-lab/captures/wetness.png)
+
 ## 참고 게임·표현 카드
 
 - [시간대·날씨·대기 표현 / Lighting, Weather & Time](../graphics-techniques/lighting-weather-time.md)

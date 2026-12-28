@@ -1,0 +1,101 @@
+{
+  "browser": "159.0.8154.113",
+  "three": "0.188.0",
+  "mode": "ANGLE SwiftShader software WebGL2, static screenshots; not runtime performance",
+  "width": 640,
+  "height": 360,
+  "results": [
+    {
+      "id": "volumetric",
+      "changedPixels": 230390,
+      "meanAbsoluteRGBDifference": 58.2235474537037,
+      "nonBlackPixelsBoth": 207785,
+      "glError": 0
+    },
+    {
+      "id": "pbr",
+      "changedPixels": 41700,
+      "meanAbsoluteRGBDifference": 8.36302806712963,
+      "nonBlackPixelsBoth": 230400,
+      "glError": 0
+    },
+    {
+      "id": "planar",
+      "changedPixels": 27143,
+      "meanAbsoluteRGBDifference": 9.474900173611111,
+      "nonBlackPixelsBoth": 230147,
+      "glError": 0
+    },
+    {
+      "id": "aerial",
+      "changedPixels": 149513,
+      "meanAbsoluteRGBDifference": 24.02255787037037,
+      "nonBlackPixelsBoth": 230400,
+      "glError": 0
+    },
+    {
+      "id": "dof",
+      "changedPixels": 23683,
+      "meanAbsoluteRGBDifference": 2.3191652199074073,
+      "nonBlackPixelsBoth": 230400,
+      "glError": 0
+    },
+    {
+      "id": "contact",
+      "changedPixels": 7163,
+      "meanAbsoluteRGBDifference": 1.5977271412037037,
+      "nonBlackPixelsBoth": 230400,
+      "glError": 0
+    },
+    {
+      "id": "bloom",
+      "changedPixels": 229815,
+      "meanAbsoluteRGBDifference": 46.236183449074076,
+      "nonBlackPixelsBoth": 230400,
+      "glError": 0
+    },
+    {
+      "id": "normal",
+      "changedPixels": 31843,
+      "meanAbsoluteRGBDifference": 1.6685083912037038,
+      "nonBlackPixelsBoth": 230400,
+      "glError": 0
+    },
+    {
+      "id": "clearcoat",
+      "changedPixels": 37548,
+      "meanAbsoluteRGBDifference": 2.8861472800925925,
+      "nonBlackPixelsBoth": 230400,
+      "glError": 0
+    },
+    {
+      "id": "wetness",
+      "changedPixels": 45288,
+      "meanAbsoluteRGBDifference": 4.606540798611111,
+      "nonBlackPixelsBoth": 230400,
+      "glError": 0
+    },
+    {
+      "id": "rim",
+      "changedPixels": 80455,
+      "meanAbsoluteRGBDifference": 7.214121817129629,
+      "nonBlackPixelsBoth": 230400,
+      "glError": 0
+    },
+    {
+      "id": "grade",
+      "changedPixels": 171200,
+      "meanAbsoluteRGBDifference": 4.452110821759259,
+      "nonBlackPixelsBoth": 230400,
+      "glError": 0
+    },
+    {
+      "id": "upscale",
+      "changedPixels": 66500,
+      "meanAbsoluteRGBDifference": 3.9713425925925927,
+      "nonBlackPixelsBoth": 230395,
+      "glError": 0
+    }
+  ],
+  "errors": []
+}

@@ -81,6 +81,9 @@ def validate():
             if md.resolve() not in paths:
                 errors.append(f"Unindexed card: {md.relative_to(ROOT)}")
     for md in ROOT.rglob("*.md"):
+        # Ignore installed example dependencies and Git internals; they are not authored cards.
+        if any(part in {"node_modules", ".git"} for part in md.relative_to(ROOT).parts):
+            continue
         for target in re.findall(r"\]\(([^)]+)\)", md.read_text(encoding="utf-8")):
             if re.match(r"^[a-z]+:", target) or target.startswith("#"):
                 continue

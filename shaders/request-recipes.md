@@ -2,6 +2,8 @@
 
 각 조합은 공식 공개 게임의 관찰되는 시각적 특징에서 가져온 독자적 개발 예시다. 해당 게임이 동일한 구현 알고리즘을 사용한다는 의미는 아니다. 처음부터 모두 적용하지 않고 1차 필수 → A/B 검수 → 옵션 효과 순서로 구현한다.
 
+요청자의 구체적인 한 문장 프롬프트와 실제 ON/OFF 예시는 [빠른 그래픽 개선 12종](visual-boost-prompts.md)에서 찾아 사용한다. [FSR/DLSS](upscaling-fsr-dlss.md) · [shader-skills](shader-skills-reference.md).
+
 ## 1. 현실적인 오프로드 레이싱 (Forza Horizon 6·Crimson Desert의 환경 사례)
 
 [Forza Horizon 6](../game-references/forza-horizon-6.md) · [Crimson Desert](../game-references/crimson-desert.md)

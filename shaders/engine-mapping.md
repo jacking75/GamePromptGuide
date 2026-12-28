@@ -42,3 +42,8 @@
 - [D3D12 pipelines and shaders](https://learn.microsoft.com/en-us/windows/win32/direct3d12/pipelines-and-shaders-with-directx-12) · [HLSL](https://learn.microsoft.com/windows/win32/direct3dhlsl/dx-graphics-hlsl-pguide)
 
 [셰이더 선택표](README.md) · [요청 템플릿](../templates/shader-brief.md)
+
+
+## GLSL 도구 및 업스케일링
+
+[shader-skills 외부 도구](shader-skills-reference.md)는 Shadertoy/WebGL2/GLSL ES 3.00을 대상으로 하며 HLSL·ShaderLab 포팅 도구가 아니다. [FSR/DLSS](upscaling-fsr-dlss.md)는 공식 SDK/렌더러/API/하드웨어 지원을 확인하고 기능별로 통합한다.

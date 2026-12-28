@@ -64,6 +64,20 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(lookup("GPU compute", category="shader", limit=1)[0]["id"], "shader-gpu-compute")
         self.assertTrue(all(x["requestExample"] and x["verification"] and x["costAndFallback"] for x in cards))
 
+    def test_visual_boost_and_upscalers(self):
+        guide = lookup(entry_id="guide-visual-boost-prompts")[0]
+        self.assertEqual(len(guide["visuals"]), 12)
+        self.assertTrue(all(x["type"] == "runtime-capture" for x in guide["visuals"]))
+        for q, expected in [("대기 원근법", "shader-fog-volumetric"), ("평면 반사", "shader-reflection"), ("FSR DLSS", "shader-aa-upscale")]:
+            hit = lookup(q, category="shader", limit=1)[0]
+            self.assertEqual(hit["id"], expected)
+            self.assertTrue(hit["quickPrompts"])
+        ref = lookup("FSR DLSS", category="shader-guide", limit=1)[0]
+        self.assertEqual(ref["id"], "guide-fsr-dlss")
+        self.assertEqual(len(ref["externalMedia"]), 4)
+        self.assertEqual(lookup("shader-skills", category="shader-guide", limit=1)[0]["id"], "guide-shader-skills")
+        self.assertEqual(len(lookup(entry_id="example-visual-boost-lab")[0]["visuals"]), 13)
+
     def test_explicit_id_and_missing(self):
         self.assertEqual(lookup(entry_id="guide-agent-verification")[0]["id"], "guide-agent-verification")
         self.assertEqual(lookup(entry_id="invalid"), [])

@@ -32,6 +32,12 @@ exposure EV, whiteBalance, saturation, contrast, LUT strength, toneMapper.
 
 과도한 채도·crushed blacks, 장면마다 랜덤 노출, linear/sRGB 이중 변환.
 
+## 실전 A/B 요청 및 캡처
+
+[실전 그래픽 개선 프롬프트](visual-boost-prompts.md)에서 짧은 요청, 구체화 및 합격 조건을 확인한다. 같은 장면의 교육용 실제 렌더링 비교:
+
+- [grade OFF/ON 비교](../examples/visual-boost-lab/captures/grade.png)
+
 ## 참고 게임·표현 카드
 
 - [저조도 공포·영화적 조명 / Controlled Darkness](../graphics-techniques/controlled-darkness.md)

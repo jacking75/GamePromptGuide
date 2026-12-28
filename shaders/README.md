@@ -4,6 +4,8 @@
 
 [장르별 구현 레시피](request-recipes.md) · [엔진별 구현법](engine-mapping.md) · [성능/검수](qa-and-performance.md) · [복사할 요청 템플릿](../templates/shader-brief.md)
 
+**빠르게 적용할 요청:** [12가지 실전 프롬프트와 런타임 A/B 캡처](visual-boost-prompts.md) · [FSR/DLSS 해상도와 프레임 생성](upscaling-fsr-dlss.md) · [GLSL 에이전트용 shader-skills](shader-skills-reference.md).
+
 ## 1. 문제부터 고른다
 
 | 화면에서 하고 싶은 것 | 우선 선택 |
