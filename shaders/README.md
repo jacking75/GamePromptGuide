@@ -6,6 +6,8 @@
 
 **빠르게 적용할 요청:** [12가지 실전 프롬프트와 런타임 A/B 캡처](visual-boost-prompts.md) · [FSR/DLSS 해상도와 프레임 생성](upscaling-fsr-dlss.md) · [GLSL 에이전트용 shader-skills](shader-skills-reference.md).
 
+**효과 선택과 예산:** [성능 예산별 그래픽 개선·레이싱 날씨/VFX](visual-quality-budget.md) — 12개 영어 키워드, 추가 기술별 요청, 눈·비·배기 효과의 저비용 구현, 실제 플레이 검수. 모든 효과를 한 번에 적용하는 가이드가 아니다.
+
 ## 1. 문제부터 고른다
 
 | 화면에서 하고 싶은 것 | 우선 선택 |

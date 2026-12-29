@@ -21,3 +21,5 @@ If a user requests visual/graphics/shader work, search `--category shader` by ef
 
 
 For a concise visual improvement request, use [visual boost prompts](shaders/visual-boost-prompts.md) and [original 3D A/B captures](examples/visual-boost-lab/README.md). For FSR/DLSS read [upscaling guide](shaders/upscaling-fsr-dlss.md); distinguish native/render scale, real rendered versus generated frames, and vendor comparisons. For procedural GLSL ES 3.00/WebGL2, optionally consult [shader-skills reference](shaders/shader-skills-reference.md) after checking permission and scope. Do not treat this third-party skill as an engine integration or install it implicitly.
+
+그래픽 효과를 여러 개 요청받거나 저사양/웹 3D·레이싱에서 성능을 함께 개선할 때는 [성능 예산별 그래픽 개선·레이싱 날씨/VFX](shaders/visual-quality-budget.md)를 읽는다. 12개 키워드는 체크리스트가 아니라 후보 목록이다. 먼저 기존 아트·기본 재질·조명·접지를 진단하고 필요한 효과만 선택한다. 더 비싼 효과는 A/B 플레이 및 전체 프레임 예산으로 정당화하고, 그래픽만의 변경은 규칙·입력·UI를 보존한다.

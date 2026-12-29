@@ -14,6 +14,10 @@
 
 > 공포 장면은 낮은 채도와 제한된 강조색, 코지 장면은 따뜻한 중간톤을 목표로 하고 노출·색온도·LUT 강도를 공개하라. 고정 테스트 광원과 카메라로 비교하며 sRGB 변환을 중복하지 않고 UI색을 보존하라.
 
+## ACES와 그레이딩은 구분
+
+ACES 계열 톤 매핑은 HDR 장면을 출력 범위에 매핑하는 색 관리 선택지이며 목적별 색 보정을 자동으로 대신하지 않는다. 엔진에 따라 구현과 색 변환 경로가 다르다. neutral 및 기존 스타일과 비교하며 블룸은 필요시 별도 제어한다. [예산별 선택](visual-quality-budget.md).
+
 ## 노출할 파라미터
 
 exposure EV, whiteBalance, saturation, contrast, LUT strength, toneMapper.

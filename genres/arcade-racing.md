@@ -29,3 +29,5 @@ ID: `genre-arcade-racing`
 - [S05 Hunicke, LeBlanc, Zubek — MDA: A Formal Approach to Game Design and Game Research](../sources/README.md#s05)
 - [S06 Meta — Iterative game dev cookbook](../sources/README.md#s06)
 - [S18 GameUIReference](../sources/README.md#s18)
+
+그래픽 비용 대비 품질과 비·눈·야간의 노면/타이어/배기 표현은 [성능 예산별 레이싱 그래픽 요청](../shaders/visual-quality-budget.md)을 참고한다. 주행 규칙과 조작은 보존한다.

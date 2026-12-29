@@ -432,7 +432,8 @@
         "guide-gameplay-loop",
         "guide-camera-control",
         "guide-console-ui-ux",
-        "guide-agent-verification"
+        "guide-agent-verification",
+        "guide-visual-quality-budget"
       ]
     },
     {
@@ -459,7 +460,8 @@
         "guide-gameplay-loop",
         "guide-camera-control",
         "guide-console-ui-ux",
-        "guide-agent-verification"
+        "guide-agent-verification",
+        "guide-visual-quality-budget"
       ]
     },
     {
@@ -1003,7 +1005,11 @@
         "텍스처",
         "리깅",
         "애니메이션",
-        "동작"
+        "동작",
+        "detailed models",
+        "surface textures",
+        "정밀 모델",
+        "표면 텍스처"
       ],
       "path": "guides/assets-animation.md",
       "visuals": [],
@@ -1012,7 +1018,9 @@
         "S10",
         "S13"
       ],
-      "related": []
+      "related": [
+        "guide-visual-quality-budget"
+      ]
     },
     {
       "id": "guide-level-world",
@@ -5566,7 +5574,8 @@
         "game-sword-of-the-sea",
         "game-assassins-creed-black-flag-resynced",
         "game-007-first-light",
-        "game-star-wars-galactic-racer"
+        "game-star-wars-galactic-racer",
+        "guide-visual-quality-budget"
       ]
     },
     {
@@ -8506,7 +8515,6 @@
         "metallic",
         "roughness",
         "BRDF",
-        "material",
         "실사",
         "금속",
         "거칠기",
@@ -8517,7 +8525,11 @@
         "물리 기반 렌더링",
         "physically based rendering",
         "러프니스",
-        "메탈릭"
+        "메탈릭",
+        "roughness map",
+        "러프니스 맵",
+        "surface textures",
+        "표면 텍스처"
       ],
       "path": "shaders/pbr.md",
       "visuals": [
@@ -8551,7 +8563,8 @@
         "guide-shader-recipes",
         "template-shader-brief",
         "guide-visual-boost-prompts",
-        "example-visual-boost-lab"
+        "example-visual-boost-lab",
+        "guide-visual-quality-budget"
       ],
       "shaderFamily": "material",
       "useCase": "실사풍 금속·돌·나무·플라스틱·의복, 대부분의 3D 게임",
@@ -8629,7 +8642,8 @@
         "guide-shader-recipes",
         "template-shader-brief",
         "guide-visual-boost-prompts",
-        "example-visual-boost-lab"
+        "example-visual-boost-lab",
+        "guide-visual-quality-budget"
       ],
       "shaderFamily": "material",
       "useCase": "돌 벽·벽돌·금속 흠집·도로의 미세 요철, 탑뷰·근접 시점",
@@ -8671,7 +8685,9 @@
         "그래픽",
         "clear coat",
         "클리어 코트",
-        "차량 도장"
+        "차량 도장",
+        "clearcoat reflections",
+        "클리어코트 반사"
       ],
       "path": "shaders/clearcoat-carpaint.md",
       "visuals": [
@@ -8704,7 +8720,8 @@
         "guide-shader-recipes",
         "template-shader-brief",
         "guide-visual-boost-prompts",
-        "example-visual-boost-lab"
+        "example-visual-boost-lab",
+        "guide-visual-quality-budget"
       ],
       "shaderFamily": "material",
       "useCase": "자동차, 헬멧, 고광택 페인트, 래커 목재",
@@ -8798,7 +8815,9 @@
         "shader",
         "셰이더",
         "쉐이더",
-        "그래픽"
+        "그래픽",
+        "subsurface scattering",
+        "서브서피스 스캐터링"
       ],
       "path": "shaders/skin-sss.md",
       "visuals": [
@@ -8824,7 +8843,8 @@
         "guide-shader-engines",
         "guide-shader-qa",
         "guide-shader-recipes",
-        "template-shader-brief"
+        "template-shader-brief",
+        "guide-visual-quality-budget"
       ],
       "shaderFamily": "material / renderer",
       "useCase": "사실적 인물 피부, 귀, 잎, 밀랍, 부드러운 반투과 재질",
@@ -9190,7 +9210,8 @@
         "guide-shader-recipes",
         "template-shader-brief",
         "guide-visual-boost-prompts",
-        "example-visual-boost-lab"
+        "example-visual-boost-lab",
+        "guide-visual-quality-budget"
       ],
       "shaderFamily": "material / postprocess",
       "useCase": "네온 사인, 마법 룬, UI 아이콘, 에너지 효과",
@@ -9333,7 +9354,6 @@
         "wetness",
         "material / renderer",
         "비 오는 도로, 젖은 옷, 습한 벽·돌, 웅덩이",
-        "wetness",
         "puddle",
         "rain",
         "roughness",
@@ -9349,7 +9369,10 @@
         "그래픽",
         "젖은 표면",
         "puddles",
-        "웅덩이"
+        "웅덩이",
+        "wet roads",
+        "젖은 노면",
+        "젖은 반사 노면"
       ],
       "path": "shaders/wetness.md",
       "visuals": [
@@ -9383,7 +9406,8 @@
         "guide-shader-recipes",
         "template-shader-brief",
         "guide-visual-boost-prompts",
-        "example-visual-boost-lab"
+        "example-visual-boost-lab",
+        "guide-visual-quality-budget"
       ],
       "shaderFamily": "material / renderer",
       "useCase": "비 오는 도로, 젖은 옷, 습한 벽·돌, 웅덩이",
@@ -9423,7 +9447,12 @@
         "shader",
         "셰이더",
         "쉐이더",
-        "그래픽"
+        "그래픽",
+        "snow cover",
+        "snow accumulation",
+        "눈 덮임",
+        "절차적 노이즈",
+        "procedural noise"
       ],
       "path": "shaders/terrain-blending.md",
       "visuals": [],
@@ -9444,7 +9473,8 @@
         "guide-shader-engines",
         "guide-shader-qa",
         "guide-shader-recipes",
-        "template-shader-brief"
+        "template-shader-brief",
+        "guide-visual-quality-budget"
       ],
       "shaderFamily": "material",
       "useCase": "산악·오프로드·오픈월드·잔디/돌/흙 전환",
@@ -9681,11 +9711,9 @@
         "particle",
         "material / compute (선택)",
         "먼지, 비, 연기, 불꽃, 발광 입자와 마법",
-        "particle",
         "alpha",
         "additive",
         "soft",
-        "particle",
         "flipbook",
         "smoke",
         "fire",
@@ -9694,7 +9722,16 @@
         "shader",
         "셰이더",
         "쉐이더",
-        "그래픽"
+        "그래픽",
+        "snow spray",
+        "눈 입자",
+        "눈가루",
+        "타이어 눈가루",
+        "tire spray",
+        "exhaust flames",
+        "배기 불꽃",
+        "particle system",
+        "파티클 시스템"
       ],
       "path": "shaders/particle.md",
       "visuals": [],
@@ -9705,7 +9742,9 @@
         "S161",
         "S153",
         "S162",
-        "S163"
+        "S163",
+        "S188",
+        "S189"
       ],
       "related": [
         "gfx-combat-vfx-readability",
@@ -9715,7 +9754,8 @@
         "guide-shader-engines",
         "guide-shader-qa",
         "guide-shader-recipes",
-        "template-shader-brief"
+        "template-shader-brief",
+        "guide-visual-quality-budget"
       ],
       "shaderFamily": "material / compute (선택)",
       "useCase": "먼지, 비, 연기, 불꽃, 발광 입자와 마법",
@@ -9835,7 +9875,6 @@
         "숲, 공포, SF 실내, 산악 원경, 빛줄기",
         "fog",
         "height",
-        "fog",
         "volumetric",
         "scattering",
         "god",
@@ -9855,7 +9894,9 @@
         "대기 원근법",
         "aerial perspective",
         "atmospheric perspective",
-        "distance fog"
+        "distance fog",
+        "atmospheric fog",
+        "대기 안개"
       ],
       "path": "shaders/fog-volumetric.md",
       "visuals": [
@@ -9894,7 +9935,8 @@
         "guide-shader-recipes",
         "template-shader-brief",
         "guide-visual-boost-prompts",
-        "example-visual-boost-lab"
+        "example-visual-boost-lab",
+        "guide-visual-quality-budget"
       ],
       "shaderFamily": "renderer / postprocess",
       "useCase": "숲, 공포, SF 실내, 산악 원경, 빛줄기",
@@ -9927,7 +9969,6 @@
         "sky",
         "renderer / material",
         "오픈월드, 항공·레이싱, 낮밤 시간대, 구름/노을",
-        "sky",
         "atmosphere",
         "scattering",
         "Rayleigh",
@@ -9941,7 +9982,11 @@
         "shader",
         "셰이더",
         "쉐이더",
-        "그래픽"
+        "그래픽",
+        "HDRI sky",
+        "HDRI",
+        "image-based lighting",
+        "환경 조명"
       ],
       "path": "shaders/sky.md",
       "visuals": [],
@@ -9960,7 +10005,8 @@
         "guide-shader-engines",
         "guide-shader-qa",
         "guide-shader-recipes",
-        "template-shader-brief"
+        "template-shader-brief",
+        "guide-visual-quality-budget"
       ],
       "shaderFamily": "renderer / material",
       "useCase": "오픈월드, 항공·레이싱, 낮밤 시간대, 구름/노을",
@@ -9983,7 +10029,6 @@
         "map",
         "cascades",
         "contact",
-        "shadow",
         "ambient",
         "occlusion",
         "SSAO",
@@ -9998,7 +10043,12 @@
         "contact shadows",
         "cast shadows",
         "접촉 그림자",
-        "AO"
+        "AO",
+        "접지 그림자",
+        "soft shadows",
+        "소프트 섀도",
+        "ambient occlusion",
+        "앰비언트 오클루전"
       ],
       "path": "shaders/shadows-ao.md",
       "visuals": [
@@ -10013,7 +10063,8 @@
         "S159",
         "S154",
         "S164",
-        "S168"
+        "S168",
+        "S186"
       ],
       "related": [
         "gfx-cinematic-character-realism",
@@ -10025,7 +10076,8 @@
         "guide-shader-recipes",
         "template-shader-brief",
         "guide-visual-boost-prompts",
-        "example-visual-boost-lab"
+        "example-visual-boost-lab",
+        "guide-visual-quality-budget"
       ],
       "shaderFamily": "renderer / material",
       "useCase": "물체가 공중에 떠 보임, 실내 접촉, 모델의 공간감",
@@ -10052,7 +10104,6 @@
         "reflection",
         "renderer / material",
         "유광 금속·차·물·유리·거울·실내, 실사풍",
-        "reflection",
         "probe",
         "IBL",
         "SSR",
@@ -10067,7 +10118,8 @@
         "그래픽",
         "평면 반사",
         "planar reflection",
-        "수면 반사"
+        "수면 반사",
+        "플래너 리플렉션"
       ],
       "path": "shaders/reflection.md",
       "visuals": [
@@ -10097,7 +10149,8 @@
         "guide-shader-recipes",
         "template-shader-brief",
         "guide-visual-boost-prompts",
-        "example-visual-boost-lab"
+        "example-visual-boost-lab",
+        "guide-visual-quality-budget"
       ],
       "shaderFamily": "renderer / material",
       "useCase": "유광 금속·차·물·유리·거울·실내, 실사풍",
@@ -10142,7 +10195,8 @@
         "그래픽",
         "color grading",
         "컬러 그레이딩",
-        "tone mapping"
+        "tone mapping",
+        "ACES"
       ],
       "path": "shaders/color-grade.md",
       "visuals": [
@@ -10157,7 +10211,8 @@
         "S159",
         "S154",
         "S164",
-        "S168"
+        "S168",
+        "S187"
       ],
       "related": [
         "gfx-controlled-darkness",
@@ -10169,7 +10224,8 @@
         "guide-shader-recipes",
         "template-shader-brief",
         "guide-visual-boost-prompts",
-        "example-visual-boost-lab"
+        "example-visual-boost-lab",
+        "guide-visual-quality-budget"
       ],
       "shaderFamily": "postprocess / renderer",
       "useCase": "영화적/애니/공포 분위기, 장면별 통일된 색감",
@@ -10280,7 +10336,9 @@
         "shader",
         "셰이더",
         "쉐이더",
-        "그래픽"
+        "그래픽",
+        "motion blur",
+        "모션 블러"
       ],
       "path": "shaders/motion-blur.md",
       "visuals": [],
@@ -10299,7 +10357,8 @@
         "guide-shader-engines",
         "guide-shader-qa",
         "guide-shader-recipes",
-        "template-shader-brief"
+        "template-shader-brief",
+        "guide-visual-quality-budget"
       ],
       "shaderFamily": "postprocess / renderer",
       "useCase": "고속 레이싱, 컷신, 액션 (선택적)",
@@ -10783,7 +10842,8 @@
         "shader-gpu-compute",
         "guide-visual-boost-prompts",
         "guide-fsr-dlss",
-        "guide-shader-skills"
+        "guide-shader-skills",
+        "guide-visual-quality-budget"
       ]
     },
     {
@@ -10821,7 +10881,8 @@
         "shader-gpu-compute",
         "guide-visual-boost-prompts",
         "guide-fsr-dlss",
-        "guide-shader-skills"
+        "guide-shader-skills",
+        "guide-visual-quality-budget"
       ]
     },
     {
@@ -11014,7 +11075,8 @@
         "shader-color-grade",
         "guide-fsr-dlss",
         "guide-shader-skills",
-        "example-visual-boost-lab"
+        "example-visual-boost-lab",
+        "guide-visual-quality-budget"
       ]
     },
     {
@@ -11226,6 +11288,153 @@
         "guide-visual-boost-prompts",
         "guide-fsr-dlss",
         "example-shader-lab"
+      ]
+    },
+    {
+      "id": "guide-visual-quality-budget",
+      "title": "성능 예산별 그래픽 개선·레이싱 날씨/VFX / Visual Quality Budget",
+      "category": "shader-guide",
+      "summary": "12개 그래픽 키워드와 12가지 기술별 프롬프트, Low/Medium/High 선택, 눈 덮임·타이어 눈가루·저비용 배기 불꽃, 실제 플레이 A/B 및 성능 예산 검증.",
+      "keywords": [
+        "그래픽 성능 예산",
+        "가성비 그래픽",
+        "저사양",
+        "Low Medium High",
+        "performance budget",
+        "visual quality budget",
+        "T0",
+        "T1",
+        "T2",
+        "web 3D",
+        "웹 3D",
+        "레이싱 날씨",
+        "racing weather",
+        "snow cover",
+        "snow accumulation",
+        "snow spray",
+        "exhaust flames",
+        "procedural noise",
+        "flipbook",
+        "교차 메시",
+        "프레임 시간",
+        "GPU budget",
+        "ACES",
+        "대체 기법",
+        "detailed models",
+        "surface textures",
+        "정밀 모델",
+        "표면 텍스처",
+        "roughness map",
+        "러프니스 맵",
+        "contact shadows",
+        "접지 그림자",
+        "soft shadows",
+        "소프트 섀도",
+        "ambient occlusion",
+        "앰비언트 오클루전",
+        "눈 덮임",
+        "절차적 노이즈",
+        "clearcoat reflections",
+        "클리어코트 반사",
+        "wet roads",
+        "젖은 노면",
+        "젖은 반사 노면",
+        "눈 입자",
+        "눈가루",
+        "타이어 눈가루",
+        "tire spray",
+        "배기 불꽃",
+        "particle system",
+        "파티클 시스템",
+        "atmospheric fog",
+        "대기 안개",
+        "volumetric lighting",
+        "볼류메트릭 라이팅",
+        "bloom",
+        "블룸",
+        "motion blur",
+        "모션 블러",
+        "color grading",
+        "컬러 그레이딩",
+        "normal map",
+        "노멀 맵",
+        "HDRI sky",
+        "HDRI",
+        "image-based lighting",
+        "환경 조명",
+        "planar reflection",
+        "플래너 리플렉션",
+        "subsurface scattering",
+        "서브서피스 스캐터링"
+      ],
+      "path": "shaders/visual-quality-budget.md",
+      "visuals": [
+        {
+          "path": "examples/visual-boost-lab/captures/aerial.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        },
+        {
+          "path": "examples/visual-boost-lab/captures/contact.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        },
+        {
+          "path": "examples/visual-boost-lab/captures/clearcoat.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        },
+        {
+          "path": "examples/visual-boost-lab/captures/wetness.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        },
+        {
+          "path": "examples/visual-boost-lab/captures/bloom.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        },
+        {
+          "path": "examples/visual-boost-lab/captures/grade.png",
+          "panel": "A/B",
+          "type": "runtime-capture"
+        }
+      ],
+      "sources": [
+        "S145",
+        "S147",
+        "S168",
+        "S171",
+        "S172",
+        "S173",
+        "S175",
+        "S186",
+        "S187",
+        "S188",
+        "S189"
+      ],
+      "related": [
+        "guide-assets-animation",
+        "shader-pbr",
+        "shader-shadows-ao",
+        "shader-terrain-blending",
+        "shader-clearcoat-carpaint",
+        "shader-wetness",
+        "shader-particle",
+        "shader-fog-volumetric",
+        "shader-unlit-emissive",
+        "shader-motion-blur",
+        "shader-color-grade",
+        "shader-normal-height",
+        "shader-sky",
+        "shader-reflection",
+        "shader-skin-sss",
+        "guide-visual-boost-prompts",
+        "guide-shader-qa",
+        "guide-shader-recipes",
+        "genre-arcade-racing",
+        "genre-simulation-racing",
+        "gfx-racing-material-and-camera"
       ]
     }
   ]

@@ -19,6 +19,8 @@
 | 3D 자동차 도장이 싸구려 느낌 | 9 Clear Coat | 고무·먼지에도 광택층이 생김 |
 | 그래픽을 살리니 GPU가 느려짐 | [FSR/DLSS](upscaling-fsr-dlss.md), 기존 효과 LOD 조절 | 잔상·입력지연·부정확한 성능 보고 |
 
+**성능 예산과 추가 프롬프트:** [성능 예산별 그래픽 개선·레이싱 날씨/VFX](visual-quality-budget.md)에서 실제 기법별 상대 비용, 추가 snow cover/snow spray/exhaust flames, 절차적 노이즈, 러프니스 맵, HDRI 및 프레임 예산을 확인한다. 모든 3D 게임에 ACES·블룸·AO를 강제하지 않는다.
+
 ## 1. 볼류메트릭 라이팅 (Volumetric Lighting / God Rays)
 
 **복사할 짧은 프롬프트**

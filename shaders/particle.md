@@ -14,6 +14,10 @@ billboard/mesh particles에 flipbook, life color/size, emission, depth soft fade
 
 > 연기는 알파 블렌드와 소프트 파티클로 벽 교차를 완화하고 발광 입자는 additive로 분리하라. flipbook으로 애니메이션, 화면에 큰 입자 수·지속시간·밀도를 제한해 핵심 캐릭터를 가리지 마라.
 
+## 레이싱 특화: Snow spray / Exhaust flames
+
+타이어 눈가루는 ground contact와 surface type, 이동 속도/슬립에 따라 기존 이벤트에서 방출한다. 정지·비접지·마른 지면에서는 발생 중단, 입자 수/화면 점유율 상한. 배기 불꽃은 게임의 부스트·변속 연출 이벤트에 연결된 배기구 socket에서 교차 쿼드 또는 짧은 테이퍼 메시 + scroll/flipbook emissive를 사용한다. 과도한 raymarch·동적 조명보다 먼저 비교하며, 원래 물리와 기존 게임 규칙은 보존한다. [상세 프롬프트와 검수](visual-quality-budget.md).
+
 ## 노출할 파라미터
 
 particleLifetime, maxCount, sizeCurve, emissionRate, softDepthDistance, flipbookFPS.

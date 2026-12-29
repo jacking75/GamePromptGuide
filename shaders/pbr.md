@@ -14,6 +14,10 @@
 
 > 자동차·벽·나무에 같은 PBR 조명 환경을 쓰되 금속/비금속을 마스크로 분리하고 거칠기를 0~1로 조절할 수 있게 하라. 그림자를 색 텍스처에 굽지 말고 명암을 조명으로 만들며, 임의로 새 커스텀 BRDF를 만들지 마라.
 
+## 재질 구분: surface textures / roughness map
+
+매끈한 도장, 고무, 마른 돌, 물에 젖은 도로가 동일 조명에서 각기 다른 하이라이트를 가지도록 roughness를 설정한다. 마모/습기 마스크는 linear 데이터로 읽는다. 물체에 고정된 UV/object-space 및 베이크/packed map을 우선하며 텍스처 크기는 실제 화면 점유율에 맞춘다. [선택 프롬프트](visual-quality-budget.md).
+
 ## 노출할 파라미터
 
 baseColor, metallic 0/1 중심, roughness 0.1~0.9, normalStrength, environmentIntensity.

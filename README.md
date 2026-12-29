@@ -41,6 +41,8 @@ python tools/search.py --id art-anime-cel-shaded
 
 - [전체 셰이더 선택표](shaders/README.md) · [장르별 조합](shaders/request-recipes.md) · [엔진별 구현](shaders/engine-mapping.md) · [검수·성능](shaders/qa-and-performance.md)
 - **[그래픽 개선 실전 프롬프트 12종 + 전후 비교 스크린샷](shaders/visual-boost-prompts.md)** · [실제 3D ON/OFF 비교 13종](examples/visual-boost-lab/README.md)
+- **[성능 예산별 그래픽 개선·레이싱 날씨/VFX](shaders/visual-quality-budget.md)** · 12개 영어 키워드 및 12가지 기술 요청, Low/Medium/High, 눈 덮임·타이어 눈가루·저비용 배기 불꽃. 실제 플레이와 GPU 예산으로 선택.
+- 검색: `python tools/search.py "snow spray" --category shader-guide`, `python tools/search.py "procedural noise" --category shader-guide`.
 - [FSR/DLSS 설명과 공식 게임 비교](shaders/upscaling-fsr-dlss.md) · [Shader Skills (gokayfem) 사용 가이드](shaders/shader-skills-reference.md)
 - [셰이더 요청 템플릿](templates/shader-brief.md) · [실행 가능한 GLSL 16종 비교](examples/shader-lab/README.md)
 - AI 검색: `python tools/search.py "toon" --category shader`, `python tools/search.py "wetness" --category shader`
@@ -115,7 +117,7 @@ python tools/search.py --id art-anime-cel-shaded
 ```
 AGENTS.md                  에이전트 진입점
 SKILL.md                   필요한 자료를 선택하는 방식
-catalog/index.json         206개 카드의 안정적인 ID, 분류, 한국어/영어 태그, 경로
+catalog/index.json         207개 카드의 안정적인 ID, 분류, 한국어/영어 태그, 경로
 catalog/schema.json        색인 형식
 guides/                    요청 작성, 그래픽, 플레이, 조작, UI, QA
 art-styles/                아틀라스 연결 12종
@@ -126,7 +128,7 @@ genres/                    장르별 게임 설계와 성공·실패 검증
 templates/                 복사해 채울 문서
 examples/                  완성된 프롬프트 예시
 assets/visual-atlas/       원본 생성 시각 자료 및 출처
-sources/                   185개 공개 출처와 요약/태그
+sources/                   189개 공개 출처와 요약/태그
 tools/                     로컬 검색 및 색인 검사
 tests/                     검색/색인 회귀 시험
 ```

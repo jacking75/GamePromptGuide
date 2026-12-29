@@ -720,3 +720,17 @@
 
 <a id="s185"></a>
 - **S185 · AMD GPUOpen · FSR 2** — [공식 자료](https://gpuopen.com/fidelityfx-superresolution-2/). DEATHLOOP comparisons and temporal reconstruction for FSR 2.
+
+## 2026-12-29 · 예산별 그래픽 및 날씨/VFX
+
+<a id="s186"></a>
+- **S186 · Epic Games · Contact Shadows** — [공식 자료](https://dev.epicgames.com/documentation/en-us/unreal-engine/contact-shadows-in-unreal-engine). Screen-space depth tracing for contact shadows; distinct from a baked or blob approximation.
+
+<a id="s187"></a>
+- **S187 · Unity URP 14 · TonemappingMode** — [공식 자료](https://docs.unity3d.com/kr/Packages/com.unity.render-pipelines.universal%4014.0/api/UnityEngine.Rendering.Universal.TonemappingMode.html). Neutral and ACES modes can differ in hue, saturation and contrast; renderer/version-specific behavior.
+
+<a id="s188"></a>
+- **S188 · Unity 6 · Particle System Renderer module** — [공식 자료](https://docs.unity3d.com/cn/6000.0/Manual/PartSysRendererModule.html). Billboard, stretched billboard and mesh rendering choices for particles.
+
+<a id="s189"></a>
+- **S189 · Unity 6 · ParticleSystem.textureSheetAnimation** — [공식 자료](https://docs.unity3d.com/ja/6000.0/ScriptReference/ParticleSystem-textureSheetAnimation.html). Particle texture flipbook animation support.

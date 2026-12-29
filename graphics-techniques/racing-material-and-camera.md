@@ -47,3 +47,5 @@ Forza Horizon 6의 도시 야경/주간 차량 화면과 Mario Kart World의 밝
 - [Assassin's Creed Black Flag Resynced](../game-references/assassins-creed-black-flag-resynced.md) · 전문가 그래픽 선정 — 청록색 바닷물과 해안 식생, 높이에서 내려다보는 배. 수중의 푸른 색감과 산호, 인물과 깊이감.
 - [007 First Light](../game-references/007-first-light.md) · 전문가 그래픽 선정 — 밝은 역광과 두 인물의 명확한 측면 키포즈. 황색 차량과 도시 도로, 이동 방향과 속도 흐름.
 - [Star Wars: Galactic Racer](../game-references/star-wars-galactic-racer.md) · 특별 언급 — 따뜻한 역광의 사막과 바위, 부유 레이싱 기체. 밝은 링 구조물과 물 위 주행, 주황색 광량 대비.
+
+그래픽 비용 대비 품질과 비·눈·야간의 노면/타이어/배기 표현은 [성능 예산별 레이싱 그래픽 요청](../shaders/visual-quality-budget.md)을 참고한다. 주행 규칙과 조작은 보존한다.

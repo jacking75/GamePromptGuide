@@ -12,6 +12,8 @@
 
 필수: [PBR](pbr.md), [clear coat](clearcoat-carpaint.md), [terrain](terrain-blending.md), [weather](wetness.md), [reflection](reflection.md). 선택: [decals](decals.md), [motion blur](motion-blur.md).
 
+**겨울·비·야간 레이싱 보강:** [성능 예산별 그래픽 개선·레이싱 날씨/VFX](visual-quality-budget.md)의 Low/Medium/High 비교표와 눈 덮임, 타이어 눈가루, 배기 불꽃 프롬프트를 필요한 상황에만 선택한다. 색·접지·도로 가독성 먼저. 실시간 반사·볼류메트릭은 실제 이점과 프레임 예산을 확인한 후 추가한다.
+
 ## 2. 일본 애니풍 3D 캐릭터·액션 RPG
 
 [Monster Hunter Stories 3](../game-references/monster-hunter-stories-3.md) · [Marvel Tōkon](../game-references/marvel-tokon.md)

@@ -14,6 +14,10 @@ skybox/gradient나 physical atmosphere 구현 중 목표에 맞는 선택. Rayle
 
 > 낮/해질녘/밤에 하늘색·태양 고도·환경광·원경 안개가 같이 바뀌도록 하라. 구름은 우선 2D/레이어 방식, 장거리 항공에는 볼륨 구름 옵션. 실시간 갱신 주기와 저사양 정적 sky preset 제공.
 
+## HDRI sky / IBL
+
+배경, 환경광 및 거칠기에 맞춰 미리 필터링된 환경 반사의 시간대·색·방향을 맞춘다. 정적 HDRI/IBL이 적절하면 매 프레임 cubemap을 그리지 않는다. 움직이는 물체·근거리 건물까지 정확히 반사하는 기술은 아니므로 필요한 경우에만 갱신/국소 반사를 선택한다. [예산별 선택](visual-quality-budget.md).
+
 ## 노출할 파라미터
 
 sunElevation, turbidity/haze, cloudCoverage, wind, exposure, probeUpdateInterval.

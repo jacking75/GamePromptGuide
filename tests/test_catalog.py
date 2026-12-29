@@ -78,6 +78,38 @@ class CatalogTests(unittest.TestCase):
         self.assertEqual(lookup("shader-skills", category="shader-guide", limit=1)[0]["id"], "guide-shader-skills")
         self.assertEqual(len(lookup(entry_id="example-visual-boost-lab")[0]["visuals"]), 13)
 
+    def test_visual_quality_budget_search(self):
+        guide_id = "guide-visual-quality-budget"
+        english_terms = [
+            "detailed models", "surface textures", "contact shadows",
+            "clearcoat reflections", "snow cover", "wet roads", "snow spray",
+            "atmospheric fog", "exhaust flames", "bloom", "motion blur", "color grading",
+            "procedural noise", "normal map", "roughness map", "ambient occlusion",
+            "HDRI sky", "soft shadows", "planar reflection", "subsurface scattering",
+            "particle system", "volumetric lighting",
+        ]
+        for query in english_terms + ["성능 예산", "눈 덮임", "타이어 눈가루", "배기 불꽃", "절차적 노이즈"]:
+            with self.subTest(query=query):
+                self.assertIn(guide_id, {e["id"] for e in lookup(query, category="shader-guide", limit=3)})
+        for query, expected in [
+            ("snow cover", "shader-terrain-blending"),
+            ("snow spray", "shader-particle"),
+            ("exhaust flames", "shader-particle"),
+            ("procedural noise", "shader-terrain-blending"),
+            ("roughness map", "shader-pbr"),
+            ("HDRI sky", "shader-sky"),
+            ("contact shadows", "shader-shadows-ao"),
+        ]:
+            with self.subTest(query=query):
+                hit = lookup(query, category="shader", limit=1)[0]
+                self.assertEqual(hit["id"], expected)
+                self.assertIn(guide_id, hit["related"])
+        guide = lookup(entry_id=guide_id)[0]
+        self.assertEqual(len(guide["visuals"]), 6)
+        self.assertTrue(all(v["type"] == "runtime-capture" for v in guide["visuals"]))
+        self.assertIn("guide-shader-qa", guide["related"])
+        self.assertIn("genre-arcade-racing", guide["related"])
+
     def test_explicit_id_and_missing(self):
         self.assertEqual(lookup(entry_id="guide-agent-verification")[0]["id"], "guide-agent-verification")
         self.assertEqual(lookup(entry_id="invalid"), [])

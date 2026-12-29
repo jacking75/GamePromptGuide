@@ -14,6 +14,10 @@
 
 > TerrainWorks 같은 지형 데이터의 grass/rock/sand/path 채널 규약을 읽고 단일 지형 재질에서 혼합하라. 가중치 합 0 처리, A 채널이 opacity가 아닌 path weight인지 검증. 높은 기울기에서만 triplanar, 주행 카메라에서 도로의 경계를 유지.
 
+## 추가: 절차적 노이즈와 눈 덮임
+
+월드 고정 지형은 world-space 또는 terrain UV에서 macro/micro variation을 혼합. 이동 물체는 UV/object-space로 고정해 무늬가 움직이지 않게 한다. 눈은 slope/height와 아트 마스크, 노출/실내, 트랙 흔적을 함께 고려해 snow cover를 표현한다. 눈더미가 실루엣을 바꾸면 실제 형상/height가 필요하다. 기존 물리·마찰은 사용자가 요구하지 않으면 변경하지 않는다. [눈 덮임 상세와 프로필](visual-quality-budget.md).
+
 ## 노출할 파라미터
 
 splatWeights, slopeThreshold, tileMeters, heightBlendSharpness, macroScale, distanceFade.

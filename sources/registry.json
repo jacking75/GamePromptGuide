@@ -3158,5 +3158,65 @@
       "DLSS"
     ],
     "reviewed": "2026-12-28"
+  },
+  {
+    "id": "S186",
+    "title": "Epic Games · Contact Shadows",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/contact-shadows-in-unreal-engine",
+    "type": "official-rendering-documentation",
+    "lesson": "Screen-space depth tracing for contact shadows; distinct from a baked or blob approximation.",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "performance",
+      "셰이더"
+    ],
+    "reviewed": "2026-12-29"
+  },
+  {
+    "id": "S187",
+    "title": "Unity URP 14 · TonemappingMode",
+    "url": "https://docs.unity3d.com/kr/Packages/com.unity.render-pipelines.universal%4014.0/api/UnityEngine.Rendering.Universal.TonemappingMode.html",
+    "type": "official-rendering-documentation",
+    "lesson": "Neutral and ACES modes can differ in hue, saturation and contrast; renderer/version-specific behavior.",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "performance",
+      "셰이더"
+    ],
+    "reviewed": "2026-12-29"
+  },
+  {
+    "id": "S188",
+    "title": "Unity 6 · Particle System Renderer module",
+    "url": "https://docs.unity3d.com/cn/6000.0/Manual/PartSysRendererModule.html",
+    "type": "official-rendering-documentation",
+    "lesson": "Billboard, stretched billboard and mesh rendering choices for particles.",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "performance",
+      "셰이더"
+    ],
+    "reviewed": "2026-12-29"
+  },
+  {
+    "id": "S189",
+    "title": "Unity 6 · ParticleSystem.textureSheetAnimation",
+    "url": "https://docs.unity3d.com/ja/6000.0/ScriptReference/ParticleSystem-textureSheetAnimation.html",
+    "type": "official-rendering-documentation",
+    "lesson": "Particle texture flipbook animation support.",
+    "tags": [
+      "shader",
+      "rendering",
+      "graphics",
+      "performance",
+      "셰이더"
+    ],
+    "reviewed": "2026-12-29"
   }
 ]

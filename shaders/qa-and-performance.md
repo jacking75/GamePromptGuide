@@ -34,6 +34,8 @@
 
 위 수치와 테스트 길이는 시작점 예시이며 제품 성능이 아니다. RX/Intel/내장 GPU도 지원 대상이라면 별도 실측. 소프트웨어 렌더러나 headless 캡처는 컴파일/픽셀 동작 검증에 쓸 수 있지만 실제 GPU 성능 근거가 아니다.
 
+여러 기법을 조합할 때는 [성능 예산별 그래픽 개선·레이싱 날씨/VFX](visual-quality-budget.md)의 선택 표를 이용한다. 개별 on/off GPU delta가 항상 합산 가능한 것은 아니므로 선택한 조합 전체를 다시 계측한다. 최대 밀도 및 사용하지 않는 장면의 회귀, input/game-state 보존, Low/Medium/High 프로필마다 효과 제외 여부와 이유를 남긴다.
+
 ## 엔진별 확인 도구
 
 - Three.js: renderer.info의 draw call/triangles 등 + 브라우저/GPU 타이머가 지원되는 경우 실제 GPU 타이밍, Chrome Performance. CPU 프레임과 GPU 시간을 혼동하지 않기.
