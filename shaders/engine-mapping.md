@@ -47,3 +47,5 @@
 ## GLSL 도구 및 업스케일링
 
 [shader-skills 외부 도구](shader-skills-reference.md)는 Shadertoy/WebGL2/GLSL ES 3.00을 대상으로 하며 HLSL·ShaderLab 포팅 도구가 아니다. [FSR/DLSS](upscaling-fsr-dlss.md)는 공식 SDK/렌더러/API/하드웨어 지원을 확인하고 기능별로 통합한다.
+
+고급 실시간 광수송·패스 트레이싱을 검토할 경우 [RE ENGINE 사례 및 요청/검수 가이드](realtime-path-tracing.md)를 참고한다. 기존 렌더러와 실제 타깃 지원, 품질 및 프레임 비용을 확인한다.

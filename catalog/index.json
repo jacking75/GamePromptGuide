@@ -1453,13 +1453,15 @@
       "visuals": [],
       "sources": [
         "S34",
-        "S104"
+        "S104",
+        "S191"
       ],
       "related": [
         "art-realistic-pbr",
         "genre-survival-horror",
         "gfx-cinematic-character-realism",
-        "gfx-controlled-darkness"
+        "gfx-controlled-darkness",
+        "guide-realtime-path-tracing"
       ],
       "release_year": 2026,
       "release_status": "released",
@@ -1523,13 +1525,15 @@
       "visuals": [],
       "sources": [
         "S35",
-        "S104"
+        "S104",
+        "S191"
       ],
       "related": [
         "art-realistic-pbr",
         "genre-third-person-action",
         "gfx-hard-surface-sci-fi",
-        "gfx-graphic-industrial-sci-fi"
+        "gfx-graphic-industrial-sci-fi",
+        "guide-realtime-path-tracing"
       ],
       "release_year": 2026,
       "release_status": "released",
@@ -8564,7 +8568,8 @@
         "template-shader-brief",
         "guide-visual-boost-prompts",
         "example-visual-boost-lab",
-        "guide-visual-quality-budget"
+        "guide-visual-quality-budget",
+        "guide-realtime-path-tracing"
       ],
       "shaderFamily": "material",
       "useCase": "실사풍 금속·돌·나무·플라스틱·의복, 대부분의 3D 게임",
@@ -10150,7 +10155,8 @@
         "template-shader-brief",
         "guide-visual-boost-prompts",
         "example-visual-boost-lab",
-        "guide-visual-quality-budget"
+        "guide-visual-quality-budget",
+        "guide-realtime-path-tracing"
       ],
       "shaderFamily": "renderer / material",
       "useCase": "유광 금속·차·물·유리·거울·실내, 실사풍",
@@ -10433,7 +10439,8 @@
         "guide-shader-recipes",
         "template-shader-brief",
         "guide-fsr-dlss",
-        "example-visual-boost-lab"
+        "example-visual-boost-lab",
+        "guide-realtime-path-tracing"
       ],
       "shaderFamily": "renderer / postprocess",
       "useCase": "모서리 계단, temporal shimmering, 해상도 성능 타협",
@@ -10655,7 +10662,8 @@
         "guide-shader-engines",
         "guide-shader-qa",
         "guide-shader-recipes",
-        "template-shader-brief"
+        "template-shader-brief",
+        "guide-realtime-path-tracing"
       ],
       "shaderFamily": "compute / renderer",
       "useCase": "대량 시각용 입자, 유체 근사, terrain compute, GPU culling",
@@ -10803,7 +10811,8 @@
         "shader-gpu-compute",
         "guide-visual-boost-prompts",
         "guide-fsr-dlss",
-        "guide-shader-skills"
+        "guide-shader-skills",
+        "guide-realtime-path-tracing"
       ]
     },
     {
@@ -10843,7 +10852,8 @@
         "guide-visual-boost-prompts",
         "guide-fsr-dlss",
         "guide-shader-skills",
-        "guide-visual-quality-budget"
+        "guide-visual-quality-budget",
+        "guide-realtime-path-tracing"
       ]
     },
     {
@@ -11121,7 +11131,8 @@
         "shader-aa-upscale",
         "guide-shader-qa",
         "guide-visual-boost-prompts",
-        "example-visual-boost-lab"
+        "example-visual-boost-lab",
+        "guide-realtime-path-tracing"
       ],
       "externalMedia": [
         {
@@ -11434,7 +11445,85 @@
         "guide-shader-recipes",
         "genre-arcade-racing",
         "genre-simulation-racing",
-        "gfx-racing-material-and-camera"
+        "gfx-racing-material-and-camera",
+        "guide-realtime-path-tracing"
+      ]
+    },
+    {
+      "id": "guide-realtime-path-tracing",
+      "title": "실시간 패스 트레이싱 · RE ENGINE / Real-Time Path Tracing",
+      "category": "shader-guide",
+      "summary": "CAPCOM GDC 2026과 4Gamer 소개 기술 중 실용적인 것만 선택: hybrid RT/PT, G-Buffer, NEE/Streaming RIS/MIS, BSDF, ReSTIR GI, Ray Reconstruction과 GPU 측정. 기존 렌더러·플랫폼과 품질 예산을 보존하는 복사 가능한 프롬프트 4종, 일반 구현 및 actual play 검수.",
+      "keywords": [
+        "path tracing",
+        "pathtracing",
+        "패스 트레이싱",
+        "패스트레이싱",
+        "레이트레이싱",
+        "레이 트레이싱",
+        "ray tracing",
+        "RE ENGINE",
+        "RE Engine",
+        "PRAGMATA",
+        "Resident Evil Requiem",
+        "4Gamer",
+        "global illumination",
+        "간접광",
+        "G-Buffer",
+        "RayQuery",
+        "DXR",
+        "NEE",
+        "next event estimation",
+        "Streaming RIS",
+        "레저버 샘플링",
+        "reservoir",
+        "light grid",
+        "MIS",
+        "multiple importance sampling",
+        "BSDF",
+        "Russian Roulette",
+        "경로 확률 종료",
+        "ReSTIR",
+        "ReSTIR GI",
+        "Ray Reconstruction",
+        "레이 재구성",
+        "denoising",
+        "디노이징",
+        "BVH",
+        "BLAS",
+        "TLAS",
+        "SER",
+        "shader execution reordering",
+        "실시간 패스트레이싱"
+      ],
+      "path": "shaders/realtime-path-tracing.md",
+      "visuals": [],
+      "sources": [
+        "S190",
+        "S191",
+        "S192",
+        "S193",
+        "S194",
+        "S195",
+        "S196",
+        "S197",
+        "S198",
+        "S199",
+        "S180",
+        "S181",
+        "S168"
+      ],
+      "related": [
+        "shader-reflection",
+        "shader-pbr",
+        "shader-gpu-compute",
+        "shader-aa-upscale",
+        "guide-fsr-dlss",
+        "guide-shader-engines",
+        "guide-shader-qa",
+        "guide-visual-quality-budget",
+        "game-pragmata",
+        "game-resident-evil-requiem"
       ]
     }
   ]

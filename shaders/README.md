@@ -8,6 +8,8 @@
 
 **효과 선택과 예산:** [성능 예산별 그래픽 개선·레이싱 날씨/VFX](visual-quality-budget.md) — 12개 영어 키워드, 추가 기술별 요청, 눈·비·배기 효과의 저비용 구현, 실제 플레이 검수. 모든 효과를 한 번에 적용하는 가이드가 아니다.
 
+**고급 광수송 및 실제 게임 엔진 참고:** [실시간 패스 트레이싱 · RE ENGINE](realtime-path-tracing.md). Hybrid RT/PT, NEE/MIS, Streaming RIS 및 ReSTIR GI, Ray Reconstruction, BVH·RayQuery 최적화를 적용 상황과 GPU 예산에 맞춰 선택한다.
+
 ## 1. 문제부터 고른다
 
 | 화면에서 하고 싶은 것 | 우선 선택 |

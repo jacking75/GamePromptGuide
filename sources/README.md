@@ -734,3 +734,35 @@
 
 <a id="s189"></a>
 - **S189 · Unity 6 · ParticleSystem.textureSheetAnimation** — [공식 자료](https://docs.unity3d.com/ja/6000.0/ScriptReference/ParticleSystem-textureSheetAnimation.html). Particle texture flipbook animation support.
+
+## 2026-12-30 · 실시간 패스 트레이싱과 RE ENGINE 사례
+
+<a id="s190"></a>
+- **S190 · 4Gamer · 2026년 RE ENGINE 패스 트레이싱 기술 해설** — [원문](https://www.4gamer.net/games/512/G051239/20261226003/). 사용자 제공 해설 기사. 핵심 적용 가능 기술을 선택하고 개발사 발표 및 공식 문서와 대조.
+
+<a id="s191"></a>
+- **S191 · CAPCOM R&D · GDC 2026 Implementing Real-Time Path Tracing in RE ENGINE** — [원문](https://docswell.com/s/CAPCOM_RandD/5DM2NL-gdc2026-implementing-real-time-path-tracing-in-re-engine). 공식 PT/RT 시각 비교 및 설계 발표. 공통 G-Buffer/material, light sampling, temporal reconstruction과 BVH 관리의 참고.
+
+<a id="s192"></a>
+- **S192 · NVIDIA · CAPCOM RE ENGINE path tracing Q&A** — [원문](https://developer.nvidia.com/blog/qa-how-capcom-brought-path-tracing-to-re-engine-across-pragmata-and-resident-evil-requiem/). 개발자 설명: reference renderer 검증, 실제 게임 렌더링과 소재 생산 파이프라인에 대한 교훈.
+
+<a id="s193"></a>
+- **S193 · Microsoft · DirectX Raytracing (DXR) Functional Spec** — [원문](https://microsoft.github.io/DirectX-Specs/d3d/Raytracing.html). RayQuery, AS, shader execution reordering 및 feature query 계약.
+
+<a id="s194"></a>
+- **S194 · Pharr, Jakob, Humphreys · Physically Based Rendering 4e: A Better Path Tracer** — [원문](https://www.pbr-book.org/4ed/Light_Transport_I_Surface_Reflection/A_Better_Path_Tracer). NEE와 BSDF 샘플링의 MIS, throughput, 정확한 광수송 평가.
+
+<a id="s195"></a>
+- **S195 · Bitterli et al. · Spatiotemporal Reservoir Resampling for Real-Time Ray Tracing with Dynamic Direct Lighting** — [원문](https://research.nvidia.com/publication/2020-07_spatiotemporal-reservoir-resampling-real-time-ray-tracing-dynamic-direct). ReSTIR 직접광의 reservoir 재샘플링과 시간·공간 후보 재사용; 단일 pixel RIS와 구분.
+
+<a id="s196"></a>
+- **S196 · Ouyang et al. · ReSTIR GI: Path Resampling for Real-Time Path Tracing** — [원문](https://research.nvidia.com/publication/2021-06_restir-gi-path-resampling-real-time-path-tracing). 간접광 multi-bounce path resampling; 논문 성능 수치를 임의 장면에 그대로 적용하지 않음.
+
+<a id="s197"></a>
+- **S197 · Epic Games · Path Tracer** — [원문](https://dev.epicgames.com/documentation/en-us/unreal-engine/path-tracer-in-unreal-engine). progressive path tracer, 하드웨어/플랫폼 지원 및 reference render 사용.
+
+<a id="s198"></a>
+- **S198 · Epic Games · Lumen Technical Details** — [원문](https://dev.epicgames.com/documentation/en-us/unreal-engine/lumen-technical-details-in-unreal-engine). 동적 GI와 반사 경로, 소프트웨어/하드웨어 방식 및 제약.
+
+<a id="s199"></a>
+- **S199 · Garrett Johnson · three-gpu-pathtracer** — [원문](https://github.com/gkjohnson/three-gpu-pathtracer). 웹 기반 path tracer의 별도 렌더 경로·지원 기능·버전/호환성 확인; 전 프로젝트 강제 금지.

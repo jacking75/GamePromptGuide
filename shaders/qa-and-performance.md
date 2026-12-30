@@ -47,3 +47,5 @@
 공식 문서: [PIX 타이밍 캡처](https://learn.microsoft.com/en-us/windows/pix/timing-captures/timing-captures-overview) · [PIX 셰이더 프로파일링](https://learn.microsoft.com/en-us/windows/pix/gpu-captures/shader-profiling) · [Unity URP 변형 감소](https://docs.unity.com/en-us/engine/6000.0/manual/materials-and-shaders/built-in/shaders-in-universalrp/shader-stripping) · [Unreal 실시간 렌더 최적화](https://dev.epicgames.com/documentation/unreal-engine/guidelines-for-optimizing-rendering-for-realtime-in-unreal-engine).
 
 [기존 성능·품질 가이드](../guides/performance-quality.md) · [에이전트 검증](../guides/agent-verification.md)
+
+고급 실시간 광수송·패스 트레이싱을 검토할 경우 [RE ENGINE 사례 및 요청/검수 가이드](realtime-path-tracing.md)를 참고한다. 기존 렌더러와 실제 타깃 지원, 품질 및 프레임 비용을 확인한다.

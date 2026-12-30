@@ -52,3 +52,7 @@
 - 2026 · Best Game Graphics · 전문가 그래픽 선정: [Digital Foundry — Best Game Graphics of 2026](https://shows.acast.com/digital-foundry-direct-weekly/episodes/df-direct-special-digital-foundrys-best-game-graphics-of-202) ([S104](../sources/README.md#s104))
 
 아트 수상과 기술적 그래픽 선정은 별개의 근거이며, 이 평가가 모든 플랫폼의 품질·성능을 보증하지 않는다.
+
+## 개발사가 공개한 별도의 기술 근거 (2026-12-30)
+
+[CAPCOM GDC 2026 발표](https://docswell.com/s/CAPCOM_RandD/5DM2NL-gdc2026-implementing-real-time-path-tracing-in-re-engine) ([S191](../sources/README.md#s191))는 두 게임 관련 RE ENGINE PT/RT 렌더링 기술을 설명한다. [실시간 패스 트레이싱 가이드](../shaders/realtime-path-tracing.md)에서 활용 가능한 기술만 정리했다. 위 스토어 스크린샷의 정확한 촬영 모드나 FPS의 근거가 되는 것은 아니다.

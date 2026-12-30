@@ -43,6 +43,7 @@ python tools/search.py --id art-anime-cel-shaded
 - **[그래픽 개선 실전 프롬프트 12종 + 전후 비교 스크린샷](shaders/visual-boost-prompts.md)** · [실제 3D ON/OFF 비교 13종](examples/visual-boost-lab/README.md)
 - **[성능 예산별 그래픽 개선·레이싱 날씨/VFX](shaders/visual-quality-budget.md)** · 12개 영어 키워드 및 12가지 기술 요청, Low/Medium/High, 눈 덮임·타이어 눈가루·저비용 배기 불꽃. 실제 플레이와 GPU 예산으로 선택.
 - 검색: `python tools/search.py "snow spray" --category shader-guide`, `python tools/search.py "procedural noise" --category shader-guide`.
+- **[실시간 패스 트레이싱과 RE ENGINE의 실전 교훈](shaders/realtime-path-tracing.md)** · CAPCOM GDC 2026 원본 발표 기반, NEE/MIS·Streaming RIS·ReSTIR GI·Ray Reconstruction·GPU 최적화의 선택 기준과 실제 플레이 검수. 모든 프로젝트에 PT 도입을 강제하지 않음.
 - [FSR/DLSS 설명과 공식 게임 비교](shaders/upscaling-fsr-dlss.md) · [Shader Skills (gokayfem) 사용 가이드](shaders/shader-skills-reference.md)
 - [셰이더 요청 템플릿](templates/shader-brief.md) · [실행 가능한 GLSL 16종 비교](examples/shader-lab/README.md)
 - AI 검색: `python tools/search.py "toon" --category shader`, `python tools/search.py "wetness" --category shader`

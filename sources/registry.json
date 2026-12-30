@@ -3218,5 +3218,155 @@
       "셰이더"
     ],
     "reviewed": "2026-12-29"
+  },
+  {
+    "id": "S190",
+    "title": "4Gamer · 2026년 RE ENGINE 패스 트레이싱 기술 해설",
+    "url": "https://www.4gamer.net/games/512/G051239/20261226003/",
+    "type": "technical-article",
+    "lesson": "사용자 제공 해설 기사. 핵심 적용 가능 기술을 선택하고 개발사 발표 및 공식 문서와 대조.",
+    "tags": [
+      "shader",
+      "rendering",
+      "path tracing",
+      "레이 트레이싱",
+      "performance"
+    ],
+    "reviewed": "2026-12-30"
+  },
+  {
+    "id": "S191",
+    "title": "CAPCOM R&D · GDC 2026 Implementing Real-Time Path Tracing in RE ENGINE",
+    "url": "https://docswell.com/s/CAPCOM_RandD/5DM2NL-gdc2026-implementing-real-time-path-tracing-in-re-engine",
+    "type": "official-developer-presentation",
+    "lesson": "공식 PT/RT 시각 비교 및 설계 발표. 공통 G-Buffer/material, light sampling, temporal reconstruction과 BVH 관리의 참고.",
+    "tags": [
+      "shader",
+      "rendering",
+      "path tracing",
+      "레이 트레이싱",
+      "performance"
+    ],
+    "reviewed": "2026-12-30"
+  },
+  {
+    "id": "S192",
+    "title": "NVIDIA · CAPCOM RE ENGINE path tracing Q&A",
+    "url": "https://developer.nvidia.com/blog/qa-how-capcom-brought-path-tracing-to-re-engine-across-pragmata-and-resident-evil-requiem/",
+    "type": "official-developer-interview",
+    "lesson": "개발자 설명: reference renderer 검증, 실제 게임 렌더링과 소재 생산 파이프라인에 대한 교훈.",
+    "tags": [
+      "shader",
+      "rendering",
+      "path tracing",
+      "레이 트레이싱",
+      "performance"
+    ],
+    "reviewed": "2026-12-30"
+  },
+  {
+    "id": "S193",
+    "title": "Microsoft · DirectX Raytracing (DXR) Functional Spec",
+    "url": "https://microsoft.github.io/DirectX-Specs/d3d/Raytracing.html",
+    "type": "official-rendering-documentation",
+    "lesson": "RayQuery, AS, shader execution reordering 및 feature query 계약.",
+    "tags": [
+      "shader",
+      "rendering",
+      "path tracing",
+      "레이 트레이싱",
+      "performance"
+    ],
+    "reviewed": "2026-12-30"
+  },
+  {
+    "id": "S194",
+    "title": "Pharr, Jakob, Humphreys · Physically Based Rendering 4e: A Better Path Tracer",
+    "url": "https://www.pbr-book.org/4ed/Light_Transport_I_Surface_Reflection/A_Better_Path_Tracer",
+    "type": "primary-technical-book",
+    "lesson": "NEE와 BSDF 샘플링의 MIS, throughput, 정확한 광수송 평가.",
+    "tags": [
+      "shader",
+      "rendering",
+      "path tracing",
+      "레이 트레이싱",
+      "performance"
+    ],
+    "reviewed": "2026-12-30"
+  },
+  {
+    "id": "S195",
+    "title": "Bitterli et al. · Spatiotemporal Reservoir Resampling for Real-Time Ray Tracing with Dynamic Direct Lighting",
+    "url": "https://research.nvidia.com/publication/2020-07_spatiotemporal-reservoir-resampling-real-time-ray-tracing-dynamic-direct",
+    "type": "primary-paper",
+    "lesson": "ReSTIR 직접광의 reservoir 재샘플링과 시간·공간 후보 재사용; 단일 pixel RIS와 구분.",
+    "tags": [
+      "shader",
+      "rendering",
+      "path tracing",
+      "레이 트레이싱",
+      "performance"
+    ],
+    "reviewed": "2026-12-30"
+  },
+  {
+    "id": "S196",
+    "title": "Ouyang et al. · ReSTIR GI: Path Resampling for Real-Time Path Tracing",
+    "url": "https://research.nvidia.com/publication/2021-06_restir-gi-path-resampling-real-time-path-tracing",
+    "type": "primary-paper",
+    "lesson": "간접광 multi-bounce path resampling; 논문 성능 수치를 임의 장면에 그대로 적용하지 않음.",
+    "tags": [
+      "shader",
+      "rendering",
+      "path tracing",
+      "레이 트레이싱",
+      "performance"
+    ],
+    "reviewed": "2026-12-30"
+  },
+  {
+    "id": "S197",
+    "title": "Epic Games · Path Tracer",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/path-tracer-in-unreal-engine",
+    "type": "official-rendering-documentation",
+    "lesson": "progressive path tracer, 하드웨어/플랫폼 지원 및 reference render 사용.",
+    "tags": [
+      "shader",
+      "rendering",
+      "path tracing",
+      "레이 트레이싱",
+      "performance"
+    ],
+    "reviewed": "2026-12-30"
+  },
+  {
+    "id": "S198",
+    "title": "Epic Games · Lumen Technical Details",
+    "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/lumen-technical-details-in-unreal-engine",
+    "type": "official-rendering-documentation",
+    "lesson": "동적 GI와 반사 경로, 소프트웨어/하드웨어 방식 및 제약.",
+    "tags": [
+      "shader",
+      "rendering",
+      "path tracing",
+      "레이 트레이싱",
+      "performance"
+    ],
+    "reviewed": "2026-12-30"
+  },
+  {
+    "id": "S199",
+    "title": "Garrett Johnson · three-gpu-pathtracer",
+    "url": "https://github.com/gkjohnson/three-gpu-pathtracer",
+    "type": "official-project-documentation",
+    "lesson": "웹 기반 path tracer의 별도 렌더 경로·지원 기능·버전/호환성 확인; 전 프로젝트 강제 금지.",
+    "tags": [
+      "shader",
+      "rendering",
+      "path tracing",
+      "레이 트레이싱",
+      "performance"
+    ],
+    "reviewed": "2026-12-30"
   }
 ]

@@ -110,6 +110,20 @@ class CatalogTests(unittest.TestCase):
         self.assertIn("guide-shader-qa", guide["related"])
         self.assertIn("genre-arcade-racing", guide["related"])
 
+    def test_realtime_path_tracing_search(self):
+        guide = lookup(entry_id="guide-realtime-path-tracing")[0]
+        for term in ["패스 트레이싱", "RE ENGINE", "Streaming RIS", "ReSTIR GI",
+                     "Ray Reconstruction", "RayQuery", "NEE MIS", "path tracing"]:
+            with self.subTest(term=term):
+                self.assertEqual(lookup(term, category="shader-guide", limit=1)[0]["id"], guide["id"])
+        self.assertIn("S190", guide["sources"])
+        self.assertIn("S191", guide["sources"])
+        self.assertIn("S196", guide["sources"])
+        self.assertIn("guide-fsr-dlss", guide["related"])
+        self.assertEqual(guide["visuals"], [])  # linked developer comparisons, no claimed local PT capture
+        for ident in ["game-pragmata", "game-resident-evil-requiem", "shader-reflection", "guide-fsr-dlss"]:
+            self.assertIn(guide["id"], lookup(entry_id=ident)[0]["related"])
+
     def test_explicit_id_and_missing(self):
         self.assertEqual(lookup(entry_id="guide-agent-verification")[0]["id"], "guide-agent-verification")
         self.assertEqual(lookup(entry_id="invalid"), [])
